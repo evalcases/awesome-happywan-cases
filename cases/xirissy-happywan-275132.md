@@ -1,0 +1,23 @@
+# Creatures in the Hood pt.3 🏙️🌿
+
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/xirissy-happywan-275132
+
+@xIrissy 分享了一条 HappyWan 视频。
+
+| | |
+|---|---|
+| Model | [HappyWan](../README.md) |
+| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Author | [@xIrissy](https://x.com/xIrissy) |
+| Original post | 708 views · 138 likes · 81 reposts · 90 bookmarks · 2 replies (as of 2026-12-08) |
+
+## Output
+
+[![Creatures in the Hood pt.3 🏙️🌿 — watch on VibeBench](https://files.evalcases.com/cases/xirissy-happywan-275132/x-image-7ece60ab68be.jpg)](https://www.evalcases.com/cases/xirissy-happywan-275132)
+
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/xirissy-happywan-275132)
+
+---
+[Original post](https://x.com/xIrissy/status/2130268155868275132) by @xIrissy · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/xirissy-happywan-275132)
+
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

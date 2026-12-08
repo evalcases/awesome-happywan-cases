@@ -1,0 +1,23 @@
+# THE MATRIX AU – Part 2 | THIS IS REAL 🕶️🖤
+
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/ai-bl-universe-happywan-298980
+
+@ai_bl_universe 分享了一条 HappyWan 视频。
+
+| | |
+|---|---|
+| Model | [HappyWan](../README.md) |
+| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Author | [@ai_bl_universe](https://x.com/ai_bl_universe) |
+| Original post | 665 views · 72 likes · 11 reposts · 28 bookmarks · 2 replies (as of 2026-12-08) |
+
+## Output
+
+[![THE MATRIX AU – Part 2 \| THIS IS REAL 🕶️🖤 — watch on VibeBench](https://files.evalcases.com/cases/ai-bl-universe-happywan-298980/x-image-1816c78a6336.jpg)](https://www.evalcases.com/cases/ai-bl-universe-happywan-298980)
+
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/ai-bl-universe-happywan-298980)
+
+---
+[Original post](https://x.com/ai_bl_universe/status/2130284199588298980) by @ai_bl_universe · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/ai-bl-universe-happywan-298980)
+
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._
