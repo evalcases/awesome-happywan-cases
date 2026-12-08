@@ -1,3 +1,5 @@
+<a href="https://www.evalcases.com/models/happywan"><img src="assets/banner.png" width="100%" alt="HappyWan examples &amp; prompts on VibeBench"></a>
+
 # Awesome HappyWan cases: examples & prompts
 
 > “Alibaba's next-generation video model.” — [Alibaba Cloud](https://x.com/HappyWanAI/status/2129968179116113926)
