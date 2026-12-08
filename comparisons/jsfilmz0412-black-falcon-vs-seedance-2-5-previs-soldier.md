@@ -6,7 +6,7 @@ JSFILMZ compared Black Falcon / HappyWan and Seedance 2.5 side-by-side from a pr
 
 | | |
 |---|---|
-| Models | [HappyWan](../README.md) vs [Seedance 2.5](https://www.evalcases.com/models/seedance-2-5) |
+| Models | [HappyWan](../README.md) vs [Seedance 2.5](https://github.com/evalcases/awesome-seedance-2-5-cases) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@JSFILMZ0412](https://x.com/JSFILMZ0412) |
 | Original post | 6.9k views · 71 likes · 4 reposts · 35 bookmarks · 12 replies (as of 2026-12-08) |
@@ -24,4 +24,4 @@ JSFILMZ compared Black Falcon / HappyWan and Seedance 2.5 side-by-side from a pr
 ---
 [Original post](https://x.com/JSFILMZ0412/status/2129293304965587052) by @JSFILMZ0412 · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/jsfilmz0412-black-falcon-vs-seedance-2-5-previs-soldier)
 
-_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/qwen/issues/new)._
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

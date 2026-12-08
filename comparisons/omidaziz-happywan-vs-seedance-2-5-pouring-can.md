@@ -6,7 +6,7 @@ Omid Aziz put HappyWan against Seedance 2.5 on opening and pouring a can. The st
 
 | | |
 |---|---|
-| Models | [HappyWan](../README.md) vs [Seedance 2.5](https://www.evalcases.com/models/seedance-2-5) |
+| Models | [HappyWan](../README.md) vs [Seedance 2.5](https://github.com/evalcases/awesome-seedance-2-5-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@omidaziz](https://x.com/omidaziz) |
 | Original post | 20k views · 107 likes · 4 reposts · 36 bookmarks · 22 replies (as of 2026-12-08) |
@@ -24,4 +24,4 @@ Omid Aziz put HappyWan against Seedance 2.5 on opening and pouring a can. The st
 ---
 [Original post](https://x.com/omidaziz/status/2130013025180733886) by @omidaziz · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/omidaziz-happywan-vs-seedance-2-5-pouring-can)
 
-_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/qwen/issues/new)._
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

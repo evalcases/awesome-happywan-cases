@@ -6,7 +6,7 @@ EHuanglu shares a 45-second Jackie Chen style movie clip made with HappyWan in o
 
 | | |
 |---|---|
-| Model | [HappyWan](README.md) |
+| Model | [HappyWan](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | One-shot |
 | Author | [@EHuanglu](https://x.com/EHuanglu) |
@@ -21,4 +21,4 @@ EHuanglu shares a 45-second Jackie Chen style movie clip made with HappyWan in o
 ---
 [Original post](https://x.com/EHuanglu/status/2130028167276712142) by @EHuanglu · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/ehuanglu-happywan-jackie-chen-oneshot)
 
-_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/qwen/issues/new)._
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

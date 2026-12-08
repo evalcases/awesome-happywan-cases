@@ -6,8 +6,8 @@ Venice AI compared HappyWan and Seedance 2.5 on the same storm prompt at 15s 108
 
 | | |
 |---|---|
-| Models | [HappyWan](../README.md) vs [Seedance 2.5](https://www.evalcases.com/models/seedance-2-5) |
-| Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Models | [HappyWan](../README.md) vs [Seedance 2.5](https://github.com/evalcases/awesome-seedance-2-5-cases) |
+| Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@VeniceAI](https://x.com/VeniceAI) |
 | Original post | 38k views · 116 likes · 4 reposts · 13 bookmarks · 12 replies (as of 2026-12-08) |
 
@@ -24,4 +24,4 @@ Venice AI compared HappyWan and Seedance 2.5 on the same storm prompt at 15s 108
 ---
 [Original post](https://x.com/VeniceAI/status/2130005202367615007) by @VeniceAI · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/veniceai-happywan-vs-seedance-2-5-storm-ship)
 
-_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/qwen/issues/new)._
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

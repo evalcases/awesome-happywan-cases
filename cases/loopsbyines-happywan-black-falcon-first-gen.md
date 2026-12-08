@@ -6,7 +6,7 @@ loopsbyines shares a first Happy Wan generation on Higgsfield after noting Black
 
 | | |
 |---|---|
-| Model | [HappyWan](README.md) |
+| Model | [HappyWan](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | One-shot |
 | Author | [@loopsbyines](https://x.com/loopsbyines) |
@@ -21,4 +21,4 @@ loopsbyines shares a first Happy Wan generation on Higgsfield after noting Black
 ---
 [Original post](https://x.com/loopsbyines/status/2130004291721269343) by @loopsbyines · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen)
 
-_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/qwen/issues/new)._
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._
