@@ -1,4 +1,4 @@
-# Awesome HappyWan cases
+# Awesome HappyWan cases: examples & prompts
 
 > “Alibaba's next-generation video model.” — [Alibaba Cloud](https://x.com/HappyWanAI/status/2129968179116113926)
 
