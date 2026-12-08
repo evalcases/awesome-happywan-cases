@@ -11,24 +11,30 @@ The best real-world HappyWan outputs people posted, picked by [EvalCases](https:
 
 ## Works (3)
 
-| Preview | Work | Category | Author | Likes | Bookmarks |
-|---|---|---|---|---|---|
-| <a href="https://www.evalcases.com/cases/ehuanglu-happywan-jackie-chen-oneshot"><img src="https://files.evalcases.com/cases/ehuanglu-happywan-jackie-chen-oneshot/x-image-6a7a67b33024.jpg" width="240" alt="HappyWan: 45s Jackie Chen Movie Clip in One Shot"></a> | [HappyWan: 45s Jackie Chen Movie Clip in One Shot](cases/ehuanglu-happywan-jackie-chen-oneshot.md) | Animation & video | @EHuanglu | 334 | 99 |
-| <a href="https://www.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen"><img src="https://files.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen/x-image-ff57d0965df6.jpg" width="240" alt="HappyWan: Black Falcon Reveal and First Gen"></a> | [HappyWan: Black Falcon Reveal and First Gen](cases/loopsbyines-happywan-black-falcon-first-gen.md) | Animation & video | @loopsbyines | 174 | 11 |
-| <a href="https://www.evalcases.com/cases/junodotlog-happywan-black-falcon-first-gens"><img src="https://files.evalcases.com/cases/junodotlog-happywan-black-falcon-first-gens/x-image-ce9a286326a3.jpg" width="240" alt="HappyWan (Black Falcon): First Gens on Higgsfield"></a> | [HappyWan (Black Falcon): First Gens on Higgsfield](cases/junodotlog-happywan-black-falcon-first-gens.md) | Animation & video | @junodotlog | 89 | 21 |
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ehuanglu-happywan-jackie-chen-oneshot"><img src="assets/thumbs/ehuanglu-happywan-jackie-chen-oneshot.jpg" width="200" alt="HappyWan: 45s Jackie Chen Movie Clip in One Shot"></a><br><a href="cases/ehuanglu-happywan-jackie-chen-oneshot.md">HappyWan: 45s Jackie Chen Movie Clip in One Shot</a> · ❤️ 334</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen"><img src="assets/thumbs/loopsbyines-happywan-black-falcon-first-gen.jpg" width="200" alt="HappyWan: Black Falcon Reveal and First Gen"></a><br><a href="cases/loopsbyines-happywan-black-falcon-first-gen.md">HappyWan: Black Falcon Reveal and First Gen</a> · ❤️ 174</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/junodotlog-happywan-black-falcon-first-gens"><img src="assets/thumbs/junodotlog-happywan-black-falcon-first-gens.jpg" width="200" alt="HappyWan (Black Falcon): First Gens on Higgsfield"></a><br><a href="cases/junodotlog-happywan-black-falcon-first-gens.md">HappyWan (Black Falcon): First Gens on Higgsfield</a> · ❤️ 89</td>
+</tr>
+</table>
 
 ## Comparisons (6)
 
 HappyWan side by side with other models. Each comparison also appears in the other models' repos.
 
-| Preview | Work | Category | Author | Likes | Bookmarks |
-|---|---|---|---|---|---|
-| <a href="https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-cyberpunk-bar-45s"><img src="https://files.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-cyberpunk-bar-45s/x-image-2508bb7d4de9.jpg" width="240" alt="HappyWan vs Seedance 2.5: 45s Cyberpunk Bar"></a> | [HappyWan vs Seedance 2.5: 45s Cyberpunk Bar](comparisons/jsfilmz0412-happywan-vs-seedance-2-5-cyberpunk-bar-45s.md) | Animation & video | @JSFILMZ0412 | 146 | 68 |
-| <a href="https://www.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold"><img src="https://files.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold/x-image-d448eaf8bef3.jpg" width="240" alt="Black Falcon vs Seedance 2.5: Inception-Style City Fold"></a> | [Black Falcon vs Seedance 2.5: Inception-Style City Fold](comparisons/masonmosen-black-falcon-vs-seedance-2-5-city-fold.md) | 3D worlds | @MasonMosen | 102 | 49 |
-| <a href="https://www.evalcases.com/cases/omidaziz-happywan-vs-seedance-2-5-pouring-can"><img src="https://files.evalcases.com/cases/omidaziz-happywan-vs-seedance-2-5-pouring-can/x-image-e80e1e7775d7.jpg" width="240" alt="HappyWan vs Seedance 2.5: Opening and Pouring a Can"></a> | [HappyWan vs Seedance 2.5: Opening and Pouring a Can](comparisons/omidaziz-happywan-vs-seedance-2-5-pouring-can.md) | 3D objects | @omidaziz | 107 | 36 |
-| <a href="https://www.evalcases.com/cases/veniceai-happywan-vs-seedance-2-5-storm-ship"><img src="https://files.evalcases.com/cases/veniceai-happywan-vs-seedance-2-5-storm-ship/x-image-72a44283aff9.jpg" width="240" alt="HappyWan vs Seedance 2.5: Same Storm Ship"></a> | [HappyWan vs Seedance 2.5: Same Storm Ship](comparisons/veniceai-happywan-vs-seedance-2-5-storm-ship.md) | Animation & video | @VeniceAI | 116 | 13 |
-| <a href="https://www.evalcases.com/cases/jsfilmz0412-black-falcon-vs-seedance-2-5-previs-soldier"><img src="https://files.evalcases.com/cases/jsfilmz0412-black-falcon-vs-seedance-2-5-previs-soldier/x-image-75ff6d375da1.jpg" width="240" alt="Black Falcon vs Seedance 2.5: Previs Soldier Walk"></a> | [Black Falcon vs Seedance 2.5: Previs Soldier Walk](comparisons/jsfilmz0412-black-falcon-vs-seedance-2-5-previs-soldier.md) | Animation & video | @JSFILMZ0412 | 71 | 35 |
-| <a href="https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test"><img src="https://files.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test/x-image-0e9524b36cf1.jpg" width="240" alt="HappyWan vs Seedance 2.5: First Test Bunny Alley"></a> | [HappyWan vs Seedance 2.5: First Test Bunny Alley](comparisons/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test.md) | Animation & video | @JSFILMZ0412 | 80 | 27 |
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-cyberpunk-bar-45s"><img src="assets/thumbs/jsfilmz0412-happywan-vs-seedance-2-5-cyberpunk-bar-45s.jpg" width="200" alt="HappyWan vs Seedance 2.5: 45s Cyberpunk Bar"></a><br><a href="comparisons/jsfilmz0412-happywan-vs-seedance-2-5-cyberpunk-bar-45s.md">HappyWan vs Seedance 2.5: 45s Cyberpunk Bar</a> · ❤️ 146</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold"><img src="assets/thumbs/masonmosen-black-falcon-vs-seedance-2-5-city-fold.jpg" width="200" alt="Black Falcon vs Seedance 2.5: Inception-Style City Fold"></a><br><a href="comparisons/masonmosen-black-falcon-vs-seedance-2-5-city-fold.md">Black Falcon vs Seedance 2.5: Inception-Style City Fold</a> · ❤️ 102</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/omidaziz-happywan-vs-seedance-2-5-pouring-can"><img src="assets/thumbs/omidaziz-happywan-vs-seedance-2-5-pouring-can.jpg" width="200" alt="HappyWan vs Seedance 2.5: Opening and Pouring a Can"></a><br><a href="comparisons/omidaziz-happywan-vs-seedance-2-5-pouring-can.md">HappyWan vs Seedance 2.5: Opening and Pouring a Can</a> · ❤️ 107</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/veniceai-happywan-vs-seedance-2-5-storm-ship"><img src="assets/thumbs/veniceai-happywan-vs-seedance-2-5-storm-ship.jpg" width="200" alt="HappyWan vs Seedance 2.5: Same Storm Ship"></a><br><a href="comparisons/veniceai-happywan-vs-seedance-2-5-storm-ship.md">HappyWan vs Seedance 2.5: Same Storm Ship</a> · ❤️ 116</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/jsfilmz0412-black-falcon-vs-seedance-2-5-previs-soldier"><img src="assets/thumbs/jsfilmz0412-black-falcon-vs-seedance-2-5-previs-soldier.jpg" width="200" alt="Black Falcon vs Seedance 2.5: Previs Soldier Walk"></a><br><a href="comparisons/jsfilmz0412-black-falcon-vs-seedance-2-5-previs-soldier.md">Black Falcon vs Seedance 2.5: Previs Soldier Walk</a> · ❤️ 71</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test"><img src="assets/thumbs/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test.jpg" width="200" alt="HappyWan vs Seedance 2.5: First Test Bunny Alley"></a><br><a href="comparisons/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test.md">HappyWan vs Seedance 2.5: First Test Bunny Alley</a> · ❤️ 80</td>
+</tr>
+</table>
 
 ## What gets in
 
