@@ -1,0 +1,23 @@
+# HappyWan: The apartment parachute dream
+
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/ozansihay-happywan-the-apartment-parachute-dream
+
+ozansihay shares a HappyWan (Black Falcon) clip: Cats enter a living room before the dream spills into a city in chaos. The author supplied the Turkish prompt.
+
+| | |
+|---|---|
+| Model | [HappyWan](../README.md) |
+| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Author | [@ozansihay](https://x.com/ozansihay) |
+| Original post | 20k views · 190 likes · 1 reposts · 67 bookmarks · 27 replies (as of 2026-12-08) |
+
+## Output
+
+[![HappyWan: The apartment parachute dream — watch on VibeBench](https://files.evalcases.com/cases/ozansihay-happywan-the-apartment-parachute-dream/x-image-3d006e7354d7.jpg)](https://www.evalcases.com/cases/ozansihay-happywan-the-apartment-parachute-dream)
+
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/ozansihay-happywan-the-apartment-parachute-dream)
+
+---
+[Original post](https://x.com/ozansihay/status/2129667644642963519) by @ozansihay · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/ozansihay-happywan-the-apartment-parachute-dream)
+
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

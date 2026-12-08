@@ -1,0 +1,25 @@
+# HappyWan: Malfoid Extras in a Single Generation
+
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/shishirdotai-happywan-malfoid-extras
+
+Anime Malfoid extras short made entirely in one HappyWan generation on Higgsfield.
+
+| | |
+|---|---|
+| Model | [HappyWan](../README.md) |
+| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Author | [@shishirdotai](https://x.com/shishirdotai) |
+| Original post | 3.6k views · 376 likes · 54 reposts · 118 bookmarks · 3 replies (as of 2026-12-08) |
+
+## Output
+
+[![HappyWan: Malfoid Extras in a Single Generation — watch on VibeBench](https://files.evalcases.com/cases/shishirdotai-happywan-malfoid-extras/x-image-461185a3c3e4.jpg)](https://www.evalcases.com/cases/shishirdotai-happywan-malfoid-extras)
+
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/shishirdotai-happywan-malfoid-extras)
+
+**Note:** Likes 376, bookmarks 118 at ingest
+
+---
+[Original post](https://x.com/shishirdotai/status/2129974866048921952) by @shishirdotai · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/shishirdotai-happywan-malfoid-extras)
+
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

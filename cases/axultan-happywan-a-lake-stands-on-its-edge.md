@@ -1,0 +1,23 @@
+# HappyWan: A lake stands on its edge
+
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/axultan-happywan-a-lake-stands-on-its-edge
+
+axultan shares a HappyWan (Black Falcon) clip: A cow drinks from a wall of water before the camera crosses to the other side.
+
+| | |
+|---|---|
+| Model | [HappyWan](../README.md) |
+| Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
+| Author | [@axultan](https://x.com/axultan) |
+| Original post | 95k views · 1.1k likes · 111 reposts · 448 bookmarks · 63 replies (as of 2026-12-08) |
+
+## Output
+
+[![HappyWan: A lake stands on its edge — watch on VibeBench](https://files.evalcases.com/cases/axultan-happywan-a-lake-stands-on-its-edge/x-image-b0b6eb29f3b2.jpg)](https://www.evalcases.com/cases/axultan-happywan-a-lake-stands-on-its-edge)
+
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/axultan-happywan-a-lake-stands-on-its-edge)
+
+---
+[Original post](https://x.com/axultan/status/2129703982604185998) by @axultan · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/axultan-happywan-a-lake-stands-on-its-edge)
+
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._
