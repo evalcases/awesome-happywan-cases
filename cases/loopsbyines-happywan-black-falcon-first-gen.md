@@ -1,6 +1,6 @@
 # HappyWan: Black Falcon Reveal and First Gen
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen
 
 loopsbyines shares a first Happy Wan generation on Higgsfield after noting Black Falcon was Happy Wan, calling out 45 seconds in one shot.
 
@@ -14,11 +14,11 @@ loopsbyines shares a first Happy Wan generation on Higgsfield after noting Black
 
 ## Output
 
-[![HappyWan: Black Falcon Reveal and First Gen — watch on EvalCases](https://files.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen/x-image-ff57d0965df6.jpg)](https://www.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen)
+[![HappyWan: Black Falcon Reveal and First Gen — watch on VibeBench](https://files.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen/x-image-ff57d0965df6.jpg)](https://www.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen)
 
 ---
-[Original post](https://x.com/loopsbyines/status/2130004291721269343) by @loopsbyines · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen)
+[Original post](https://x.com/loopsbyines/status/2130004291721269343) by @loopsbyines · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._
