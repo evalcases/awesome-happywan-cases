@@ -14,9 +14,9 @@ junodotlog posts an early HappyWan generation after identifying Black Falcon as 
 
 ## Output
 
-[![HappyWan (Black Falcon): First Gens on Higgsfield — play on EvalCases](https://files.evalcases.com/cases/junodotlog-happywan-black-falcon-first-gens/x-image-ce9a286326a3.jpg)](https://www.evalcases.com/cases/junodotlog-happywan-black-falcon-first-gens)
+[![HappyWan (Black Falcon): First Gens on Higgsfield — watch on EvalCases](https://files.evalcases.com/cases/junodotlog-happywan-black-falcon-first-gens/x-image-ce9a286326a3.jpg)](https://www.evalcases.com/cases/junodotlog-happywan-black-falcon-first-gens)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/junodotlog-happywan-black-falcon-first-gens) · [Video file](https://files.evalcases.com/cases/junodotlog-happywan-black-falcon-first-gens/x-video-668af82e00ad.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/junodotlog-happywan-black-falcon-first-gens)
 
 ---
 [Original post](https://x.com/junodotlog/status/2130037202889674793) by @junodotlog · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/junodotlog-happywan-black-falcon-first-gens)

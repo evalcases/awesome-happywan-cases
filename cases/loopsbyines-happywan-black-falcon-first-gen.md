@@ -14,9 +14,9 @@ loopsbyines shares a first Happy Wan generation on Higgsfield after noting Black
 
 ## Output
 
-[![HappyWan: Black Falcon Reveal and First Gen — play on EvalCases](https://files.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen/x-image-ff57d0965df6.jpg)](https://www.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen)
+[![HappyWan: Black Falcon Reveal and First Gen — watch on EvalCases](https://files.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen/x-image-ff57d0965df6.jpg)](https://www.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen) · [Video file](https://files.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen/x-video-c72a2d96c2b1.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen)
 
 ---
 [Original post](https://x.com/loopsbyines/status/2130004291721269343) by @loopsbyines · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/loopsbyines-happywan-black-falcon-first-gen)

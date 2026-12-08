@@ -14,9 +14,9 @@ EHuanglu shares a 45-second Jackie Chen style movie clip made with HappyWan in o
 
 ## Output
 
-[![HappyWan: 45s Jackie Chen Movie Clip in One Shot — play on EvalCases](https://files.evalcases.com/cases/ehuanglu-happywan-jackie-chen-oneshot/x-image-6a7a67b33024.jpg)](https://www.evalcases.com/cases/ehuanglu-happywan-jackie-chen-oneshot)
+[![HappyWan: 45s Jackie Chen Movie Clip in One Shot — watch on EvalCases](https://files.evalcases.com/cases/ehuanglu-happywan-jackie-chen-oneshot/x-image-6a7a67b33024.jpg)](https://www.evalcases.com/cases/ehuanglu-happywan-jackie-chen-oneshot)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/ehuanglu-happywan-jackie-chen-oneshot) · [Video file](https://files.evalcases.com/cases/ehuanglu-happywan-jackie-chen-oneshot/x-video-26dedb3cfee6.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/ehuanglu-happywan-jackie-chen-oneshot)
 
 ---
 [Original post](https://x.com/EHuanglu/status/2130028167276712142) by @EHuanglu · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/ehuanglu-happywan-jackie-chen-oneshot)
