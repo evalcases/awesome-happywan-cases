@@ -1,6 +1,6 @@
 # HappyWan: Resort Scene with Reference Board
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/maxescu-happywan-resort-reference-board
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/maxescu-happywan-resort-reference-board
 
 maxescu shares a HappyWan result that places a generated resort scene above a board of character and location references.
 
@@ -13,11 +13,11 @@ maxescu shares a HappyWan result that places a generated resort scene above a bo
 
 ## Output
 
-[![HappyWan: Resort Scene with Reference Board — watch on VibeBench](https://files.evalcases.com/cases/maxescu-happywan-resort-reference-board/x-image-202c4b1da95d.jpg)](https://www.evalcases.com/cases/maxescu-happywan-resort-reference-board)
+[![HappyWan: Resort Scene with Reference Board — watch on EvalCases](https://files.evalcases.com/cases/maxescu-happywan-resort-reference-board/x-image-202c4b1da95d.jpg)](https://www.evalcases.com/cases/maxescu-happywan-resort-reference-board)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/maxescu-happywan-resort-reference-board)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/maxescu-happywan-resort-reference-board)
 
 ---
-[Original post](https://x.com/maxescu/status/2130161242795065835) by @maxescu · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/maxescu-happywan-resort-reference-board)
+[Original post](https://x.com/maxescu/status/2130161242795065835) by @maxescu · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/maxescu-happywan-resort-reference-board)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

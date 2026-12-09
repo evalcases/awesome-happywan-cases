@@ -1,6 +1,6 @@
 # HappyWan: A ring at the table
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/lanshu-happywan-a-ring-at-the-table
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/lanshu-happywan-a-ring-at-the-table
 
 lanshu shares a HappyWan (Black Falcon) clip: Hands, a face lit from the side and the edge of a table tell the scene in close-up.
 
@@ -13,11 +13,11 @@ lanshu shares a HappyWan (Black Falcon) clip: Hands, a face lit from the side an
 
 ## Output
 
-[![HappyWan: A ring at the table — watch on VibeBench](https://files.evalcases.com/cases/lanshu-happywan-a-ring-at-the-table/x-image-1d84a5080004.jpg)](https://www.evalcases.com/cases/lanshu-happywan-a-ring-at-the-table)
+[![HappyWan: A ring at the table — watch on EvalCases](https://files.evalcases.com/cases/lanshu-happywan-a-ring-at-the-table/x-image-1d84a5080004.jpg)](https://www.evalcases.com/cases/lanshu-happywan-a-ring-at-the-table)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/lanshu-happywan-a-ring-at-the-table)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/lanshu-happywan-a-ring-at-the-table)
 
 ---
-[Original post](https://x.com/lanshu/status/2129165193540452539) by @lanshu · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/lanshu-happywan-a-ring-at-the-table)
+[Original post](https://x.com/lanshu/status/2129165193540452539) by @lanshu · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/lanshu-happywan-a-ring-at-the-table)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

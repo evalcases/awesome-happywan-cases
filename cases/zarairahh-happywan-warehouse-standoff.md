@@ -1,6 +1,6 @@
 # HappyWan: Warehouse Standoff
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/zarairahh-happywan-warehouse-standoff
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/zarairahh-happywan-warehouse-standoff
 
 ZaraIrahh shares a Higgsfield HappyWan clip of two people facing each other on a mat in a dark warehouse.
 
@@ -13,11 +13,11 @@ ZaraIrahh shares a Higgsfield HappyWan clip of two people facing each other on a
 
 ## Output
 
-[![HappyWan: Warehouse Standoff — watch on VibeBench](https://files.evalcases.com/cases/zarairahh-happywan-warehouse-standoff/x-image-0f9b14fc5151.jpg)](https://www.evalcases.com/cases/zarairahh-happywan-warehouse-standoff)
+[![HappyWan: Warehouse Standoff — watch on EvalCases](https://files.evalcases.com/cases/zarairahh-happywan-warehouse-standoff/x-image-0f9b14fc5151.jpg)](https://www.evalcases.com/cases/zarairahh-happywan-warehouse-standoff)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/zarairahh-happywan-warehouse-standoff)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/zarairahh-happywan-warehouse-standoff)
 
 ---
-[Original post](https://x.com/ZaraIrahh/status/2130179723540250956) by @ZaraIrahh · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/zarairahh-happywan-warehouse-standoff)
+[Original post](https://x.com/ZaraIrahh/status/2130179723540250956) by @ZaraIrahh · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/zarairahh-happywan-warehouse-standoff)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

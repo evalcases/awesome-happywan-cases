@@ -1,6 +1,6 @@
 # HappyWan: Assassin's Creed AU Test
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/zosan-fish-happywan-assassins-creed-au-test
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/zosan-fish-happywan-assassins-creed-au-test
 
 ZoSan_fish shares an Assassin's Creed AU test made with Happywan.
 
@@ -13,11 +13,11 @@ ZoSan_fish shares an Assassin's Creed AU test made with Happywan.
 
 ## Output
 
-[![HappyWan: Assassin's Creed AU Test — watch on VibeBench](https://files.evalcases.com/cases/zosan-fish-happywan-assassins-creed-au-test/x-image-4d89f239c08f.jpg)](https://www.evalcases.com/cases/zosan-fish-happywan-assassins-creed-au-test)
+[![HappyWan: Assassin's Creed AU Test — watch on EvalCases](https://files.evalcases.com/cases/zosan-fish-happywan-assassins-creed-au-test/x-image-4d89f239c08f.jpg)](https://www.evalcases.com/cases/zosan-fish-happywan-assassins-creed-au-test)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/zosan-fish-happywan-assassins-creed-au-test)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/zosan-fish-happywan-assassins-creed-au-test)
 
 ---
-[Original post](https://x.com/ZoSan_fish/status/2130163584080740413) by @ZoSan_fish · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/zosan-fish-happywan-assassins-creed-au-test)
+[Original post](https://x.com/ZoSan_fish/status/2130163584080740413) by @ZoSan_fish · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/zosan-fish-happywan-assassins-creed-au-test)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

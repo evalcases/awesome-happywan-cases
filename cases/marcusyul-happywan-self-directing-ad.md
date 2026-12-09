@@ -1,6 +1,6 @@
 # HappyWan: Full Ad Directed From a Single Prompt
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/marcusyul-happywan-self-directing-ad
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/marcusyul-happywan-self-directing-ad
 
 marcusyul made a multi-shot ad with HappyWan from a single prompt, noting automatic shot planning, character consistency, camera language, and included sound design.
 
@@ -14,11 +14,11 @@ marcusyul made a multi-shot ad with HappyWan from a single prompt, noting automa
 
 ## Output
 
-[![HappyWan: Full Ad Directed From a Single Prompt — watch on VibeBench](https://files.evalcases.com/cases/marcusyul-happywan-self-directing-ad/x-image-7b53634b6ebf.jpg)](https://www.evalcases.com/cases/marcusyul-happywan-self-directing-ad)
+[![HappyWan: Full Ad Directed From a Single Prompt — watch on EvalCases](https://files.evalcases.com/cases/marcusyul-happywan-self-directing-ad/x-image-7b53634b6ebf.jpg)](https://www.evalcases.com/cases/marcusyul-happywan-self-directing-ad)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/marcusyul-happywan-self-directing-ad)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/marcusyul-happywan-self-directing-ad)
 
 ---
-[Original post](https://x.com/marcusyul/status/2130029669437333727) by @marcusyul · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/marcusyul-happywan-self-directing-ad)
+[Original post](https://x.com/marcusyul/status/2130029669437333727) by @marcusyul · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/marcusyul-happywan-self-directing-ad)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

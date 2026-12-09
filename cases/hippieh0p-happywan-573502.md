@@ -1,6 +1,6 @@
 # RIP Frank Miller
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/hippieh0p-happywan-573502
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/hippieh0p-happywan-573502
 
 @hippieh0p 分享了一条 HappyWan 视频。
 
@@ -13,11 +13,11 @@
 
 ## Output
 
-[![RIP Frank Miller — watch on VibeBench](https://files.evalcases.com/cases/hippieh0p-happywan-573502/x-image-7b6d2071a9dd.jpg)](https://www.evalcases.com/cases/hippieh0p-happywan-573502)
+[![RIP Frank Miller — watch on EvalCases](https://files.evalcases.com/cases/hippieh0p-happywan-573502/x-image-7b6d2071a9dd.jpg)](https://www.evalcases.com/cases/hippieh0p-happywan-573502)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/hippieh0p-happywan-573502)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/hippieh0p-happywan-573502)
 
 ---
-[Original post](https://x.com/hippieh0p/status/2130423012608573502) by @hippieh0p · added to VibeBench on 2026-12-09 · [View on evalcases.com](https://www.evalcases.com/cases/hippieh0p-happywan-573502)
+[Original post](https://x.com/hippieh0p/status/2130423012608573502) by @hippieh0p · added to EvalCases on 2026-12-09 · [View on evalcases.com](https://www.evalcases.com/cases/hippieh0p-happywan-573502)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

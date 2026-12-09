@@ -1,6 +1,6 @@
 # HappyWan: Three Style Tests
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/potechiyo-14-happywan-three-style-tests
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/potechiyo-14-happywan-three-style-tests
 
 potechiyo_14 shares three HappyWan clips: anime-leaning, 2.5D game-leaning, and a heavier UE-style look at 720p.
 
@@ -13,19 +13,19 @@ potechiyo_14 shares three HappyWan clips: anime-leaning, 2.5D game-leaning, and 
 
 ## Output
 
-[![HappyWan: Three Style Tests — watch on VibeBench](https://files.evalcases.com/cases/potechiyo-14-happywan-three-style-tests/x-image-850aa34aab80.jpg)](https://www.evalcases.com/cases/potechiyo-14-happywan-three-style-tests)
+[![HappyWan: Three Style Tests — watch on EvalCases](https://files.evalcases.com/cases/potechiyo-14-happywan-three-style-tests/x-image-850aa34aab80.jpg)](https://www.evalcases.com/cases/potechiyo-14-happywan-three-style-tests)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/potechiyo-14-happywan-three-style-tests)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/potechiyo-14-happywan-three-style-tests)
 
-[![HappyWan: Three Style Tests — watch on VibeBench](https://files.evalcases.com/cases/potechiyo-14-happywan-three-style-tests/x-image-9d93975d814c.jpg)](https://www.evalcases.com/cases/potechiyo-14-happywan-three-style-tests)
+[![HappyWan: Three Style Tests — watch on EvalCases](https://files.evalcases.com/cases/potechiyo-14-happywan-three-style-tests/x-image-9d93975d814c.jpg)](https://www.evalcases.com/cases/potechiyo-14-happywan-three-style-tests)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/potechiyo-14-happywan-three-style-tests)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/potechiyo-14-happywan-three-style-tests)
 
-[![HappyWan: Three Style Tests — watch on VibeBench](https://files.evalcases.com/cases/potechiyo-14-happywan-three-style-tests/x-image-ae5dd219bb7c.jpg)](https://www.evalcases.com/cases/potechiyo-14-happywan-three-style-tests)
+[![HappyWan: Three Style Tests — watch on EvalCases](https://files.evalcases.com/cases/potechiyo-14-happywan-three-style-tests/x-image-ae5dd219bb7c.jpg)](https://www.evalcases.com/cases/potechiyo-14-happywan-three-style-tests)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/potechiyo-14-happywan-three-style-tests)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/potechiyo-14-happywan-three-style-tests)
 
 ---
-[Original post](https://x.com/potechiyo_14/status/2130182875064717662) by @potechiyo_14 · added to VibeBench on 2026-12-09 · [View on evalcases.com](https://www.evalcases.com/cases/potechiyo-14-happywan-three-style-tests)
+[Original post](https://x.com/potechiyo_14/status/2130182875064717662) by @potechiyo_14 · added to EvalCases on 2026-12-09 · [View on evalcases.com](https://www.evalcases.com/cases/potechiyo-14-happywan-three-style-tests)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

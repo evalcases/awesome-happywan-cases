@@ -1,6 +1,6 @@
 # HappyWan: Jogging past the brownstones
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/timmysofine-happywan-jogging-past-the-brownstones
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/timmysofine-happywan-jogging-past-the-brownstones
 
 Timmysofine shares a HappyWan (Black Falcon) clip: A runner speaks toward the camera as parked cars and brick homes slide by.
 
@@ -13,11 +13,11 @@ Timmysofine shares a HappyWan (Black Falcon) clip: A runner speaks toward the ca
 
 ## Output
 
-[![HappyWan: Jogging past the brownstones — watch on VibeBench](https://files.evalcases.com/cases/timmysofine-happywan-jogging-past-the-brownstones/x-image-3f9e7d52a17d.jpg)](https://www.evalcases.com/cases/timmysofine-happywan-jogging-past-the-brownstones)
+[![HappyWan: Jogging past the brownstones — watch on EvalCases](https://files.evalcases.com/cases/timmysofine-happywan-jogging-past-the-brownstones/x-image-3f9e7d52a17d.jpg)](https://www.evalcases.com/cases/timmysofine-happywan-jogging-past-the-brownstones)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/timmysofine-happywan-jogging-past-the-brownstones)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/timmysofine-happywan-jogging-past-the-brownstones)
 
 ---
-[Original post](https://x.com/Timmysofine/status/2130077632926548439) by @Timmysofine · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/timmysofine-happywan-jogging-past-the-brownstones)
+[Original post](https://x.com/Timmysofine/status/2130077632926548439) by @Timmysofine · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/timmysofine-happywan-jogging-past-the-brownstones)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

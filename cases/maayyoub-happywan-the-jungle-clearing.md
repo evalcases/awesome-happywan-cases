@@ -1,6 +1,6 @@
 # HappyWan: The jungle clearing
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/maayyoub-happywan-the-jungle-clearing
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/maayyoub-happywan-the-jungle-clearing
 
 MaAyyoub shares a HappyWan (Black Falcon) clip: The camera follows a horned figure through a crowd in a jungle clearing.
 
@@ -13,11 +13,11 @@ MaAyyoub shares a HappyWan (Black Falcon) clip: The camera follows a horned figu
 
 ## Output
 
-[![HappyWan: The jungle clearing — watch on VibeBench](https://files.evalcases.com/cases/maayyoub-happywan-the-jungle-clearing/x-image-3171033283e3.jpg)](https://www.evalcases.com/cases/maayyoub-happywan-the-jungle-clearing)
+[![HappyWan: The jungle clearing — watch on EvalCases](https://files.evalcases.com/cases/maayyoub-happywan-the-jungle-clearing/x-image-3171033283e3.jpg)](https://www.evalcases.com/cases/maayyoub-happywan-the-jungle-clearing)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/maayyoub-happywan-the-jungle-clearing)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/maayyoub-happywan-the-jungle-clearing)
 
 ---
-[Original post](https://x.com/MaAyyoub/status/2129398013223428562) by @MaAyyoub · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/maayyoub-happywan-the-jungle-clearing)
+[Original post](https://x.com/MaAyyoub/status/2129398013223428562) by @MaAyyoub · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/maayyoub-happywan-the-jungle-clearing)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

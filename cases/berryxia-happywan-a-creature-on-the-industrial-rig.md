@@ -1,6 +1,6 @@
 # HappyWan: A creature on the industrial rig
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/berryxia-happywan-a-creature-on-the-industrial-rig
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/berryxia-happywan-a-creature-on-the-industrial-rig
 
 berryxia shares a HappyWan (Black Falcon) clip: A dark creature towers over the platform while the camera cuts between ground level and the machinery.
 
@@ -13,11 +13,11 @@ berryxia shares a HappyWan (Black Falcon) clip: A dark creature towers over the 
 
 ## Output
 
-[![HappyWan: A creature on the industrial rig — watch on VibeBench](https://files.evalcases.com/cases/berryxia-happywan-a-creature-on-the-industrial-rig/x-image-5b2049ad55d3.jpg)](https://www.evalcases.com/cases/berryxia-happywan-a-creature-on-the-industrial-rig)
+[![HappyWan: A creature on the industrial rig — watch on EvalCases](https://files.evalcases.com/cases/berryxia-happywan-a-creature-on-the-industrial-rig/x-image-5b2049ad55d3.jpg)](https://www.evalcases.com/cases/berryxia-happywan-a-creature-on-the-industrial-rig)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/berryxia-happywan-a-creature-on-the-industrial-rig)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/berryxia-happywan-a-creature-on-the-industrial-rig)
 
 ---
-[Original post](https://x.com/berryxia/status/2129542267589537939) by @berryxia · added to VibeBench on 2026-12-09 · [View on evalcases.com](https://www.evalcases.com/cases/berryxia-happywan-a-creature-on-the-industrial-rig)
+[Original post](https://x.com/berryxia/status/2129542267589537939) by @berryxia · added to EvalCases on 2026-12-09 · [View on evalcases.com](https://www.evalcases.com/cases/berryxia-happywan-a-creature-on-the-industrial-rig)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

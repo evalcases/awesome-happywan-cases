@@ -1,6 +1,6 @@
 # HappyWan: Soldiers and Walkers in Smoke
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/alextalksai-happywan-soldiers-vs-walkers
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/alextalksai-happywan-soldiers-vs-walkers
 
 alextalksai shares a Higgsfield HappyWan battle clip of soldiers fighting amid smoke, dust, and glowing walkers.
 
@@ -13,11 +13,11 @@ alextalksai shares a Higgsfield HappyWan battle clip of soldiers fighting amid s
 
 ## Output
 
-[![HappyWan: Soldiers and Walkers in Smoke — watch on VibeBench](https://files.evalcases.com/cases/alextalksai-happywan-soldiers-vs-walkers/x-image-6769a7a97718.jpg)](https://www.evalcases.com/cases/alextalksai-happywan-soldiers-vs-walkers)
+[![HappyWan: Soldiers and Walkers in Smoke — watch on EvalCases](https://files.evalcases.com/cases/alextalksai-happywan-soldiers-vs-walkers/x-image-6769a7a97718.jpg)](https://www.evalcases.com/cases/alextalksai-happywan-soldiers-vs-walkers)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/alextalksai-happywan-soldiers-vs-walkers)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/alextalksai-happywan-soldiers-vs-walkers)
 
 ---
-[Original post](https://x.com/alextalksai/status/2130166821818917346) by @alextalksai · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/alextalksai-happywan-soldiers-vs-walkers)
+[Original post](https://x.com/alextalksai/status/2130166821818917346) by @alextalksai · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/alextalksai-happywan-soldiers-vs-walkers)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

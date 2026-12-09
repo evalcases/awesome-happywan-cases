@@ -1,6 +1,6 @@
 # HappyWan: A Swahili crime trailer
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/wolfriccardo-happywan-a-swahili-crime-trailer
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/wolfriccardo-happywan-a-swahili-crime-trailer
 
 WolfRiccardo shares a HappyWan (Black Falcon) clip: Men trade lines in a dusty settlement before a lion appears. The creator combined three generations.
 
@@ -13,11 +13,11 @@ WolfRiccardo shares a HappyWan (Black Falcon) clip: Men trade lines in a dusty s
 
 ## Output
 
-[![HappyWan: A Swahili crime trailer — watch on VibeBench](https://files.evalcases.com/cases/wolfriccardo-happywan-a-swahili-crime-trailer/x-image-c60fffc86907.jpg)](https://www.evalcases.com/cases/wolfriccardo-happywan-a-swahili-crime-trailer)
+[![HappyWan: A Swahili crime trailer — watch on EvalCases](https://files.evalcases.com/cases/wolfriccardo-happywan-a-swahili-crime-trailer/x-image-c60fffc86907.jpg)](https://www.evalcases.com/cases/wolfriccardo-happywan-a-swahili-crime-trailer)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/wolfriccardo-happywan-a-swahili-crime-trailer)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/wolfriccardo-happywan-a-swahili-crime-trailer)
 
 ---
-[Original post](https://x.com/WolfRiccardo/status/2129227005941969070) by @WolfRiccardo · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/wolfriccardo-happywan-a-swahili-crime-trailer)
+[Original post](https://x.com/WolfRiccardo/status/2129227005941969070) by @WolfRiccardo · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/wolfriccardo-happywan-a-swahili-crime-trailer)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

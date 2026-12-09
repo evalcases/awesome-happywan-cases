@@ -1,6 +1,6 @@
 # HappyWan: Yellow Havoc, The Last Escape
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/xaroon-x-happywan-yellow-havoc-last-escape
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/xaroon-x-happywan-yellow-havoc-last-escape
 
 Xaroon_x tested HappyWan on OpenArt and shares Yellow Havoc — The Last Escape, an action clip the author says feels like directing a mini Hollywood movie.
 
@@ -69,11 +69,11 @@ FINAL EXECUTION: Preserve all three reference designs, character identity, wardr
 
 ## Output
 
-[![HappyWan: Yellow Havoc, The Last Escape — watch on VibeBench](https://files.evalcases.com/cases/xaroon-x-happywan-yellow-havoc-last-escape/x-image-cfbc9d71b91b.jpg)](https://www.evalcases.com/cases/xaroon-x-happywan-yellow-havoc-last-escape)
+[![HappyWan: Yellow Havoc, The Last Escape — watch on EvalCases](https://files.evalcases.com/cases/xaroon-x-happywan-yellow-havoc-last-escape/x-image-cfbc9d71b91b.jpg)](https://www.evalcases.com/cases/xaroon-x-happywan-yellow-havoc-last-escape)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/xaroon-x-happywan-yellow-havoc-last-escape)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/xaroon-x-happywan-yellow-havoc-last-escape)
 
 ---
-[Original post](https://x.com/Xaroon_x/status/2130177214079717744) by @Xaroon_x · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/xaroon-x-happywan-yellow-havoc-last-escape)
+[Original post](https://x.com/Xaroon_x/status/2130177214079717744) by @Xaroon_x · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/xaroon-x-happywan-yellow-havoc-last-escape)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

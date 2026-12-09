@@ -1,6 +1,6 @@
 # HappyWan: Collaboration Showdown Film
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/hq4ai-happywan-collaboration-showdown-film
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/hq4ai-happywan-collaboration-showdown-film
 
 hq4ai shares the first collaboration film with HappyWan, a cold-weapon showdown the author calls a standout for 45-second single-pass output and multi-subject stability.
 
@@ -13,11 +13,11 @@ hq4ai shares the first collaboration film with HappyWan, a cold-weapon showdown 
 
 ## Output
 
-[![HappyWan: Collaboration Showdown Film — watch on VibeBench](https://files.evalcases.com/cases/hq4ai-happywan-collaboration-showdown-film/x-image-42a244c1e275.jpg)](https://www.evalcases.com/cases/hq4ai-happywan-collaboration-showdown-film)
+[![HappyWan: Collaboration Showdown Film — watch on EvalCases](https://files.evalcases.com/cases/hq4ai-happywan-collaboration-showdown-film/x-image-42a244c1e275.jpg)](https://www.evalcases.com/cases/hq4ai-happywan-collaboration-showdown-film)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/hq4ai-happywan-collaboration-showdown-film)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/hq4ai-happywan-collaboration-showdown-film)
 
 ---
-[Original post](https://x.com/hq4ai/status/2130162426842845551) by @hq4ai · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/hq4ai-happywan-collaboration-showdown-film)
+[Original post](https://x.com/hq4ai/status/2130162426842845551) by @hq4ai · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/hq4ai-happywan-collaboration-showdown-film)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

@@ -1,6 +1,6 @@
 # HappyWan: Whole Anime Scene in One Generation
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/promptvandal-happywan-anime-oneshot-arena
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/promptvandal-happywan-anime-oneshot-arena
 
 A full anime scene shared from Higgsfield Arena, claimed as a single HappyWan generation.
 
@@ -13,13 +13,13 @@ A full anime scene shared from Higgsfield Arena, claimed as a single HappyWan ge
 
 ## Output
 
-[![HappyWan: Whole Anime Scene in One Generation — watch on VibeBench](../assets/promptvandal-happywan-anime-oneshot-arena.jpg)](https://www.evalcases.com/cases/promptvandal-happywan-anime-oneshot-arena)
+[![HappyWan: Whole Anime Scene in One Generation — watch on EvalCases](../assets/promptvandal-happywan-anime-oneshot-arena.jpg)](https://www.evalcases.com/cases/promptvandal-happywan-anime-oneshot-arena)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/promptvandal-happywan-anime-oneshot-arena)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/promptvandal-happywan-anime-oneshot-arena)
 
 **Note:** Likes 977, bookmarks 355 at ingest
 
 ---
-[Original post](https://x.com/promptvandal/status/2129745149487907109) by @promptvandal · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/promptvandal-happywan-anime-oneshot-arena)
+[Original post](https://x.com/promptvandal/status/2129745149487907109) by @promptvandal · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/promptvandal-happywan-anime-oneshot-arena)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

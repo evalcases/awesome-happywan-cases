@@ -1,6 +1,6 @@
 # HappyWan: Dragon over the ruined city
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/adilinthewild-happywan-dragon-over-the-ruined-city
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/adilinthewild-happywan-dragon-over-the-ruined-city
 
 adilinthewild shares a HappyWan (Black Falcon) clip: A dragon cuts through the mist as a many-limbed creature closes around the towers.
 
@@ -13,11 +13,11 @@ adilinthewild shares a HappyWan (Black Falcon) clip: A dragon cuts through the m
 
 ## Output
 
-[![HappyWan: Dragon over the ruined city — watch on VibeBench](https://files.evalcases.com/cases/adilinthewild-happywan-dragon-over-the-ruined-city/x-image-2e373864427c.jpg)](https://www.evalcases.com/cases/adilinthewild-happywan-dragon-over-the-ruined-city)
+[![HappyWan: Dragon over the ruined city — watch on EvalCases](https://files.evalcases.com/cases/adilinthewild-happywan-dragon-over-the-ruined-city/x-image-2e373864427c.jpg)](https://www.evalcases.com/cases/adilinthewild-happywan-dragon-over-the-ruined-city)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/adilinthewild-happywan-dragon-over-the-ruined-city)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/adilinthewild-happywan-dragon-over-the-ruined-city)
 
 ---
-[Original post](https://x.com/adilinthewild/status/2129721506502791650) by @adilinthewild · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/adilinthewild-happywan-dragon-over-the-ruined-city)
+[Original post](https://x.com/adilinthewild/status/2129721506502791650) by @adilinthewild · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/adilinthewild-happywan-dragon-over-the-ruined-city)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

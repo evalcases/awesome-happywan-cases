@@ -1,6 +1,6 @@
 # HappyWan on Pika: Background and Character Reference
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/nbykos-happywan-pika-background-and-reference
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/nbykos-happywan-pika-background-and-reference
 
 nbykos tried HappyWan on Pika and says two weaknesses of Wan3 are fixed: background depiction, and reference poses being copied directly into the video.
 
@@ -13,11 +13,11 @@ nbykos tried HappyWan on Pika and says two weaknesses of Wan3 are fixed: backgro
 
 ## Output
 
-[![HappyWan on Pika: Background and Character Reference — watch on VibeBench](https://files.evalcases.com/cases/nbykos-happywan-pika-background-and-reference/x-image-e38c47da9401.jpg)](https://www.evalcases.com/cases/nbykos-happywan-pika-background-and-reference)
+[![HappyWan on Pika: Background and Character Reference — watch on EvalCases](https://files.evalcases.com/cases/nbykos-happywan-pika-background-and-reference/x-image-e38c47da9401.jpg)](https://www.evalcases.com/cases/nbykos-happywan-pika-background-and-reference)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/nbykos-happywan-pika-background-and-reference)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/nbykos-happywan-pika-background-and-reference)
 
 ---
-[Original post](https://x.com/nbykos/status/2130196456816709686) by @nbykos · added to VibeBench on 2026-12-09 · [View on evalcases.com](https://www.evalcases.com/cases/nbykos-happywan-pika-background-and-reference)
+[Original post](https://x.com/nbykos/status/2130196456816709686) by @nbykos · added to EvalCases on 2026-12-09 · [View on evalcases.com](https://www.evalcases.com/cases/nbykos-happywan-pika-background-and-reference)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

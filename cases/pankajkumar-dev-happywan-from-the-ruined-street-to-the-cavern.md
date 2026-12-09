@@ -1,6 +1,6 @@
 # HappyWan: From the ruined street to the cavern
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/pankajkumar-dev-happywan-from-the-ruined-street-to-the-cavern
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/pankajkumar-dev-happywan-from-the-ruined-street-to-the-cavern
 
 pankajkumar_dev shares a HappyWan (Black Falcon) clip: The camera follows a backpacker through grey rubble before the setting changes to a torchlit cavern.
 
@@ -13,11 +13,11 @@ pankajkumar_dev shares a HappyWan (Black Falcon) clip: The camera follows a back
 
 ## Output
 
-[![HappyWan: From the ruined street to the cavern — watch on VibeBench](https://files.evalcases.com/cases/pankajkumar-dev-happywan-from-the-ruined-street-to-the-cavern/x-image-712bce4f6a0f.jpg)](https://www.evalcases.com/cases/pankajkumar-dev-happywan-from-the-ruined-street-to-the-cavern)
+[![HappyWan: From the ruined street to the cavern — watch on EvalCases](https://files.evalcases.com/cases/pankajkumar-dev-happywan-from-the-ruined-street-to-the-cavern/x-image-712bce4f6a0f.jpg)](https://www.evalcases.com/cases/pankajkumar-dev-happywan-from-the-ruined-street-to-the-cavern)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/pankajkumar-dev-happywan-from-the-ruined-street-to-the-cavern)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/pankajkumar-dev-happywan-from-the-ruined-street-to-the-cavern)
 
 ---
-[Original post](https://x.com/pankajkumar_dev/status/2128975517542211618) by @pankajkumar_dev · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/pankajkumar-dev-happywan-from-the-ruined-street-to-the-cavern)
+[Original post](https://x.com/pankajkumar_dev/status/2128975517542211618) by @pankajkumar_dev · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/pankajkumar-dev-happywan-from-the-ruined-street-to-the-cavern)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

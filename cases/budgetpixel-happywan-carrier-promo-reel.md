@@ -1,6 +1,6 @@
 # HappyWan: BudgetPixel Clip Reel
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/budgetpixel-happywan-carrier-promo-reel
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/budgetpixel-happywan-carrier-promo-reel
 
 BudgetPixel shares a HappyWan reel and lists clips such as a giant cat, a stunt bike, a wok fire, and a rocket; the opening frame shows passengers in a tram with a HappyWan overlay.
 
@@ -13,11 +13,11 @@ BudgetPixel shares a HappyWan reel and lists clips such as a giant cat, a stunt 
 
 ## Output
 
-[![HappyWan: BudgetPixel Clip Reel — watch on VibeBench](https://files.evalcases.com/cases/budgetpixel-happywan-carrier-promo-reel/x-image-8c6ffe0e41e7.jpg)](https://www.evalcases.com/cases/budgetpixel-happywan-carrier-promo-reel)
+[![HappyWan: BudgetPixel Clip Reel — watch on EvalCases](https://files.evalcases.com/cases/budgetpixel-happywan-carrier-promo-reel/x-image-8c6ffe0e41e7.jpg)](https://www.evalcases.com/cases/budgetpixel-happywan-carrier-promo-reel)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/budgetpixel-happywan-carrier-promo-reel)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/budgetpixel-happywan-carrier-promo-reel)
 
 ---
-[Original post](https://x.com/budgetpixel/status/2130151452387488154) by @budgetpixel · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/budgetpixel-happywan-carrier-promo-reel)
+[Original post](https://x.com/budgetpixel/status/2130151452387488154) by @budgetpixel · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/budgetpixel-happywan-carrier-promo-reel)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

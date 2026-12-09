@@ -1,6 +1,6 @@
 # HappyWan on fal: Full Movie Clip Preview
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/odinlovis-happywan-full-movie-clip
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/odinlovis-happywan-full-movie-clip
 
 Creator calls HappyWan the best model tried yet, sharing a full-movie preview clip generated on fal.
 
@@ -13,13 +13,13 @@ Creator calls HappyWan the best model tried yet, sharing a full-movie preview cl
 
 ## Output
 
-[![HappyWan on fal: Full Movie Clip Preview — watch on VibeBench](https://files.evalcases.com/cases/odinlovis-happywan-full-movie-clip/x-image-0eb996cbe780.jpg)](https://www.evalcases.com/cases/odinlovis-happywan-full-movie-clip)
+[![HappyWan on fal: Full Movie Clip Preview — watch on EvalCases](https://files.evalcases.com/cases/odinlovis-happywan-full-movie-clip/x-image-0eb996cbe780.jpg)](https://www.evalcases.com/cases/odinlovis-happywan-full-movie-clip)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/odinlovis-happywan-full-movie-clip)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/odinlovis-happywan-full-movie-clip)
 
 **Note:** Likes 148, bookmarks 62 at ingest
 
 ---
-[Original post](https://x.com/OdinLovis/status/2129741761593671977) by @OdinLovis · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/odinlovis-happywan-full-movie-clip)
+[Original post](https://x.com/OdinLovis/status/2129741761593671977) by @OdinLovis · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/odinlovis-happywan-full-movie-clip)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._
