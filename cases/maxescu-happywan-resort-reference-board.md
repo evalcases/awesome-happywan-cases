@@ -9,7 +9,7 @@ maxescu shares a HappyWan result that places a generated resort scene above a bo
 | Model | [HappyWan](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@maxescu](https://x.com/maxescu) |
-| Original post | 3.2k views · 36 likes · 2 reposts · 56 bookmarks · 4 replies (as of 2026-12-08) |
+| Original post | 16k views · 228 likes · 15 reposts · 282 bookmarks · 12 replies (as of 2026-12-09) |
 
 ## Output
 

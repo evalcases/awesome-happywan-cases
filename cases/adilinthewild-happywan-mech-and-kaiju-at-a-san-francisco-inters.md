@@ -10,7 +10,7 @@ adilinthewild shares a HappyWan (Black Falcon) clip: The creator calls for the s
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | One-shot |
 | Author | [@adilinthewild](https://x.com/adilinthewild) |
-| Original post | 392k views · 2k likes · 239 reposts · 1.3k bookmarks · 106 replies (as of 2026-12-08) |
+| Original post | 400k views · 2k likes · 239 reposts · 1.3k bookmarks · 107 replies (as of 2026-12-09) |
 
 ## Output
 

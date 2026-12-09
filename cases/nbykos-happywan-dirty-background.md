@@ -9,7 +9,7 @@ nbykos shares a HappyWan anime street clip and says the background looks dirty w
 | Model | [HappyWan](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@nbykos](https://x.com/nbykos) |
-| Original post | 2.2k views · 59 likes · 8 reposts · 26 bookmarks · 1 replies (as of 2026-12-08) |
+| Original post | 7.2k views · 164 likes · 19 reposts · 63 bookmarks · 5 replies (as of 2026-12-09) |
 
 ## Output
 
