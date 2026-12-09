@@ -10,7 +10,7 @@ sunra_ai shares a HappyWan (Black Falcon) clip: Molten light pours between giant
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | One-shot |
 | Author | [@sunra_ai](https://x.com/sunra_ai) |
-| Original post | 5.5k views · 28 likes · 2 reposts · 4 bookmarks · 3 replies (as of 2026-12-08) |
+| Original post | 9.1k views · 40 likes · 2 reposts · 5 bookmarks · 3 replies (as of 2026-12-09) |
 
 ## Output
 

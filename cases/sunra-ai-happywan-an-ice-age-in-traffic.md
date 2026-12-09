@@ -9,7 +9,7 @@ sunra_ai shares a HappyWan (Black Falcon) clip: A wall of ice follows a rider do
 | Model | [HappyWan](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@sunra_ai](https://x.com/sunra_ai) |
-| Original post | 6.9k views · 37 likes · 1 reposts · 12 bookmarks · 6 replies (as of 2026-12-08) |
+| Original post | 11k views · 58 likes · 3 reposts · 13 bookmarks · 6 replies (as of 2026-12-09) |
 
 ## Output
 

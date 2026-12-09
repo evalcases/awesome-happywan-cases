@@ -9,7 +9,7 @@ CharaspowerAI shares a HappyWan (Black Falcon) clip: A lone swordsman crosses th
 | Model | [HappyWan](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@CharaspowerAI](https://x.com/CharaspowerAI) |
-| Original post | 79k views · 379 likes · 24 reposts · 81 bookmarks · 16 replies (as of 2026-12-08) |
+| Original post | 82k views · 413 likes · 32 reposts · 91 bookmarks · 24 replies (as of 2026-12-09) |
 
 ## Output
 

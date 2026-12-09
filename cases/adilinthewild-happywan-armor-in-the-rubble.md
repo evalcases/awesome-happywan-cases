@@ -9,7 +9,7 @@ adilinthewild shares a HappyWan (Black Falcon) clip: An explosion tears through 
 | Model | [HappyWan](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@adilinthewild](https://x.com/adilinthewild) |
-| Original post | 38k views · 396 likes · 202 reposts · 97 bookmarks · 31 replies (as of 2026-12-08) |
+| Original post | 53k views · 488 likes · 236 reposts · 123 bookmarks · 34 replies (as of 2026-12-09) |
 
 ## Prompt
 
