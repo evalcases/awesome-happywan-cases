@@ -9,7 +9,7 @@ ChillaiKalan__ shares a Higgsfield HappyWan clip of a flying saucer hovering ove
 | Model | [HappyWan](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ChillaiKalan__](https://x.com/ChillaiKalan__) |
-| Original post | 24k views · 238 likes · 11 reposts · 49 bookmarks · 26 replies (as of 2026-12-08) |
+| Original post | 72k views · 574 likes · 91 reposts · 97 bookmarks · 31 replies (as of 2026-12-09) |
 
 ## Output
 

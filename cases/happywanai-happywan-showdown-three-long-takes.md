@@ -9,7 +9,7 @@ HappyWanAI shares a collaboration film with @hq4ai: one showdown across three lo
 | Model | [HappyWan](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@HappyWanAI](https://x.com/HappyWanAI) |
-| Original post | 360k views · 118 likes · 10 reposts · 22 bookmarks · 21 replies (as of 2026-12-08) |
+| Original post | 930k views · 380 likes · 28 reposts · 86 bookmarks · 55 replies (as of 2026-12-09) |
 
 ## Output
 
