@@ -17,6 +17,8 @@ caravfxaigc shares a HappyWan (Black Falcon) clip: Seen from ground level, a gia
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/caravfxaigc-happywan-something-moves-in-the-dust)
 
+[![HappyWan: Something moves in the dust](https://files.evalcases.com/cases/caravfxaigc-happywan-something-moves-in-the-dust/x-image-066296d42287.jpg)](https://www.evalcases.com/cases/caravfxaigc-happywan-something-moves-in-the-dust)
+
 ---
 [Original post](https://x.com/caravfxaigc/status/2129198755140468867) by @caravfxaigc · added to VibeBench on 2026-12-09 · [View on evalcases.com](https://www.evalcases.com/cases/caravfxaigc-happywan-something-moves-in-the-dust)
 

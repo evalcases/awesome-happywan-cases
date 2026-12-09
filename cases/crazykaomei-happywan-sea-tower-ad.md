@@ -17,6 +17,8 @@ CrazyKaomei shares a 45-second HappyWan clip made on Renoise of a stacked tower 
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/crazykaomei-happywan-sea-tower-ad)
 
+[![HappyWan: Stacked Sea Tower in a Storm](https://files.evalcases.com/cases/crazykaomei-happywan-sea-tower-ad/x-image-9e29203e7094.jpg)](https://www.evalcases.com/cases/crazykaomei-happywan-sea-tower-ad)
+
 ---
 [Original post](https://x.com/CrazyKaomei/status/2130174785732899012) by @CrazyKaomei · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/crazykaomei-happywan-sea-tower-ad)
 

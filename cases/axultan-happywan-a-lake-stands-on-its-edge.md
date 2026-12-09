@@ -9,7 +9,7 @@ axultan shares a HappyWan (Black Falcon) clip: A cow drinks from a wall of water
 | Model | [HappyWan](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@axultan](https://x.com/axultan) |
-| Original post | 95k views · 1.1k likes · 111 reposts · 448 bookmarks · 63 replies (as of 2026-12-08) |
+| Original post | 99k views · 1.1k likes · 110 reposts · 463 bookmarks · 63 replies (as of 2026-12-09) |
 
 ## Output
 
