@@ -9,7 +9,7 @@ Early HappyWan test focused on 45-second consistency with a chill, colorful scen
 | Model | [HappyWan](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ToshiArte](https://x.com/ToshiArte) |
-| Original post | 1.5k views · 71 likes · 4 reposts · 5 bookmarks · 15 replies (as of 2026-12-08) |
+| Original post | 2.6k views · 109 likes · 6 reposts · 7 bookmarks · 28 replies (as of 2026-12-09) |
 
 ## Output
 

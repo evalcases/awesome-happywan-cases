@@ -9,7 +9,7 @@ Anime Malfoid extras short made entirely in one HappyWan generation on Higgsfiel
 | Model | [HappyWan](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@shishirdotai](https://x.com/shishirdotai) |
-| Original post | 3.6k views · 376 likes · 54 reposts · 118 bookmarks · 3 replies (as of 2026-12-08) |
+| Original post | 5.4k views · 529 likes · 81 reposts · 167 bookmarks · 5 replies (as of 2026-12-09) |
 
 ## Output
 
