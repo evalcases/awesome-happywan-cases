@@ -10,7 +10,7 @@ EianLu shares a HappyWan (Black Falcon) clip: The classic bicycle test becomes a
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | One-shot |
 | Author | [@EianLu](https://x.com/EianLu) |
-| Original post | 8.1k views · 47 likes · 4 reposts · 24 bookmarks · 17 replies (as of 2026-12-08) |
+| Original post | 8.2k views · 49 likes · 4 reposts · 24 bookmarks · 17 replies (as of 2026-12-09) |
 
 ## Output
 
