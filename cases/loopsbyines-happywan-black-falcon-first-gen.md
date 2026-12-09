@@ -10,7 +10,7 @@ loopsbyines shares a first Happy Wan generation on Higgsfield after noting Black
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | One-shot |
 | Author | [@loopsbyines](https://x.com/loopsbyines) |
-| Original post | 6k views · 174 likes · 162 reposts · 11 bookmarks · 2 replies (as of 2026-12-08) |
+| Original post | 11k views · 222 likes · 180 reposts · 21 bookmarks · 4 replies (as of 2026-12-08) |
 
 ## Output
 

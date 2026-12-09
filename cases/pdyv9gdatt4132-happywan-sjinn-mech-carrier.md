@@ -1,0 +1,23 @@
+# HappyWan: Mech on an Aircraft Carrier
+
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/pdyv9gdatt4132-happywan-sjinn-mech-carrier
+
+PDyv9gdatT4132 shares a Happy Wan test from sjinn of a giant mech standing on an aircraft carrier deck.
+
+| | |
+|---|---|
+| Model | [HappyWan](../README.md) |
+| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Author | [@PDyv9gdatT4132](https://x.com/PDyv9gdatT4132) |
+| Original post | 7.1k views · 91 likes · 12 reposts · 17 bookmarks · 2 replies (as of 2026-12-09) |
+
+## Output
+
+[![HappyWan: Mech on an Aircraft Carrier — watch on VibeBench](https://files.evalcases.com/cases/pdyv9gdatt4132-happywan-sjinn-mech-carrier/x-image-f6ac0fd9aa94.jpg)](https://www.evalcases.com/cases/pdyv9gdatt4132-happywan-sjinn-mech-carrier)
+
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/pdyv9gdatt4132-happywan-sjinn-mech-carrier)
+
+---
+[Original post](https://x.com/PDyv9gdatT4132/status/2130162677930742163) by @PDyv9gdatT4132 · added to VibeBench on 2026-12-09 · [View on evalcases.com](https://www.evalcases.com/cases/pdyv9gdatt4132-happywan-sjinn-mech-carrier)
+
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

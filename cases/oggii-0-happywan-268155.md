@@ -1,0 +1,23 @@
+# A lone warrior. A terrifying force rising from the depths. And a battle that feels straigh…
+
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/oggii-0-happywan-268155
+
+@oggii_0 分享了一条 HappyWan 视频。
+
+| | |
+|---|---|
+| Model | [HappyWan](../README.md) |
+| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Author | [@oggii_0](https://x.com/oggii_0) |
+| Original post | 675 views · 119 likes · 4 reposts · 48 bookmarks · 3 replies (as of 2026-12-08) |
+
+## Output
+
+[![A lone warrior. A terrifying force rising from the depths. And a battle that feels straigh… — watch on VibeBench](https://files.evalcases.com/cases/oggii-0-happywan-268155/x-image-56ff823bb362.jpg)](https://www.evalcases.com/cases/oggii-0-happywan-268155)
+
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/oggii-0-happywan-268155)
+
+---
+[Original post](https://x.com/oggii_0/status/2130305060861268155) by @oggii_0 · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/oggii-0-happywan-268155)
+
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

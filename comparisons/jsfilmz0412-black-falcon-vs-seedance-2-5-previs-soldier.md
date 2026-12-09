@@ -9,7 +9,7 @@ JSFILMZ compared Black Falcon / HappyWan and Seedance 2.5 side-by-side from a pr
 | Models | [HappyWan](../README.md) vs [Seedance 2.5](https://github.com/evalcases/awesome-seedance-2-5-cases) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@JSFILMZ0412](https://x.com/JSFILMZ0412) |
-| Original post | 6.9k views · 71 likes · 4 reposts · 35 bookmarks · 12 replies (as of 2026-12-08) |
+| Original post | 7.4k views · 73 likes · 4 reposts · 37 bookmarks · 14 replies (as of 2026-12-09) |
 
 ## Side-by-side output
 

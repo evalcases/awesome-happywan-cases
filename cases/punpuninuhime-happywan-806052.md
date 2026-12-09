@@ -1,0 +1,23 @@
+# 猫ちゃんがなぜかゴロゴロ音を鳴らすとお花が咲くってぜひ家にもきてほしい🐱♡
+
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/punpuninuhime-happywan-806052
+
+@PUNPUNinuhime 分享了一条 HappyWan 视频。
+
+| | |
+|---|---|
+| Model | [HappyWan](../README.md) |
+| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Author | [@PUNPUNinuhime](https://x.com/PUNPUNinuhime) |
+| Original post | 286 views · 51 likes · 1 reposts · 0 bookmarks · 0 replies (as of 2026-12-08) |
+
+## Output
+
+[![猫ちゃんがなぜかゴロゴロ音を鳴らすとお花が咲くってぜひ家にもきてほしい🐱♡ — watch on VibeBench](https://files.evalcases.com/cases/punpuninuhime-happywan-806052/x-image-2365196a387c.jpg)](https://www.evalcases.com/cases/punpuninuhime-happywan-806052)
+
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/punpuninuhime-happywan-806052)
+
+---
+[Original post](https://x.com/PUNPUNinuhime/status/2130151220077806052) by @PUNPUNinuhime · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/punpuninuhime-happywan-806052)
+
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-happywan-cases/issues/new)._

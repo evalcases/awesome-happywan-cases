@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
+| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@0xInk_](https://x.com/0xInk_) |
 | Original post | 3.2k views · 98 likes · 3 reposts · 22 bookmarks · 15 replies (as of 2026-12-08) |
 
