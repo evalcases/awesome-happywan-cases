@@ -10,7 +10,7 @@ adilinthewild shares a HappyWan (Black Falcon) clip: Men in towels gather around
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | One-shot |
 | Author | [@adilinthewild](https://x.com/adilinthewild) |
-| Original post | 51k views · 373 likes · 72 reposts · 133 bookmarks · 32 replies (as of 2026-12-08) |
+| Original post | 54k views · 379 likes · 71 reposts · 135 bookmarks · 32 replies (as of 2026-12-09) |
 
 ## Output
 

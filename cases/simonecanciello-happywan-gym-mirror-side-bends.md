@@ -23,6 +23,8 @@ simonecanciello shares a HappyWan (Black Falcon) clip: A vertical gym clip cuts 
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/simonecanciello-happywan-gym-mirror-side-bends)
 
+[![HappyWan: Gym mirror side bends](https://files.evalcases.com/cases/simonecanciello-happywan-gym-mirror-side-bends/x-image-13bf6dc7fece.jpg)](https://www.evalcases.com/cases/simonecanciello-happywan-gym-mirror-side-bends)
+
 ---
 [Original post](https://x.com/simonecanciello/status/2129991220868813283) by @simonecanciello · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/simonecanciello-happywan-gym-mirror-side-bends)
 
