@@ -17,6 +17,10 @@ mirochill shares a HappyWan (Black Falcon) clip: A player in red controls the ba
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/mirochill-happywan-under-the-stadium-lights)
 
+[![HappyWan: Under the stadium lights — watch on VibeBench](https://files.evalcases.com/cases/mirochill-happywan-under-the-stadium-lights/x-image-c1b6641cb7b8.jpg)](https://www.evalcases.com/cases/mirochill-happywan-under-the-stadium-lights)
+
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/mirochill-happywan-under-the-stadium-lights)
+
 ---
 [Original post](https://x.com/mirochill/status/2128980293163917553) by @mirochill · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/mirochill-happywan-under-the-stadium-lights)
 

@@ -9,7 +9,7 @@ ozansihay shares a HappyWan (Black Falcon) clip: Hunters lead a creature across 
 | Model | [HappyWan](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ozansihay](https://x.com/ozansihay) |
-| Original post | 8.4k views · 77 likes · 1 reposts · 31 bookmarks · 11 replies (as of 2026-12-08) |
+| Original post | 8.9k views · 80 likes · 1 reposts · 32 bookmarks · 11 replies (as of 2026-12-09) |
 
 ## Prompt
 

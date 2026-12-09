@@ -17,6 +17,8 @@ GeekCatX shares a HappyWan (Black Falcon) clip: A worker in a hard hat turns to 
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/geekcatx-happywan-the-night-shift-at-sea)
 
+[![HappyWan: The night shift at sea](https://files.evalcases.com/cases/geekcatx-happywan-the-night-shift-at-sea/x-image-066296d42287.jpg)](https://www.evalcases.com/cases/geekcatx-happywan-the-night-shift-at-sea)
+
 ---
 [Original post](https://x.com/GeekCatX/status/2129186948379967840) by @GeekCatX · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/geekcatx-happywan-the-night-shift-at-sea)
 

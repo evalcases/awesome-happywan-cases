@@ -17,6 +17,10 @@ ModengSir shares a HappyWan (Black Falcon) clip: Small woodland animals gather a
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/modengsir-happywan-woodland-friends-and-a-red-berry)
 
+[![HappyWan: Woodland friends and a red berry — watch on VibeBench](https://files.evalcases.com/cases/modengsir-happywan-woodland-friends-and-a-red-berry/x-image-445c329cafbb.jpg)](https://www.evalcases.com/cases/modengsir-happywan-woodland-friends-and-a-red-berry)
+
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/modengsir-happywan-woodland-friends-and-a-red-berry)
+
 ---
 [Original post](https://x.com/ModengSir/status/2129152518433222969) by @ModengSir · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/modengsir-happywan-woodland-friends-and-a-red-berry)
 
