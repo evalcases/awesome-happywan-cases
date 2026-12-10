@@ -9,7 +9,7 @@ Kashiko_AIart shares a HappyWan (Black Falcon) clip: A rooster fills the vertica
 | Model | [HappyWan](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Kashiko_AIart](https://x.com/Kashiko_AIart) |
-| Original post | 1.2k views · 58 likes · 7 reposts · 6 bookmarks · 5 replies (as of 2026-12-08) |
+| Original post | 1.7k views · 91 likes · 12 reposts · 9 bookmarks · 6 replies (as of 2026-12-09) |
 
 ## Output
 
