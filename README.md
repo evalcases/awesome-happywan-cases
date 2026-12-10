@@ -11,7 +11,7 @@ The best real-world HappyWan outputs people posted, picked by [EvalCases](https:
 **Code names:** Black Falcon (tested anonymously before launch)  
 **On EvalCases:** https://www.evalcases.com/models/happywan
 
-## Cases (240)
+## Cases (241)
 
 <table>
 <tr>
@@ -369,9 +369,12 @@ The best real-world HappyWan outputs people posted, picked by [EvalCases](https:
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/whitelapineai-happywan-024045"><img src="assets/thumbs/whitelapineai-happywan-024045.jpg" width="200" alt="THIS MIGHT BE THE MOST SATISFYING OBSTACLE COURSE EVER CREATED"></a><br><a href="cases/whitelapineai-happywan-024045.md">THIS MIGHT BE THE MOST SATISFYING OBSTACLE COURSE EVER CREATED</a> · 👍 10</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-happywan-2130173840131305916"><img src="assets/thumbs/gapscan-happywan-2130173840131305916.jpg" width="200" alt="HappyWan: 🚀 萌奈のAI動画朝活👩‍✈️🌍その8️⃣ 🚀"></a><br><a href="cases/gapscan-happywan-2130173840131305916.md">HappyWan: 🚀 萌奈のAI動画朝活👩‍✈️🌍その8️⃣ 🚀</a> · 👍 15</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/modengsir-happywan-scavenger-friends-in-the-autumn-woods"><img src="assets/thumbs/modengsir-happywan-scavenger-friends-in-the-autumn-woods.jpg" width="200" alt="HappyWan: Scavenger friends in the autumn woods"></a><br><a href="cases/modengsir-happywan-scavenger-friends-in-the-autumn-woods.md">HappyWan: Scavenger friends in the autumn woods</a> · 👍 12</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/xc5-happywan-843783"><img src="assets/thumbs/xc5-happywan-843783.jpg" width="200" alt="🏫 萌奈のAI動画朝活🎒☀️その1️⃣ 🏫"></a><br><a href="cases/xc5-happywan-843783.md">🏫 萌奈のAI動画朝活🎒☀️その1️⃣ 🏫</a> · 👍 10</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/xc5-happywan-756837"><img src="assets/thumbs/xc5-happywan-756837.jpg" width="200" alt="🌈 萌奈のAI動画朝活🏹☁️その7️⃣ 🌈"></a><br><a href="cases/xc5-happywan-756837.md">🌈 萌奈のAI動画朝活🏹☁️その7️⃣ 🌈</a> · 👍 4</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aicuteneko-happywan-happywan-668682"><img src="assets/thumbs/aicuteneko-happywan-happywan-668682.jpg" width="200" alt="HappyWan: 『あとひとつ、たおれる？』"></a><br><a href="cases/aicuteneko-happywan-happywan-668682.md">HappyWan: 『あとひとつ、たおれる？』</a> · 👍 0</td>
 </tr>
 </table>
