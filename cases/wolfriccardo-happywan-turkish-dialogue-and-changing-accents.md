@@ -7,7 +7,7 @@ WolfRiccardo shares a HappyWan (Black Falcon) clip: A news presenter opens this 
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@WolfRiccardo](https://x.com/WolfRiccardo) |
 | Original post | 127k views · 479 likes · 30 reposts · 441 bookmarks · 33 replies (as of 2026-12-09) |
 

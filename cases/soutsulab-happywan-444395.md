@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@SOUTSULab](https://x.com/SOUTSULab) |
 | Original post | 2.2k views · 57 likes · 1 reposts · 0 bookmarks · 0 replies (as of 2026-12-11) |
 

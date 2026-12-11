@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@PUNPUNinuhime](https://x.com/PUNPUNinuhime) |
 | Original post | 4.3k views · 51 likes · 1 reposts · 0 bookmarks · 0 replies (as of 2026-12-11) |
 

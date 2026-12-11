@@ -7,7 +7,7 @@ WolfRiccardo shares a HappyWan (Black Falcon) clip: A man eats outdoors in a coa
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@WolfRiccardo](https://x.com/WolfRiccardo) |
 | Original post | 968k views · 761 likes · 33 reposts · 619 bookmarks · 44 replies (as of 2026-12-09) |
 

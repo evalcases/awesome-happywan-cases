@@ -7,7 +7,7 @@ TomaAIbijo shares a HappyWan (Black Falcon) clip: The video opens tight on a per
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@TomaAIbijo](https://x.com/TomaAIbijo) |
 | Original post | 8.6k views · 64 likes · 3 reposts · 16 bookmarks · 1 replies (as of 2026-12-09) |
 

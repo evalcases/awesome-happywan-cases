@@ -7,7 +7,7 @@ szounft shares a HappyWan (Black Falcon) clip: A girl leaves her cocoa behind to
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@szounft](https://x.com/szounft) |
 | Original post | 2.6k views · 51 likes · 1 reposts · 1 bookmarks · 0 replies (as of 2026-12-09) |
 

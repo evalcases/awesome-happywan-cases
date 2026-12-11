@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@ZephyraLeigh](https://x.com/ZephyraLeigh) |
 | Original post | 11k views · 90 likes · 0 reposts · 1 bookmarks · 4 replies (as of 2026-12-11) |
 

@@ -7,7 +7,7 @@ Creator calls HappyWan the best model tried yet, sharing a full-movie preview cl
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@OdinLovis](https://x.com/OdinLovis) |
 | Original post | 9.5k views · 152 likes · 9 reposts · 63 bookmarks · 12 replies (as of 2026-12-09) |
 

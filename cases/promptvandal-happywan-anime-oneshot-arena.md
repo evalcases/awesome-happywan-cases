@@ -7,7 +7,7 @@ A full anime scene shared from Higgsfield Arena, claimed as a single HappyWan ge
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@promptvandal](https://x.com/promptvandal) |
 | Original post | 48k views · 998 likes · 261 reposts · 363 bookmarks · 21 replies (as of 2026-12-09) |
 

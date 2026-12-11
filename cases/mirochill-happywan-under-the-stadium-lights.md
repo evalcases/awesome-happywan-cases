@@ -7,7 +7,7 @@ mirochill shares a HappyWan (Black Falcon) clip: A player in red controls the ba
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@mirochill](https://x.com/mirochill) |
 | Original post | 12k views · 50 likes · 3 reposts · 15 bookmarks · 4 replies (as of 2026-12-09) |
 

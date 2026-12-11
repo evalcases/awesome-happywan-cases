@@ -7,7 +7,7 @@ PDyv9gdatT4132 shares a Happy Wan test from sjinn of a giant mech standing on an
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@PDyv9gdatT4132](https://x.com/PDyv9gdatT4132) |
 | Original post | 7.1k views · 91 likes · 12 reposts · 17 bookmarks · 2 replies (as of 2026-12-09) |
 

@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@oggii_0](https://x.com/oggii_0) |
 | Original post | 54k views · 569 likes · 8 reposts · 85 bookmarks · 7 replies (as of 2026-12-11) |
 

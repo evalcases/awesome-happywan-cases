@@ -7,7 +7,7 @@ wiliam_web3 shared a HappyWan clip. She saved him once, now he guards her foreve
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@wiliam_web3](https://x.com/wiliam_web3) |
 | Original post | 343k views · 3.2k likes · 258 reposts · 1k bookmarks · 22 replies (as of 2026-12-10) |
 

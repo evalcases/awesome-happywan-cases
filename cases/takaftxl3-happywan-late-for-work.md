@@ -7,7 +7,7 @@ Takaftxl3 shares a HappyWan (Black Falcon) clip: The character checks the time a
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Takaftxl3](https://x.com/Takaftxl3) |
 | Original post | 1.8k views · 62 likes · 5 reposts · 2 bookmarks · 7 replies (as of 2026-12-09) |
 

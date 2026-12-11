@@ -7,7 +7,7 @@ Naonekozamurai shares a HappyWan (Black Falcon) clip: White wings spread across 
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Naonekozamurai](https://x.com/Naonekozamurai) |
 | Original post | 3.6k views · 61 likes · 6 reposts · 10 bookmarks · 11 replies (as of 2026-12-09) |
 

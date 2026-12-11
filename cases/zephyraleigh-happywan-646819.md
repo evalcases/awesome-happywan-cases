@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@ZephyraLeigh](https://x.com/ZephyraLeigh) |
 | Original post | 7.8k views · 88 likes · 1 reposts · 0 bookmarks · 0 replies (as of 2026-12-11) |
 

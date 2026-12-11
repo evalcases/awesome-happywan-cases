@@ -7,7 +7,7 @@ simonecanciello shares a HappyWan (Black Falcon) clip: A vertical gym clip cuts 
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@simonecanciello](https://x.com/simonecanciello) |
 | Original post | 133k views · 889 likes · 41 reposts · 1.8k bookmarks · 56 replies (as of 2026-12-09) |
 

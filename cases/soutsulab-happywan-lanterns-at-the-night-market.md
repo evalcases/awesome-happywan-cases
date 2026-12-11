@@ -7,7 +7,7 @@ SOUTSULab shares a HappyWan (Black Falcon) clip: A woman carries a paper lantern
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@SOUTSULab](https://x.com/SOUTSULab) |
 | Original post | 2.3k views · 57 likes · 1 reposts · 0 bookmarks · 0 replies (as of 2026-12-09) |
 

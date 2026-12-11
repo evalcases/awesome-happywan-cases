@@ -7,7 +7,7 @@ Soranlan shares a HappyWan (Black Falcon) clip: The blades cross before a circul
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Soranlan](https://x.com/Soranlan) |
 | Original post | 17k views · 177 likes · 11 reposts · 74 bookmarks · 37 replies (as of 2026-12-09) |
 

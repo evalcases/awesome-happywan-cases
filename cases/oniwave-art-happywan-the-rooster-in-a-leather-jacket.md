@@ -7,7 +7,7 @@ oniwave_art shares a HappyWan (Black Falcon) clip: A leather-clad rooster steps 
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@oniwave_art](https://x.com/oniwave_art) |
 | Original post | 29k views · 399 likes · 203 reposts · 78 bookmarks · 17 replies (as of 2026-12-09) |
 

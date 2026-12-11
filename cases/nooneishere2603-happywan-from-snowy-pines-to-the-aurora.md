@@ -7,7 +7,7 @@ NoOneIsHere2603 shares a HappyWan (Black Falcon) clip: The view moves through sn
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@NoOneIsHere2603](https://x.com/NoOneIsHere2603) |
 | Original post | 1.8k views · 77 likes · 3 reposts · 12 bookmarks · 60 replies (as of 2026-12-09) |
 

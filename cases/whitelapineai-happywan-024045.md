@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@whitelapineAI](https://x.com/whitelapineAI) |
 | Original post | 5.2k views · 10 likes · 0 reposts · 4 bookmarks · 1 replies (as of 2026-12-09) |
 
