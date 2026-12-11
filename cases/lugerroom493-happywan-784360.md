@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@lugerroom493](https://x.com/lugerroom493) |
-| Original post | 460 views · 61 likes · 14 reposts · 0 bookmarks · 2 replies (as of 2026-12-09) |
+| Original post | 602 views · 82 likes · 17 reposts · 1 bookmarks · 3 replies (as of 2026-12-11) |
 
 ## Output
 
