@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Rukon__Kholifa](https://x.com/Rukon__Kholifa) |
-| Original post | 11k views · 164 likes · 3 reposts · 1 bookmarks · 110 replies (as of 2026-12-08) |
+| Original post | 81k views · 445 likes · 8 reposts · 1 bookmarks · 275 replies (as of 2026-12-11) |
 
 ## Output
 

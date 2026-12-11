@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Yonohitomi](https://x.com/Yonohitomi) |
-| Original post | 2.1k views · 60 likes · 3 reposts · 11 bookmarks · 2 replies (as of 2026-12-08) |
+| Original post | 5k views · 116 likes · 5 reposts · 20 bookmarks · 4 replies (as of 2026-12-11) |
 
 ## Output
 
