@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@adilinthewild](https://x.com/adilinthewild) |
 | Original post | 72k views · 831 likes · 317 reposts · 190 bookmarks · 75 replies (as of 2026-12-11) |
 

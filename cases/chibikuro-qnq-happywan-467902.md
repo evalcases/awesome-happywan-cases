@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@CHIBIKURO_QnQ](https://x.com/CHIBIKURO_QnQ) |
 | Original post | 2.4k views · 52 likes · 2 reposts · 1 bookmarks · 0 replies (as of 2026-12-11) |
 

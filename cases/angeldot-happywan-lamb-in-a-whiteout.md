@@ -7,8 +7,7 @@ angeldot_ shares a HappyWan (Black Falcon) clip: A shepherd gathers a lamb to hi
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
-| Tags | One-shot |
+| Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@angeldot_](https://x.com/angeldot_) |
 | Original post | 9.7k views · 91 likes · 1 reposts · 3 bookmarks · 3 replies (as of 2026-12-09) |
 

@@ -7,7 +7,7 @@ hungrycomposer shared a HappyWan clip. THE RUNAWAY GUITARIST 🎸 One guitarist.
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@hungrycomposer](https://x.com/hungrycomposer) |
 | Original post | 954 views · 86 likes · 15 reposts · 3 bookmarks · 47 replies (as of 2026-12-10) |
 

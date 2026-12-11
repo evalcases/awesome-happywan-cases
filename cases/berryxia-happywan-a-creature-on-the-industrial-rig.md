@@ -7,7 +7,7 @@ berryxia shares a HappyWan (Black Falcon) clip: A dark creature towers over the 
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@berryxia](https://x.com/berryxia) |
 | Original post | 17k views · 92 likes · 12 reposts · 42 bookmarks · 13 replies (as of 2026-12-09) |
 

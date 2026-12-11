@@ -7,7 +7,7 @@ kattlatte shares a HappyWan (Black Falcon) clip: A blonde figure follows points 
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@kattlatte](https://x.com/kattlatte) |
 | Original post | 18k views · 506 likes · 61 reposts · 139 bookmarks · 47 replies (as of 2026-12-09) |
 

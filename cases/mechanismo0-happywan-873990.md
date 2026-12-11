@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Mechanismo0](https://x.com/Mechanismo0) |
 | Original post | 840 views · 52 likes · 4 reposts · 4 bookmarks · 5 replies (as of 2026-12-11) |
 

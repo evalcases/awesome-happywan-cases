@@ -7,9 +7,9 @@
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@beat_flickers](https://x.com/beat_flickers) |
-| Original post | 9.3k views · 28 likes · 4 reposts · 5 bookmarks · 1 replies (as of 2026-12-08) |
+| Original post | 18k views · 54 likes · 10 reposts · 11 bookmarks · 1 replies (as of 2026-12-11) |
 
 ## Output
 

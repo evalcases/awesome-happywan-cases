@@ -7,7 +7,7 @@ im_shahid7 shares The monster Attack, a stormy coastal city scene made with Happ
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@im_shahid7](https://x.com/im_shahid7) |
 | Original post | 9.3k views · 186 likes · 7 reposts · 2 bookmarks · 28 replies (as of 2026-12-09) |
 

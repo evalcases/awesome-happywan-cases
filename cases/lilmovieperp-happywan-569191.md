@@ -7,9 +7,9 @@
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@lilmovieperp](https://x.com/lilmovieperp) |
-| Original post | 2.1k views · 138 likes · 8 reposts · 36 bookmarks · 13 replies (as of 2026-12-08) |
+| Original post | 14k views · 746 likes · 60 reposts · 240 bookmarks · 39 replies (as of 2026-12-11) |
 
 ## Output
 

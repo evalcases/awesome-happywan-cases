@@ -7,7 +7,7 @@ Lonely__MH shares a HappyWan (Black Falcon) clip: A red-robed figure stands betw
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Lonely__MH](https://x.com/Lonely__MH) |
 | Original post | 82k views · 266 likes · 35 reposts · 289 bookmarks · 55 replies (as of 2026-12-09) |
 

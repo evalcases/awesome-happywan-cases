@@ -7,7 +7,7 @@ axultan shares a HappyWan (Black Falcon) clip: A stylized pink helicopter passes
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@axultan](https://x.com/axultan) |
 | Original post | 76k views · 448 likes · 67 reposts · 159 bookmarks · 35 replies (as of 2026-12-09) |
 

@@ -7,7 +7,7 @@ MahiraEhan shares a HappyWan clip of a schoolgirl facing a larger opponent on a 
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@MahiraEhan](https://x.com/MahiraEhan) |
 | Original post | 6.8k views · 227 likes · 42 reposts · 26 bookmarks · 39 replies (as of 2026-12-09) |
 

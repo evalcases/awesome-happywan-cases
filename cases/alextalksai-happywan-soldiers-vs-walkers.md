@@ -7,7 +7,7 @@ alextalksai shares a Higgsfield HappyWan battle clip of soldiers fighting amid s
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@alextalksai](https://x.com/alextalksai) |
 | Original post | 24k views · 287 likes · 8 reposts · 89 bookmarks · 1 replies (as of 2026-12-09) |
 

@@ -7,7 +7,7 @@ chetaslua shares a HappyWan (Black Falcon) clip: Flames light the cranes as the 
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@chetaslua](https://x.com/chetaslua) |
 | Original post | 142k views · 947 likes · 55 reposts · 412 bookmarks · 88 replies (as of 2026-12-09) |
 

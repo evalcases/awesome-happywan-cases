@@ -7,7 +7,7 @@ CrazyKaomei shares a 45-second HappyWan clip made on Renoise of a stacked tower 
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@CrazyKaomei](https://x.com/CrazyKaomei) |
 | Original post | 60k views · 68 likes · 6 reposts · 49 bookmarks · 28 replies (as of 2026-12-09) |
 

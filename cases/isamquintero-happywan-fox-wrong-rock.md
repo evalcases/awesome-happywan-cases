@@ -7,7 +7,7 @@ isamquintero shares a HappyWan clip made on Higgsfield, “The fox that chose th
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@isamquintero](https://x.com/isamquintero) |
 | Original post | 8.9k views · 34 likes · 5 reposts · 7 bookmarks · 1 replies (as of 2026-12-09) |
 

@@ -7,7 +7,7 @@ MaAyyoub shares a HappyWan (Black Falcon) clip: The camera follows a horned figu
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@MaAyyoub](https://x.com/MaAyyoub) |
 | Original post | 7.5k views · 101 likes · 6 reposts · 35 bookmarks · 10 replies (as of 2026-12-09) |
 

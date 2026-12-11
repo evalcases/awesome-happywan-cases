@@ -7,7 +7,7 @@ adilinthewild shares a HappyWan (Black Falcon) clip: The city is shown first fro
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@adilinthewild](https://x.com/adilinthewild) |
 | Original post | 47k views · 627 likes · 216 reposts · 235 bookmarks · 24 replies (as of 2026-12-09) |
 

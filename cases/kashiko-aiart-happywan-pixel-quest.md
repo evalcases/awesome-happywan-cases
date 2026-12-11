@@ -7,7 +7,7 @@ Kashiko_AIart shares ドット風クエスト, a Higgsfield HappyWan clip, and s
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Kashiko_AIart](https://x.com/Kashiko_AIart) |
 | Original post | 2k views · 53 likes · 7 reposts · 3 bookmarks · 4 replies (as of 2026-12-09) |
 

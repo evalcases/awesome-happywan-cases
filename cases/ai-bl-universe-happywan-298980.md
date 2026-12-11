@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@ai_bl_universe](https://x.com/ai_bl_universe) |
 | Original post | 5.4k views · 382 likes · 48 reposts · 143 bookmarks · 3 replies (as of 2026-12-11) |
 

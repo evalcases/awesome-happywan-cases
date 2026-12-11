@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@guidfv](https://x.com/guidfv) |
 | Original post | 6.4k views · 86 likes · 3 reposts · 40 bookmarks · 3 replies (as of 2026-12-11) |
 

@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@Caden_Flux](https://x.com/Caden_Flux) |
 | Original post | 28k views · 230 likes · 2 reposts · 3 bookmarks · 45 replies (as of 2026-12-11) |
 

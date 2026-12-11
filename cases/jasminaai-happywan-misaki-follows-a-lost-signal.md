@@ -7,7 +7,7 @@ JasminaAi shares a HappyWan (Black Falcon) clip: The portrait-format chase cuts 
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@JasminaAi](https://x.com/JasminaAi) |
 | Original post | 6.1k views · 102 likes · 8 reposts · 39 bookmarks · 1 replies (as of 2026-12-09) |
 
