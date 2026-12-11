@@ -7,7 +7,7 @@ Mightyking compared Seedance 2.5 and Happy WAN on a one-shot RYZE claymation ad 
 | | |
 |---|---|
 | Models | [Seedance 2.5](https://github.com/evalcases/awesome-seedance-2-5-cases) vs [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
+| Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@mightyking](https://x.com/mightyking) |
 | Original post | 12k views · 114 likes · 3 reposts · 69 bookmarks · 12 replies (as of 2026-12-09) |
 

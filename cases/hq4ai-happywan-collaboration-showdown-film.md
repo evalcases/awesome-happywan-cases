@@ -7,7 +7,7 @@ hq4ai shares the first collaboration film with HappyWan, a cold-weapon showdown 
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@hq4ai](https://x.com/hq4ai) |
 | Original post | 37k views · 404 likes · 40 reposts · 157 bookmarks · 69 replies (as of 2026-12-09) |
 

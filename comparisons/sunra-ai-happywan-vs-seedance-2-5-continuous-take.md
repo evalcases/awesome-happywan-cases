@@ -7,7 +7,7 @@ Sunra compared HappyWan and Seedance 2.5 on the same prompt with zero cuts and o
 | | |
 |---|---|
 | Models | [HappyWan](../README.md) vs [Seedance 2.5](https://github.com/evalcases/awesome-seedance-2-5-cases) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
+| Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@sunra_ai](https://x.com/sunra_ai) |
 | Original post | 7.9k views · 16 likes · 2 reposts · 2 bookmarks · 1 replies (as of 2026-12-09) |
 

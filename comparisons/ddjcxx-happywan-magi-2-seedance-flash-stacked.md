@@ -7,7 +7,7 @@ DDJCXX stacks three 15-second one-take clips from the same prompt and two refere
 | | |
 |---|---|
 | Models | [HappyWan](../README.md) vs [MAGI-2](https://github.com/evalcases/awesome-magi-2-cases) vs [Seedance 2.5 Flash](https://www.evalcases.com/models/seedance-2-5-flash) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
+| Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@DDJCXX](https://x.com/DDJCXX) |
 | Original post | 5.3k views · 8 likes · 2 reposts · 2 bookmarks · 6 replies (as of 2026-12-11) |
 

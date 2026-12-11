@@ -7,7 +7,7 @@ MaAyyoub shares a HappyWan (Black Falcon) clip: A close-up pulls back to reveal 
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@MaAyyoub](https://x.com/MaAyyoub) |
 | Original post | 3.5k views · 79 likes · 6 reposts · 17 bookmarks · 10 replies (as of 2026-12-09) |
 

@@ -7,7 +7,7 @@ Timmysofine shares a HappyWan (Black Falcon) clip: A runner speaks toward the ca
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@Timmysofine](https://x.com/Timmysofine) |
 | Original post | 2.6k views · 73 likes · 18 reposts · 27 bookmarks · 9 replies (as of 2026-12-09) |
 

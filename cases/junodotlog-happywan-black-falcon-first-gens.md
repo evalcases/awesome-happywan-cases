@@ -7,7 +7,7 @@ junodotlog posts an early HappyWan generation after identifying Black Falcon as 
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Tags | One-shot |
 | Author | [@junodotlog](https://x.com/junodotlog) |
 | Original post | 106k views · 756 likes · 103 reposts · 475 bookmarks · 9 replies (as of 2026-12-08) |

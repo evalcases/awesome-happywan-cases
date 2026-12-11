@@ -7,7 +7,7 @@ varien shares a HappyWan (Black Falcon) clip: A performer in headphones sings in
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@varien](https://x.com/varien) |
 | Original post | 6k views · 77 likes · 4 reposts · 34 bookmarks · 8 replies (as of 2026-12-09) |
 

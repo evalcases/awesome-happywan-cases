@@ -7,7 +7,7 @@ berryxia shares a HappyWan (Black Falcon) clip: A silver-haired character moves 
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@berryxia](https://x.com/berryxia) |
 | Original post | 12k views · 19 likes · 2 reposts · 6 bookmarks · 10 replies (as of 2026-12-09) |
 

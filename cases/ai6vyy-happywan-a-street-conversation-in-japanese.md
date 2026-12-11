@@ -7,7 +7,7 @@ ai6vyy shares a HappyWan (Black Falcon) clip: A woman approaches the camera in a
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@ai6vyy](https://x.com/ai6vyy) |
 | Original post | 4.3k views · 55 likes · 2 reposts · 24 bookmarks · 0 replies (as of 2026-12-09) |
 

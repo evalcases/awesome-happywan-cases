@@ -7,7 +7,7 @@ ZoSan_fish shares an Assassin's Creed AU test made with Happywan.
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@ZoSan_fish](https://x.com/ZoSan_fish) |
 | Original post | 26k views · 1k likes · 159 reposts · 379 bookmarks · 26 replies (as of 2026-12-09) |
 

@@ -7,7 +7,7 @@ mirochill shares a HappyWan (Black Falcon) clip: A dark courtyard, pedestrians a
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@mirochill](https://x.com/mirochill) |
 | Original post | 8.8k views · 109 likes · 8 reposts · 43 bookmarks · 2 replies (as of 2026-12-09) |
 

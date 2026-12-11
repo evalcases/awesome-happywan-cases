@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@beefnoode](https://x.com/beefnoode) |
 | Original post | 5.4k views · 43 likes · 4 reposts · 20 bookmarks · 15 replies (as of 2026-12-11) |
 

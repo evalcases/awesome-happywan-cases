@@ -7,7 +7,7 @@ benyuls posts an early HappyWan generation after learning Black Falcon is HappyW
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Tags | One-shot |
 | Author | [@benyuls](https://x.com/benyuls) |
 | Original post | 27k views · 120 likes · 10 reposts · 14 bookmarks · 7 replies (as of 2026-12-08) |

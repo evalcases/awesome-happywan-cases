@@ -7,7 +7,7 @@ ozansihay shares a HappyWan (Black Falcon) clip: A reporter holds a microphone o
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@ozansihay](https://x.com/ozansihay) |
 | Original post | 56k views · 579 likes · 21 reposts · 250 bookmarks · 56 replies (as of 2026-12-09) |
 

@@ -7,7 +7,7 @@ ozansihay shares a HappyWan aerial of the Galata Tower and says some videos have
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@ozansihay](https://x.com/ozansihay) |
 | Original post | 11k views · 106 likes · 0 reposts · 60 bookmarks · 16 replies (as of 2026-12-09) |
 

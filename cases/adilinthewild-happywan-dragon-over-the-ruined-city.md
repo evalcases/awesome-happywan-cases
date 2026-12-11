@@ -7,7 +7,7 @@ adilinthewild shares a HappyWan (Black Falcon) clip: A dragon cuts through the m
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@adilinthewild](https://x.com/adilinthewild) |
 | Original post | 53k views · 500 likes · 70 reposts · 214 bookmarks · 42 replies (as of 2026-12-09) |
 

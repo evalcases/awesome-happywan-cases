@@ -7,7 +7,7 @@ miloafk_ tried Happy Wan on Higgsfield and shared a 45-second one-shot clip argu
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Tags | One-shot |
 | Author | [@miloafk_](https://x.com/miloafk_) |
 | Original post | 5k views · 75 likes · 50 reposts · 7 bookmarks · 2 replies (as of 2026-12-08) |

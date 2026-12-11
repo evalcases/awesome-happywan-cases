@@ -7,7 +7,7 @@ hubie shares a HappyWan video right after fal launched the model, calling it a k
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Tags | One-shot |
 | Author | [@hubie](https://x.com/hubie) |
 | Original post | 2.7k views · 66 likes · 0 reposts · 3 bookmarks · 6 replies (as of 2026-12-08) |

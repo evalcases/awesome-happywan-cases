@@ -7,7 +7,7 @@ kicknost shares a HappyWan (Black Falcon) clip: A fantasy title card gives way t
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@kicknost](https://x.com/kicknost) |
 | Original post | 4.7k views · 56 likes · 14 reposts · 7 bookmarks · 11 replies (as of 2026-12-09) |
 

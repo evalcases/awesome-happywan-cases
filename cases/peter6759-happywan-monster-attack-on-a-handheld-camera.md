@@ -7,7 +7,7 @@ peter6759 shares a HappyWan (Black Falcon) clip: The shot shakes as a giant loom
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@peter6759](https://x.com/peter6759) |
 | Original post | 4.5k views · 83 likes · 4 reposts · 57 bookmarks · 6 replies (as of 2026-12-09) |
 

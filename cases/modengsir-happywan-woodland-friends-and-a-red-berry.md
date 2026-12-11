@@ -7,7 +7,7 @@ ModengSir shares a HappyWan (Black Falcon) clip: Small woodland animals gather a
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@ModengSir](https://x.com/ModengSir) |
 | Original post | 5.6k views · 19 likes · 1 reposts · 8 bookmarks · 10 replies (as of 2026-12-09) |
 

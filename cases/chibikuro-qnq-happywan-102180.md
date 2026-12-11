@@ -7,9 +7,9 @@
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@CHIBIKURO_QnQ](https://x.com/CHIBIKURO_QnQ) |
-| Original post | 2.6k views · 54 likes · 3 reposts · 1 bookmarks · 0 replies (as of 2026-12-08) |
+| Original post | 3.1k views · 54 likes · 2 reposts · 1 bookmarks · 0 replies (as of 2026-12-11) |
 
 ## Output
 

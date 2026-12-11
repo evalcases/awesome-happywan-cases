@@ -7,7 +7,7 @@ FiniYang shares a HappyWan (Black Falcon) clip: The creator describes ten camera
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Tags | One-shot |
 | Author | [@FiniYang](https://x.com/FiniYang) |
 | Original post | 11k views · 60 likes · 6 reposts · 30 bookmarks · 25 replies (as of 2026-12-09) |

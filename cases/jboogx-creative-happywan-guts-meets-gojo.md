@@ -7,7 +7,7 @@ jboogx_creative shares a HappyWan (Black Falcon) clip: Red light silhouettes a g
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@jboogx_creative](https://x.com/jboogx_creative) |
 | Original post | 6.2k views · 134 likes · 15 reposts · 31 bookmarks · 16 replies (as of 2026-12-09) |
 

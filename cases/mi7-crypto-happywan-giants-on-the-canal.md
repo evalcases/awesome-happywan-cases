@@ -7,7 +7,7 @@ mi7_crypto shares a HappyWan (Black Falcon) clip: From the far bank, a red mech 
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@mi7_crypto](https://x.com/mi7_crypto) |
 | Original post | 2.3k views · 72 likes · 2 reposts · 22 bookmarks · 4 replies (as of 2026-12-09) |
 

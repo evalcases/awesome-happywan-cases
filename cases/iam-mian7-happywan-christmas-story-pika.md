@@ -7,7 +7,7 @@ iam_mian7 shares a 45-second Christmas story created with HappyWan on Pika, a sn
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@iam_mian7](https://x.com/iam_mian7) |
 | Original post | 39k views · 787 likes · 11 reposts · 118 bookmarks · 52 replies (as of 2026-12-09) |
 

@@ -7,7 +7,7 @@ purrdoom shares a HappyWan (Black Falcon) clip: Figures emerge through swirling 
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@purrdoom](https://x.com/purrdoom) |
 | Original post | 5.5k views · 60 likes · 3 reposts · 42 bookmarks · 6 replies (as of 2026-12-09) |
 

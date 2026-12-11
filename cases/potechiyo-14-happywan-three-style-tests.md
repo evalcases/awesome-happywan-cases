@@ -7,7 +7,7 @@ potechiyo_14 shares three HappyWan clips: anime-leaning, 2.5D game-leaning, and 
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@potechiyo_14](https://x.com/potechiyo_14) |
 | Original post | 3.7k views · 99 likes · 13 reposts · 26 bookmarks · 5 replies (as of 2026-12-09) |
 

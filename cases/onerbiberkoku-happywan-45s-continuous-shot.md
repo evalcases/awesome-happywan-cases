@@ -7,7 +7,7 @@ A 45-second one continuous-shot HappyWan (Black Falcon) test before fal launch.
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@OnerBiberkoku](https://x.com/OnerBiberkoku) |
 | Original post | 6.1k views · 96 likes · 8 reposts · 23 bookmarks · 11 replies (as of 2026-12-09) |
 

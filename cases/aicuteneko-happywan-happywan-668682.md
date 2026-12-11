@@ -7,7 +7,7 @@ AIcuteneko shared a HappyWan clip. 『あとひとつ、たおれる？』 Higgs
 | | |
 |---|---|
 | Model | [HappyWan](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@AIcuteneko](https://x.com/AIcuteneko) |
 | Original post | 6.7k views · 0 likes · 0 reposts · 0 bookmarks · 0 replies (as of 2026-12-10) |
 
