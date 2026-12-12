@@ -760,7 +760,7 @@ The best real-world HappyWan outputs people posted, picked by [EvalCases](https:
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/modengsir-happywan-574592"><img src="assets/thumbs/modengsir-happywan-574592.jpg" width="200" alt="HappyWan 今天爆了！我玩了一天"></a><br><a href="cases/modengsir-happywan-574592.md">HappyWan 今天爆了！我玩了一天</a> · 👍 15</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-happywan-2130176085937803321"><img src="assets/thumbs/gapscan-happywan-2130176085937803321.jpg" width="200" alt="HappyWan: HappyWan is live on Creatify."></a><br><a href="cases/gapscan-happywan-2130176085937803321.md">HappyWan: HappyWan is live on Creatify.</a> · 👍 15</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-happywan-2130176085937803321"><img src="assets/thumbs/gapscan-happywan-2130176085937803321.jpg" width="200" alt="HappyWan: HappyWan is live on Creatify."></a><br><a href="cases/gapscan-happywan-2130176085937803321.md">HappyWan: HappyWan is live on Creatify.</a> · 👍 16</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/tomaaibijo-happywan-771654"><img src="assets/thumbs/tomaaibijo-happywan-771654.jpg" width="200" alt="廊下で恐竜に遭遇。逃げろ！"></a><br><a href="cases/tomaaibijo-happywan-771654.md">廊下で恐竜に遭遇。逃げろ！</a> · 👍 17</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/xc5-happywan-363377"><img src="assets/thumbs/xc5-happywan-363377.jpg" width="200" alt="🃏 萌奈のAI動画朝活🎩🌕その2️⃣ 🃏"></a><br><a href="cases/xc5-happywan-363377.md">🃏 萌奈のAI動画朝活🎩🌕その2️⃣ 🃏</a> · 👍 18</td>
 </tr>
