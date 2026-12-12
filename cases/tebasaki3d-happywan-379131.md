@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@tebasaki3D](https://x.com/tebasaki3D) |
-| Original post | 23k views · 444 likes · 33 reposts · 289 bookmarks · 4 replies (as of 2026-12-11) |
+| Original post | 27k views · 525 likes · 35 reposts · 327 bookmarks · 4 replies (as of 2026-12-12) |
 
 ## Output
 

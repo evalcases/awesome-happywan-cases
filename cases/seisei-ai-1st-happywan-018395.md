@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@seisei_ai_1st](https://x.com/seisei_ai_1st) |
-| Original post | 293k views · 63 likes · 5 reposts · 35 bookmarks · 2 replies (as of 2026-12-11) |
+| Original post | 332k views · 72 likes · 8 reposts · 44 bookmarks · 3 replies (as of 2026-12-12) |
 
 ## Output
 
