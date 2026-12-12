@@ -9,7 +9,7 @@
 | Models | [HappyWan](../README.md) vs [Seedance 2.5](https://github.com/evalcases/awesome-seedance-2-5-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@ai_explorer25](https://x.com/ai_explorer25) |
-| Original post | 62k views · 98 likes · 23 reposts · 3 bookmarks · 7 replies (as of 2026-12-11) |
+| Original post | 62k views · 98 likes · 23 reposts · 3 bookmarks · 7 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 

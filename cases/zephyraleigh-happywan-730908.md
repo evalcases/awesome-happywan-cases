@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@ZephyraLeigh](https://x.com/ZephyraLeigh) |
-| Original post | 4.9k views · 66 likes · 0 reposts · 3 bookmarks · 12 replies (as of 2026-12-11) |
+| Original post | 4.9k views · 66 likes · 0 reposts · 3 bookmarks · 12 replies (as of 2026-12-12) |
 
 ## Output
 
