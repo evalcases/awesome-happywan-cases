@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Yonohitomi](https://x.com/Yonohitomi) |
-| Original post | 6.3k views · 169 likes · 9 reposts · 33 bookmarks · 2 replies (as of 2026-12-11) |
+| Original post | 6.5k views · 173 likes · 9 reposts · 36 bookmarks · 2 replies (as of 2026-12-12) |
 
 ## Output
 
