@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Yonohitomi](https://x.com/Yonohitomi) |
-| Original post | 5k views · 116 likes · 5 reposts · 20 bookmarks · 4 replies (as of 2026-12-11) |
+| Original post | 5.2k views · 118 likes · 5 reposts · 22 bookmarks · 4 replies (as of 2026-12-12) |
 
 ## Output
 
