@@ -9,7 +9,7 @@ tapehead_Lab shares a HappyWan text-to-video benchmark of a worn room with a bed
 | Model | [HappyWan](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@tapehead_Lab](https://x.com/tapehead_Lab) |
-| Original post | 4.2k views · 60 likes · 5 reposts · 13 bookmarks · 4 replies (as of 2026-12-11) |
+| Original post | 4.3k views · 60 likes · 5 reposts · 13 bookmarks · 4 replies (as of 2026-12-12) |
 
 ## Output
 

@@ -9,7 +9,7 @@ ZoSan_fish shares an Assassin's Creed AU test made with Happywan.
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@ZoSan_fish](https://x.com/ZoSan_fish) |
-| Original post | 39k views · 1.3k likes · 181 reposts · 430 bookmarks · 28 replies (as of 2026-12-11) |
+| Original post | 40k views · 1.3k likes · 181 reposts · 433 bookmarks · 28 replies (as of 2026-12-12) |
 
 ## Output
 
