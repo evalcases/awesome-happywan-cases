@@ -9,7 +9,7 @@ szounft shared a HappyWan clip. 嵐の夜、沈みかけの飛行船からお宝
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@szounft](https://x.com/szounft) |
-| Original post | 2.7k views · 50 likes · 1 reposts · 0 bookmarks · 1 replies (as of 2026-12-10) |
+| Original post | 2.7k views · 50 likes · 1 reposts · 0 bookmarks · 1 replies (as of 2026-12-11) |
 
 ## Output
 

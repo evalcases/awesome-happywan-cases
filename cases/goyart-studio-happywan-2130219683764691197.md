@@ -9,7 +9,7 @@ Goyart_studio shared a HappyWan clip. HappyWan Prime might be the first AI video
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@Goyart_studio](https://x.com/Goyart_studio) |
-| Original post | 15k views · 698 likes · 93 reposts · 184 bookmarks · 13 replies (as of 2026-12-10) |
+| Original post | 16k views · 704 likes · 93 reposts · 186 bookmarks · 13 replies (as of 2026-12-11) |
 
 ## Output
 

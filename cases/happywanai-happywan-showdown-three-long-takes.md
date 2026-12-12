@@ -9,7 +9,7 @@ HappyWanAI shares a collaboration film with @hq4ai: one showdown across three lo
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@HappyWanAI](https://x.com/HappyWanAI) |
-| Original post | 930k views · 380 likes · 28 reposts · 86 bookmarks · 55 replies (as of 2026-12-09) |
+| Original post | 939k views · 400 likes · 29 reposts · 88 bookmarks · 59 replies (as of 2026-12-11) |
 
 ## Output
 

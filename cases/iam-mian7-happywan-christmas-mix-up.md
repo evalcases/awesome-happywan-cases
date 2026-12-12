@@ -9,7 +9,7 @@ iam_mian7 shares “THE CHRISTMAS MIX-UP,” created with HappyWan on Wavespeed,
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@iam_mian7](https://x.com/iam_mian7) |
-| Original post | 9k views · 138 likes · 1 reposts · 3 bookmarks · 78 replies (as of 2026-12-09) |
+| Original post | 13k views · 137 likes · 0 reposts · 3 bookmarks · 77 replies (as of 2026-12-11) |
 
 ## Output
 

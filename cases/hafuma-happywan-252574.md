@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@hafuma](https://x.com/hafuma) |
-| Original post | 927 views · 63 likes · 5 reposts · 6 bookmarks · 3 replies (as of 2026-12-09) |
+| Original post | 2.4k views · 120 likes · 6 reposts · 14 bookmarks · 5 replies (as of 2026-12-11) |
 
 ## Output
 

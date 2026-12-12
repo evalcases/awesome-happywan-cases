@@ -9,7 +9,7 @@ kicknost shares a HappyWan (Black Falcon) clip: A white-haired character raises 
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@kicknost](https://x.com/kicknost) |
-| Original post | 8.5k views · 61 likes · 12 reposts · 4 bookmarks · 12 replies (as of 2026-12-09) |
+| Original post | 8.6k views · 58 likes · 12 reposts · 4 bookmarks · 12 replies (as of 2026-12-11) |
 
 ## Output
 

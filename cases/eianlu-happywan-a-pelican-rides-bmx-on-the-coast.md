@@ -9,7 +9,7 @@ EianLu shares a HappyWan (Black Falcon) clip: The classic bicycle test becomes a
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@EianLu](https://x.com/EianLu) |
-| Original post | 8.2k views · 49 likes · 4 reposts · 24 bookmarks · 17 replies (as of 2026-12-09) |
+| Original post | 8.3k views · 49 likes · 4 reposts · 24 bookmarks · 17 replies (as of 2026-12-11) |
 
 ## Output
 

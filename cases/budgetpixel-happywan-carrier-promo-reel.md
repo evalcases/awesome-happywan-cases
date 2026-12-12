@@ -9,7 +9,7 @@ BudgetPixel shares a HappyWan reel and lists clips such as a giant cat, a stunt 
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@budgetpixel](https://x.com/budgetpixel) |
-| Original post | 21k views · 418 likes · 17 reposts · 59 bookmarks · 6 replies (as of 2026-12-09) |
+| Original post | 65k views · 957 likes · 53 reposts · 170 bookmarks · 9 replies (as of 2026-12-11) |
 
 ## Output
 

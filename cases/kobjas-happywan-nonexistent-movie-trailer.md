@@ -9,7 +9,7 @@ kobjas shares a Higgsfield Happy Wan trailer of horned creatures, calling it a t
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@kobjas](https://x.com/kobjas) |
-| Original post | 36k views · 416 likes · 86 reposts · 70 bookmarks · 6 replies (as of 2026-12-09) |
+| Original post | 36k views · 409 likes · 84 reposts · 68 bookmarks · 7 replies (as of 2026-12-11) |
 
 ## Output
 

@@ -9,7 +9,7 @@ wiliam_web3 shared a HappyWan clip. Grandma's stories hit different when she was
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@wiliam_web3](https://x.com/wiliam_web3) |
-| Original post | 5.3k views · 111 likes · 63 reposts · 50 bookmarks · 5 replies (as of 2026-12-10) |
+| Original post | 5.4k views · 108 likes · 61 reposts · 47 bookmarks · 5 replies (as of 2026-12-11) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Ayu_AI_0912 shares a HappyWan (Black Falcon) clip: A wide city view gives way to
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@Ayu_AI_0912](https://x.com/Ayu_AI_0912) |
-| Original post | 2.7k views · 52 likes · 7 reposts · 18 bookmarks · 6 replies (as of 2026-12-09) |
+| Original post | 2.7k views · 51 likes · 7 reposts · 17 bookmarks · 6 replies (as of 2026-12-11) |
 
 ## Output
 

@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Mechanismo0](https://x.com/Mechanismo0) |
-| Original post | 934 views · 53 likes · 8 reposts · 7 bookmarks · 2 replies (as of 2026-12-09) |
+| Original post | 1.6k views · 103 likes · 12 reposts · 14 bookmarks · 5 replies (as of 2026-12-11) |
 
 ## Output
 

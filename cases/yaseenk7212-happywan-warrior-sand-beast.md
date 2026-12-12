@@ -9,7 +9,7 @@ YaseenK7212 shares a desert scene of a warrior and a sand beast, made with Higgs
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@YaseenK7212](https://x.com/YaseenK7212) |
-| Original post | 38k views · 239 likes · 57 reposts · 122 bookmarks · 3 replies (as of 2026-12-09) |
+| Original post | 39k views · 236 likes · 56 reposts · 120 bookmarks · 3 replies (as of 2026-12-11) |
 
 ## Output
 

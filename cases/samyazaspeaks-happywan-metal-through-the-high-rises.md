@@ -9,7 +9,7 @@ SamyazaSpeaks shares a HappyWan (Black Falcon) clip: The camera closes in on a h
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@SamyazaSpeaks](https://x.com/SamyazaSpeaks) |
-| Original post | 64k views · 384 likes · 52 reposts · 220 bookmarks · 6 replies (as of 2026-12-09) |
+| Original post | 72k views · 519 likes · 68 reposts · 287 bookmarks · 6 replies (as of 2026-12-11) |
 
 ## Output
 

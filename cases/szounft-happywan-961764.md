@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@szounft](https://x.com/szounft) |
-| Original post | 4.1k views · 55 likes · 2 reposts · 0 bookmarks · 0 replies (as of 2026-12-11) |
+| Original post | 4.1k views · 56 likes · 2 reposts · 1 bookmarks · 0 replies (as of 2026-12-12) |
 
 ## Output
 

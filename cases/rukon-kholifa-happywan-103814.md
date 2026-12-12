@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Rukon__Kholifa](https://x.com/Rukon__Kholifa) |
-| Original post | 10k views · 147 likes · 5 reposts · 0 bookmarks · 170 replies (as of 2026-12-09) |
+| Original post | 102k views · 458 likes · 63 reposts · 4 bookmarks · 306 replies (as of 2026-12-11) |
 
 ## Output
 

@@ -9,7 +9,7 @@ seiiiiiiiiiiru tests whether HappyWan can make a 45-second one-cut music video u
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru) |
-| Original post | 2.1k views · 74 likes · 17 reposts · 12 bookmarks · 3 replies (as of 2026-12-09) |
+| Original post | 2.4k views · 75 likes · 19 reposts · 12 bookmarks · 3 replies (as of 2026-12-11) |
 
 ## Output
 

@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Codex_Invicta](https://x.com/Codex_Invicta) |
-| Original post | 1.4k views · 87 likes · 8 reposts · 44 bookmarks · 1 replies (as of 2026-12-09) |
+| Original post | 6.2k views · 279 likes · 21 reposts · 136 bookmarks · 2 replies (as of 2026-12-11) |
 
 ## Output
 

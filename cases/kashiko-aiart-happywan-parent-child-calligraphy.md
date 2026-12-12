@@ -9,7 +9,7 @@ Kashiko_AIart shares 親子の書道対決, a Higgsfield HappyWan scene of a par
 | Model | [HappyWan](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Kashiko_AIart](https://x.com/Kashiko_AIart) |
-| Original post | 3.2k views · 146 likes · 28 reposts · 21 bookmarks · 11 replies (as of 2026-12-09) |
+| Original post | 3.4k views · 152 likes · 28 reposts · 24 bookmarks · 11 replies (as of 2026-12-11) |
 
 ## Output
 

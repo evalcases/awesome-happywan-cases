@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@caesarscales](https://x.com/caesarscales) |
-| Original post | 7.5k views · 93 likes · 9 reposts · 191 bookmarks · 4 replies (as of 2026-12-09) |
+| Original post | 59k views · 580 likes · 44 reposts · 1.2k bookmarks · 19 replies (as of 2026-12-11) |
 
 ## Output
 

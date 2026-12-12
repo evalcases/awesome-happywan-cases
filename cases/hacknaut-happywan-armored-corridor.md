@@ -9,7 +9,7 @@ Hacknaut shares a Higgsfield HappyWan scene of a swordsman in a dark corridor li
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Hacknaut](https://x.com/Hacknaut) |
-| Original post | 3.1k views · 120 likes · 8 reposts · 26 bookmarks · 15 replies (as of 2026-12-09) |
+| Original post | 3.3k views · 128 likes · 8 reposts · 26 bookmarks · 15 replies (as of 2026-12-11) |
 
 ## Output
 

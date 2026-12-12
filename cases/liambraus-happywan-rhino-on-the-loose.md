@@ -9,7 +9,7 @@ liambraus shares a HappyWan (Black Falcon) clip: A charging rhino sends debris t
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@liambraus](https://x.com/liambraus) |
-| Original post | 25k views · 177 likes · 9 reposts · 11 bookmarks · 7 replies (as of 2026-12-09) |
+| Original post | 56k views · 178 likes · 9 reposts · 12 bookmarks · 7 replies (as of 2026-12-11) |
 
 ## Output
 

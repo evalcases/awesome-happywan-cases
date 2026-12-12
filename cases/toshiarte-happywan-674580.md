@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@ToshiArte](https://x.com/ToshiArte) |
-| Original post | 1.1k views · 68 likes · 5 reposts · 3 bookmarks · 9 replies (as of 2026-12-09) |
+| Original post | 3.1k views · 162 likes · 10 reposts · 13 bookmarks · 19 replies (as of 2026-12-11) |
 
 ## Output
 

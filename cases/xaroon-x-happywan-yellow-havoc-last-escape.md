@@ -9,7 +9,7 @@ Xaroon_x tested HappyWan on OpenArt and shares Yellow Havoc — The Last Escape,
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Xaroon_x](https://x.com/Xaroon_x) |
-| Original post | 18k views · 265 likes · 44 reposts · 15 bookmarks · 37 replies (as of 2026-12-09) |
+| Original post | 18k views · 266 likes · 44 reposts · 15 bookmarks · 38 replies (as of 2026-12-11) |
 
 ## Prompt
 
