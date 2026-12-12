@@ -9,7 +9,7 @@ Nicravesh compared HappyWan and MAGI-2 on the same 1080p 15s prompt. The stacked
 | Models | [HappyWan](../README.md) vs [MAGI-2](https://github.com/evalcases/awesome-magi-2-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@nicravesh](https://x.com/nicravesh) |
-| Original post | 13k views · 75 likes · 5 reposts · 22 bookmarks · 26 replies (as of 2026-12-11) |
+| Original post | 13k views · 75 likes · 5 reposts · 23 bookmarks · 26 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 

@@ -9,7 +9,7 @@ Sunra compared HappyWan and Seedance 2.5 on the same close-combat fight prompt. 
 | Models | [HappyWan](../README.md) vs [Seedance 2.5](https://github.com/evalcases/awesome-seedance-2-5-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@sunra_ai](https://x.com/sunra_ai) |
-| Original post | 12k views · 228 likes · 10 reposts · 28 bookmarks · 2 replies (as of 2026-12-11) |
+| Original post | 12k views · 228 likes · 10 reposts · 28 bookmarks · 2 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 

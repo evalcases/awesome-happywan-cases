@@ -9,7 +9,7 @@ Gemalpha_88 shares a 45-second cinematic action film made with HappyWan on Pika,
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Gemalpha_88](https://x.com/Gemalpha_88) |
-| Original post | 141k views · 1.5k likes · 231 reposts · 173 bookmarks · 78 replies (as of 2026-12-11) |
+| Original post | 141k views · 1.5k likes · 230 reposts · 171 bookmarks · 78 replies (as of 2026-12-12) |
 
 ## Output
 
