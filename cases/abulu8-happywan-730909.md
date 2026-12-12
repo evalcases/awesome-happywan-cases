@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@abulu8](https://x.com/abulu8) |
-| Original post | 11k views · 80 likes · 16 reposts · 3 bookmarks · 16 replies (as of 2026-12-11) |
+| Original post | 11k views · 79 likes · 21 reposts · 3 bookmarks · 16 replies (as of 2026-12-12) |
 
 ## Output
 

@@ -9,7 +9,7 @@ marcusyul made a multi-shot ad with HappyWan from a single prompt, noting automa
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@marcusyul](https://x.com/marcusyul) |
-| Original post | 62k views · 113 likes · 7 reposts · 17 bookmarks · 9 replies (as of 2026-12-11) |
+| Original post | 62k views · 113 likes · 7 reposts · 17 bookmarks · 9 replies (as of 2026-12-12) |
 
 ## Output
 
