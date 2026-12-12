@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@gengdaJ](https://x.com/gengdaJ) |
-| Original post | 24k views · 88 likes · 6 reposts · 60 bookmarks · 27 replies (as of 2026-12-11) |
+| Original post | 26k views · 106 likes · 7 reposts · 62 bookmarks · 30 replies (as of 2026-12-12) |
 
 ## Output
 

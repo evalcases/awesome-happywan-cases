@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@yachimat_manga](https://x.com/yachimat_manga) |
-| Original post | 3.9k views · 57 likes · 6 reposts · 18 bookmarks · 2 replies (as of 2026-12-11) |
+| Original post | 4k views · 58 likes · 6 reposts · 18 bookmarks · 2 replies (as of 2026-12-12) |
 
 ## Output
 

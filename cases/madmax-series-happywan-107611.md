@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@MadMax_Series](https://x.com/MadMax_Series) |
-| Original post | 3.1k views · 54 likes · 5 reposts · 9 bookmarks · 15 replies (as of 2026-12-11) |
+| Original post | 3.5k views · 56 likes · 5 reposts · 10 bookmarks · 15 replies (as of 2026-12-12) |
 
 ## Output
 
