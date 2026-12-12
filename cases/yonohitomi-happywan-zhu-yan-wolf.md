@@ -9,7 +9,7 @@ Yonohitomi notes HappyWan fills in unprompted details nicely in a playful Zhu Ya
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Yonohitomi](https://x.com/Yonohitomi) |
-| Original post | 3.5k views · 74 likes · 4 reposts · 17 bookmarks · 4 replies (as of 2026-12-11) |
+| Original post | 3.6k views · 78 likes · 4 reposts · 19 bookmarks · 4 replies (as of 2026-12-12) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Cyberpunk AU long-take test on HappyWan; author notes a few flaws but solid over
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@mjlc_ma](https://x.com/mjlc_ma) |
-| Original post | 3.6k views · 117 likes · 12 reposts · 34 bookmarks · 4 replies (as of 2026-12-11) |
+| Original post | 3.7k views · 118 likes · 12 reposts · 34 bookmarks · 4 replies (as of 2026-12-12) |
 
 ## Output
 
