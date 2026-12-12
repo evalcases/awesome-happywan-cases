@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@sarasara_aiart](https://x.com/sarasara_aiart) |
-| Original post | 4.8k views · 53 likes · 8 reposts · 7 bookmarks · 2 replies (as of 2026-12-11) |
+| Original post | 4.9k views · 53 likes · 8 reposts · 7 bookmarks · 2 replies (as of 2026-12-12) |
 
 ## Output
 
