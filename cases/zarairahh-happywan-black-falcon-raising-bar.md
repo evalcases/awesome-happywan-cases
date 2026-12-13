@@ -9,7 +9,7 @@ Higgsfield HappyWan clip posted as proof Black Falcon raised the AI video bar.
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@ZaraIrahh](https://x.com/ZaraIrahh) |
-| Original post | 3.3k views · 67 likes · 1 reposts · 1 bookmarks · 14 replies (as of 2026-12-12) |
+| Original post | 3.3k views · 67 likes · 1 reposts · 1 bookmarks · 14 replies (as of 2026-12-13) |
 
 ## Output
 
