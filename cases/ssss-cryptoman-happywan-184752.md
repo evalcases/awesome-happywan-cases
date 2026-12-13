@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@SSSS_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN) |
-| Original post | 55k views · 382 likes · 75 reposts · 189 bookmarks · 3 replies (as of 2026-12-12) |
+| Original post | 60k views · 413 likes · 82 reposts · 203 bookmarks · 3 replies (as of 2026-12-13) |
 
 ## Output
 
