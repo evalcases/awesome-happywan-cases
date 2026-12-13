@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Kashiko_AIart](https://x.com/Kashiko_AIart) |
-| Original post | 2.4k views · 130 likes · 26 reposts · 14 bookmarks · 12 replies (as of 2026-12-13) |
+| Original post | 2.4k views · 129 likes · 26 reposts · 14 bookmarks · 12 replies (as of 2026-12-13) |
 
 ## Output
 
