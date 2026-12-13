@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@kentdhani](https://x.com/kentdhani) |
-| Original post | 3.6k views · 65 likes · 5 reposts · 39 bookmarks · 3 replies (as of 2026-12-12) |
+| Original post | 12k views · 107 likes · 10 reposts · 63 bookmarks · 3 replies (as of 2026-12-13) |
 
 ## Output
 
