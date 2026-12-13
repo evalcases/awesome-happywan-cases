@@ -7,7 +7,7 @@
 The best real-world HappyWan outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Alibaba Cloud  
-**Released:** 2026-12-07  
+**Released:** 2026-12-06  
 **Code names:** Black Falcon (tested anonymously before launch)  
 **On EvalCases:** https://www.evalcases.com/models/happywan
 
