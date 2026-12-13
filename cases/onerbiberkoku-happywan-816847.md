@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@OnerBiberkoku](https://x.com/OnerBiberkoku) |
-| Original post | 24k views · 312 likes · 24 reposts · 115 bookmarks · 18 replies (as of 2026-12-12) |
+| Original post | 32k views · 388 likes · 31 reposts · 142 bookmarks · 18 replies (as of 2026-12-13) |
 
 ## Output
 

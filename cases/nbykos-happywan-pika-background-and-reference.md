@@ -9,7 +9,7 @@ nbykos tried HappyWan on Pika and says two weaknesses of Wan3 are fixed: backgro
 | Model | [HappyWan](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@nbykos](https://x.com/nbykos) |
-| Original post | 4.3k views · 72 likes · 9 reposts · 25 bookmarks · 3 replies (as of 2026-12-12) |
+| Original post | 4.5k views · 72 likes · 9 reposts · 25 bookmarks · 3 replies (as of 2026-12-13) |
 
 ## Output
 
