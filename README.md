@@ -424,8 +424,8 @@ The best real-world HappyWan outputs people posted, picked by [EvalCases](https:
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/artedeingenio-happywan-572865"><img src="assets/thumbs/artedeingenio-happywan-572865.jpg" width="200" alt="Just when I thought Seedance 2.0 and 2."></a><br><a href="cases/artedeingenio-happywan-572865.md">Just when I thought Seedance 2.0 and 2.</a> · 👍 63</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-happywan-2130210772311539863"><img src="assets/thumbs/gapscan-happywan-2130210772311539863.jpg" width="200" alt="HappyWan: ＼ HappyWan、Topviewで今日から使えます ／"></a><br><a href="cases/gapscan-happywan-2130210772311539863.md">HappyWan: ＼ HappyWan、Topviewで今日から使えます ／</a> · 👍 72</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/tsukuyomi2021-happywan-499624"><img src="assets/thumbs/tsukuyomi2021-happywan-499624.jpg" width="200" alt="「ちびクライマー🗻」"></a><br><a href="cases/tsukuyomi2021-happywan-499624.md">「ちびクライマー🗻」</a> · 👍 120</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-happywan-2130210772311539863"><img src="assets/thumbs/gapscan-happywan-2130210772311539863.jpg" width="200" alt="HappyWan: ＼ HappyWan、Topviewで今日から使えます ／"></a><br><a href="cases/gapscan-happywan-2130210772311539863.md">HappyWan: ＼ HappyWan、Topviewで今日から使えます ／</a> · 👍 73</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mi7-crypto-happywan-giants-on-the-canal"><img src="assets/thumbs/mi7-crypto-happywan-giants-on-the-canal.jpg" width="200" alt="HappyWan: Giants on the canal"></a><br><a href="cases/mi7-crypto-happywan-giants-on-the-canal.md">HappyWan: Giants on the canal</a> · 👍 77</td>
 </tr>
 <tr>
