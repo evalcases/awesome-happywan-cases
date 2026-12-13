@@ -9,7 +9,7 @@ drjoetw shares a HappyWan (Black Falcon) clip: A professor, her student and his 
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@drjoetw](https://x.com/drjoetw) |
-| Original post | 35k views · 129 likes · 10 reposts · 67 bookmarks · 0 replies (as of 2026-12-12) |
+| Original post | 37k views · 139 likes · 12 reposts · 71 bookmarks · 0 replies (as of 2026-12-13) |
 
 ## Output
 

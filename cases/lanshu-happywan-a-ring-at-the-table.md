@@ -9,7 +9,7 @@ lanshu shares a HappyWan (Black Falcon) clip: Hands, a face lit from the side an
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@lanshu](https://x.com/lanshu) |
-| Original post | 10k views · 78 likes · 7 reposts · 28 bookmarks · 20 replies (as of 2026-12-12) |
+| Original post | 10k views · 78 likes · 7 reposts · 28 bookmarks · 20 replies (as of 2026-12-13) |
 
 ## Output
 

@@ -9,7 +9,7 @@ gane0wav shares a Higgsfield HappyWan action-scene close-up and says the action 
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@gane0wav](https://x.com/gane0wav) |
-| Original post | 10k views · 249 likes · 17 reposts · 129 bookmarks · 7 replies (as of 2026-12-12) |
+| Original post | 10k views · 252 likes · 18 reposts · 129 bookmarks · 7 replies (as of 2026-12-13) |
 
 ## Output
 
