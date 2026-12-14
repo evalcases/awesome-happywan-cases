@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@Heatscales](https://x.com/Heatscales) |
-| Original post | 16k views · 104 likes · 12 reposts · 174 bookmarks · 2 replies (as of 2026-12-13) |
+| Original post | 16k views · 106 likes · 13 reposts · 178 bookmarks · 2 replies (as of 2026-12-14) |
 
 ## Output
 
