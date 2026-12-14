@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@Grace_AI_](https://x.com/Grace_AI_) |
-| Original post | 8.1k views · 280 likes · 1 reposts · 0 bookmarks · 115 replies (as of 2026-12-13) |
+| Original post | 8.1k views · 276 likes · 1 reposts · 0 bookmarks · 115 replies (as of 2026-12-14) |
 
 ## Output
 

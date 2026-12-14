@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Cia0_exe](https://x.com/Cia0_exe) |
-| Original post | 8k views · 97 likes · 12 reposts · 33 bookmarks · 9 replies (as of 2026-12-13) |
+| Original post | 8.1k views · 97 likes · 12 reposts · 33 bookmarks · 9 replies (as of 2026-12-14) |
 
 ## Output
 
