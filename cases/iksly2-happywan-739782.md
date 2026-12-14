@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@iksly2](https://x.com/iksly2) |
-| Original post | 6k views · 111 likes · 8 reposts · 27 bookmarks · 9 replies (as of 2026-12-14) |
+| Original post | 6.1k views · 111 likes · 8 reposts · 27 bookmarks · 9 replies (as of 2026-12-14) |
 
 ## Output
 
