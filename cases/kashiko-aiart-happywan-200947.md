@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@Kashiko_AIart](https://x.com/Kashiko_AIart) |
-| Original post | 2.1k views · 136 likes · 26 reposts · 12 bookmarks · 12 replies (as of 2026-12-13) |
+| Original post | 2.1k views · 136 likes · 26 reposts · 12 bookmarks · 12 replies (as of 2026-12-14) |
 
 ## Output
 
