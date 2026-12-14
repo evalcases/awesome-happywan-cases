@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Agonyframe](https://x.com/Agonyframe) |
-| Original post | 127k views · 3.4k likes · 279 reposts · 2k bookmarks · 39 replies (as of 2026-12-13) |
+| Original post | 136k views · 3.6k likes · 301 reposts · 2.1k bookmarks · 40 replies (as of 2026-12-14) |
 
 ## Output
 

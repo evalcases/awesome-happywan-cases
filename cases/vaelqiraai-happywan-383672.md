@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@VaelqiraAI](https://x.com/VaelqiraAI) |
-| Original post | 1.4k views · 225 likes · 36 reposts · 0 bookmarks · 3 replies (as of 2026-12-13) |
+| Original post | 1.4k views · 222 likes · 35 reposts · 0 bookmarks · 3 replies (as of 2026-12-14) |
 
 ## Output
 
