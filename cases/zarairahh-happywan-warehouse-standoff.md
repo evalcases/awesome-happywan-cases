@@ -9,7 +9,7 @@ ZaraIrahh shares a Higgsfield HappyWan clip of two people facing each other on a
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@ZaraIrahh](https://x.com/ZaraIrahh) |
-| Original post | 7.5k views · 103 likes · 39 reposts · 3 bookmarks · 23 replies (as of 2026-12-13) |
+| Original post | 7.5k views · 103 likes · 39 reposts · 3 bookmarks · 23 replies (as of 2026-12-14) |
 
 ## Output
 
