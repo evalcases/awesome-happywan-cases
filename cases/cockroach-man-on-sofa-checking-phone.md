@@ -9,7 +9,7 @@ Hybrid cockroach-man in a black tee sits on a tan sofa staring at a charging pho
 | Model | [HappyWan](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@i](https://x.com/i) |
-| Original post | 12k views · 206 likes · 1 reposts · 48 bookmarks · 11 replies (as of 2026-12-14) |
+| Original post | 54k views · 329 likes · 2 reposts · 85 bookmarks · 17 replies (as of 2026-12-15) |
 
 ## Output
 

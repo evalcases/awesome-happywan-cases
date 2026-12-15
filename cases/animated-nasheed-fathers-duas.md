@@ -9,7 +9,7 @@ An animated nasheed music video titled In My Father's Duas, with illustrated sce
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@mertesakib](https://x.com/mertesakib) |
-| Original post | 6.9k views · 107 likes · 11 reposts · 115 bookmarks · 14 replies (as of 2026-12-14) |
+| Original post | 39k views · 428 likes · 47 reposts · 364 bookmarks · 36 replies (as of 2026-12-15) |
 
 ## Output
 

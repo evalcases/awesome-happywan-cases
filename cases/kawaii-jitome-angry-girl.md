@@ -9,7 +9,7 @@ A short anime clip of a cute girl giving a sideways glare, asking if she is angr
 | Model | [HappyWan](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@hadairo_202508](https://x.com/hadairo_202508) |
-| Original post | 7.7k views · 272 likes · 20 reposts · 136 bookmarks · 4 replies (as of 2026-12-14) |
+| Original post | 7.7k views · 272 likes · 20 reposts · 136 bookmarks · 4 replies (as of 2026-12-15) |
 
 ## Output
 

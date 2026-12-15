@@ -9,7 +9,7 @@ A cinematic HappyWan clip with English subtitles: a hooded, cloaked figure stand
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@smekdoncat](https://x.com/smekdoncat) |
-| Original post | 11k views · 145 likes · 37 reposts · 9 bookmarks · 13 replies (as of 2026-12-14) |
+| Original post | 23k views · 187 likes · 45 reposts · 16 bookmarks · 16 replies (as of 2026-12-15) |
 
 ## Output
 

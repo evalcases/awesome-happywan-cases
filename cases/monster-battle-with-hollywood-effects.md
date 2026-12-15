@@ -9,7 +9,7 @@ A creature battle short with heavy VFX, attributed to HappyWan with Nano Banana 
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@i](https://x.com/i) |
-| Original post | 18k views · 541 likes · 61 reposts · 253 bookmarks · 19 replies (as of 2026-12-14) |
+| Original post | 18k views · 541 likes · 61 reposts · 253 bookmarks · 19 replies (as of 2026-12-15) |
 
 ## Output
 

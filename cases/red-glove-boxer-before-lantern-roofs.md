@@ -9,7 +9,7 @@ Anime-style shirtless boxer in red gloves stands in the ring before green-tiled 
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@i](https://x.com/i) |
-| Original post | 8.4k views · 297 likes · 39 reposts · 150 bookmarks · 9 replies (as of 2026-12-14) |
+| Original post | 10k views · 346 likes · 46 reposts · 180 bookmarks · 10 replies (as of 2026-12-15) |
 
 ## Output
 

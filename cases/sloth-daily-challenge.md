@@ -9,7 +9,7 @@ A daily challenge video on the theme 'Sloth': a sloth-like mechanical creature p
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@ToshiArte](https://x.com/ToshiArte) |
-| Original post | 6.7k views · 167 likes · 15 reposts · 10 bookmarks · 51 replies (as of 2026-12-14) |
+| Original post | 9.5k views · 196 likes · 16 reposts · 12 bookmarks · 53 replies (as of 2026-12-15) |
 
 ## Output
 
