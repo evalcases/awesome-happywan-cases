@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@saniaspeaks_](https://x.com/saniaspeaks_) |
-| Original post | 15k views · 188 likes · 18 reposts · 8 bookmarks · 19 replies (as of 2026-12-14) |
+| Original post | 15k views · 185 likes · 18 reposts · 8 bookmarks · 19 replies (as of 2026-12-15) |
 
 ## Output
 
