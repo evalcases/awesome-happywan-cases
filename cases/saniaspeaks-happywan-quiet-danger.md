@@ -9,7 +9,7 @@ saniaspeaks_ shares a Higgsfield HappyWan clip of a woman walking through a glas
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@saniaspeaks_](https://x.com/saniaspeaks_) |
-| Original post | 26k views · 410 likes · 19 reposts · 270 bookmarks · 23 replies (as of 2026-12-14) |
+| Original post | 26k views · 408 likes · 19 reposts · 269 bookmarks · 23 replies (as of 2026-12-15) |
 
 ## Output
 
