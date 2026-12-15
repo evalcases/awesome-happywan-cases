@@ -40,8 +40,8 @@ The best real-world HappyWan outputs people posted, picked by [EvalCases](https:
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/wolfriccardo-happywan-spaghetti-in-the-snow"><img src="assets/thumbs/wolfriccardo-happywan-spaghetti-in-the-snow.jpg" width="200" alt="HappyWan: Spaghetti in the snow"></a><br><a href="cases/wolfriccardo-happywan-spaghetti-in-the-snow.md">HappyWan: Spaghetti in the snow</a> · 👍 760</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gemalpha-happywan-kael-vs-dreadcore"><img src="assets/thumbs/gemalpha-happywan-kael-vs-dreadcore.jpg" width="200" alt="HappyWan: KAEL vs DREADCORE 45-Second Action Film"></a><br><a href="cases/gemalpha-happywan-kael-vs-dreadcore.md">HappyWan: KAEL vs DREADCORE 45-Second Action Film</a> · 👍 1.5k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/omukare-wanwan-happywan-065377"><img src="assets/thumbs/omukare-wanwan-happywan-065377.jpg" width="200" alt="私より弱い男に興味ないの。"></a><br><a href="cases/omukare-wanwan-happywan-065377.md">私より弱い男に興味ないの。</a> · 👍 1.1k</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gemalpha-happywan-kael-vs-dreadcore"><img src="assets/thumbs/gemalpha-happywan-kael-vs-dreadcore.jpg" width="200" alt="HappyWan: KAEL vs DREADCORE 45-Second Action Film"></a><br><a href="cases/gemalpha-happywan-kael-vs-dreadcore.md">HappyWan: KAEL vs DREADCORE 45-Second Action Film</a> · 👍 1.5k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/junodotlog-happywan-black-falcon-first-gens"><img src="assets/thumbs/junodotlog-happywan-black-falcon-first-gens.jpg" width="200" alt="HappyWan (Black Falcon): First Gens on Higgsfield"></a><br><a href="cases/junodotlog-happywan-black-falcon-first-gens.md">HappyWan (Black Falcon): First Gens on Higgsfield</a> · 👍 794</td>
 </tr>
 <tr>
