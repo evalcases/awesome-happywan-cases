@@ -9,7 +9,7 @@ The same prompt, a pangolin curling into a living jade gemstone, rendered by Hap
 | Models | [HappyWan](../README.md) vs [Seedance 2.5](https://github.com/evalcases/awesome-seedance-2-5-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@kinderlayer](https://x.com/kinderlayer) |
-| Original post | 4k views · 58 likes · 0 reposts · 28 bookmarks · 22 replies (as of 2026-12-14) |
+| Original post | 4.5k views · 58 likes · 0 reposts · 28 bookmarks · 23 replies (as of 2026-12-15) |
 
 ## Side-by-side output
 
