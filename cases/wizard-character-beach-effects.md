@@ -9,7 +9,7 @@ A beach clip of a wizard-like character with strong water spray and lighting eff
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@i](https://x.com/i) |
-| Original post | 27k views · 2k likes · 216 reposts · 807 bookmarks · 14 replies (as of 2026-12-14) |
+| Original post | 37k views · 2.8k likes · 277 reposts · 1.1k bookmarks · 16 replies (as of 2026-12-15) |
 
 ## Output
 
