@@ -9,7 +9,7 @@ Kashiko_AIart shares a HappyWan Christmas-flavored short about baking a cake in 
 | Model | [HappyWan](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Kashiko_AIart](https://x.com/Kashiko_AIart) |
-| Original post | 2.2k views · 123 likes · 27 reposts · 14 bookmarks · 11 replies (as of 2026-12-14) |
+| Original post | 2.5k views · 128 likes · 28 reposts · 16 bookmarks · 11 replies (as of 2026-12-15) |
 
 ## Output
 
