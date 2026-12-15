@@ -9,7 +9,7 @@ Basketball players in suits face off in a snowy GTA-style version of the NBA Cup
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Sports_Multiver](https://x.com/Sports_Multiver) |
-| Original post | 36k views · 605 likes · 76 reposts · 167 bookmarks · 8 replies (as of 2026-12-14) |
+| Original post | 37k views · 607 likes · 77 reposts · 167 bookmarks · 8 replies (as of 2026-12-15) |
 
 ## Output
 
