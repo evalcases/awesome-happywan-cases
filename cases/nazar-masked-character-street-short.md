@@ -9,7 +9,7 @@ atakoylanai created a masked one-eyed character in Midjourney V9, brought it to 
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@atakoylanai](https://x.com/atakoylanai) |
-| Original post | 3.4k views · 65 likes · 5 reposts · 38 bookmarks · 9 replies (as of 2026-12-15) |
+| Original post | 3.4k views · 65 likes · 5 reposts · 39 bookmarks · 9 replies (as of 2026-12-15) |
 
 ## Output
 
