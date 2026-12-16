@@ -9,7 +9,7 @@ A HappyWan henshin bank: blue- and pink-haired magical girls pose with a drill s
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@i](https://x.com/i) |
-| Original post | 22k views · 291 likes · 44 reposts · 183 bookmarks · 2 replies (as of 2026-12-15) |
+| Original post | 25k views · 321 likes · 49 reposts · 204 bookmarks · 2 replies (as of 2026-12-16) |
 
 ## Output
 
