@@ -9,7 +9,7 @@ orenmeetsworld puts Seedance 2.5 on the left and HappyWan Prime on the right, us
 | Models | [Seedance 2.5](https://github.com/evalcases/awesome-seedance-2-5-cases) vs [HappyWan](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@orenmeetsworld](https://x.com/orenmeetsworld) |
-| Original post | 13k views · 107 likes · 3 reposts · 89 bookmarks · 18 replies (as of 2026-12-15) |
+| Original post | 13k views · 106 likes · 3 reposts · 89 bookmarks · 18 replies (as of 2026-12-16) |
 
 ## Side-by-side output
 

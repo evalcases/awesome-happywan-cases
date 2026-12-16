@@ -9,7 +9,7 @@ A HappyWan size-twitter short with giantess Kamala Harris and AOC.
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@yaboylaguna](https://x.com/yaboylaguna) |
-| Original post | 35k views · 330 likes · 22 reposts · 184 bookmarks · 2 replies (as of 2026-12-15) |
+| Original post | 41k views · 362 likes · 21 reposts · 199 bookmarks · 3 replies (as of 2026-12-16) |
 
 ## Output
 
