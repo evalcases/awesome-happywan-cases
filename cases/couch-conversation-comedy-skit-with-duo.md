@@ -9,7 +9,7 @@ A comedy skit: a woman sits on a couch between two men, they talk and laugh, wit
 | Model | [HappyWan](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@thearianconti](https://x.com/thearianconti) |
-| Original post | 52k views · 2k likes · 131 reposts · 680 bookmarks · 17 replies (as of 2026-12-15) |
+| Original post | 145k views · 3.7k likes · 235 reposts · 1.2k bookmarks · 23 replies (as of 2026-12-16) |
 
 ## Output
 
