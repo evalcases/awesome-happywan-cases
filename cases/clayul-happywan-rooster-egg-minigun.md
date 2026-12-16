@@ -9,7 +9,7 @@ clayul shows a HappyWan first-gen clip of a rooster in a leather jacket with an 
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@clayul](https://x.com/clayul) |
-| Original post | 8.9k views · 78 likes · 13 reposts · 8 bookmarks · 2 replies (as of 2026-12-15) |
+| Original post | 8.9k views · 78 likes · 13 reposts · 8 bookmarks · 2 replies (as of 2026-12-16) |
 
 ## Output
 
