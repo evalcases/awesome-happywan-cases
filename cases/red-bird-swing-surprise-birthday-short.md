@@ -9,7 +9,7 @@ A HappyWan short mixing live action with 3D characters: Red launches off a playg
 | Model | [HappyWan](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@AIwithGhotai](https://x.com/AIwithGhotai) |
-| Original post | 6k views · 2 likes · 0 reposts · 1 bookmarks · 1 replies (as of 2026-12-16) |
+| Original post | 21k views · 81 likes · 11 reposts · 4 bookmarks · 2 replies (as of 2026-12-16) |
 
 ## Output
 

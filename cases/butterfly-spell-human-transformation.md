@@ -9,7 +9,7 @@ A fantasy short where a butterfly casts a spell and transforms, becoming human a
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@i](https://x.com/i) |
-| Original post | 19k views · 115 likes · 2 reposts · 1 bookmarks · 17 replies (as of 2026-12-16) |
+| Original post | 19k views · 111 likes · 2 reposts · 1 bookmarks · 16 replies (as of 2026-12-16) |
 
 ## Output
 
