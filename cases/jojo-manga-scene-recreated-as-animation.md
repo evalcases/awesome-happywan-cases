@@ -9,7 +9,7 @@ A vertical video recreates a JoJo manga scene as animation: manga panels sit und
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@MISTAR_FIJITA](https://x.com/MISTAR_FIJITA) |
-| Original post | 146k views · 1.9k likes · 122 reposts · 658 bookmarks · 16 replies (as of 2026-12-16) |
+| Original post | 149k views · 1.9k likes · 124 reposts · 683 bookmarks · 16 replies (as of 2026-12-17) |
 
 ## Output
 
