@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@shishirdotai](https://x.com/shishirdotai) |
-| Original post | 19k views · 1.8k likes · 240 reposts · 558 bookmarks · 14 replies (as of 2026-12-16) |
+| Original post | 20k views · 1.8k likes · 241 reposts · 566 bookmarks · 14 replies (as of 2026-12-17) |
 
 ## Output
 
