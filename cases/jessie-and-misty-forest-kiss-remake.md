@@ -9,7 +9,7 @@ A live-action style video that opens with a disclaimer card, then shows two wome
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@ailesbiankisses](https://x.com/ailesbiankisses) |
-| Original post | 19k views · 532 likes · 25 reposts · 404 bookmarks · 3 replies (as of 2026-12-16) |
+| Original post | 22k views · 602 likes · 26 reposts · 444 bookmarks · 3 replies (as of 2026-12-17) |
 
 ## Output
 
