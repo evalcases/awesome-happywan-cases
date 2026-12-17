@@ -9,7 +9,7 @@ TanLuAI shares a 45-second one-take HappyWan stress test. The author says the fi
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@TanLuAI](https://x.com/TanLuAI) |
-| Original post | 57k views · 83 likes · 4 reposts · 71 bookmarks · 10 replies (as of 2026-12-16) |
+| Original post | 59k views · 83 likes · 4 reposts · 72 bookmarks · 10 replies (as of 2026-12-17) |
 
 ## Prompt
 
