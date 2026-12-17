@@ -9,7 +9,7 @@ ozansihay shares a HappyWan aerial of the Galata Tower and says some videos have
 | Model | [HappyWan](../README.md) |
 | Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@ozansihay](https://x.com/ozansihay) |
-| Original post | 13k views · 113 likes · 0 reposts · 63 bookmarks · 16 replies (as of 2026-12-17) |
+| Original post | 13k views · 113 likes · 0 reposts · 64 bookmarks · 16 replies (as of 2026-12-17) |
 
 ## Output
 

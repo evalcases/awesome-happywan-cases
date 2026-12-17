@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@0xInk_](https://x.com/0xInk_) |
-| Original post | 13k views · 283 likes · 10 reposts · 102 bookmarks · 25 replies (as of 2026-12-17) |
+| Original post | 13k views · 282 likes · 10 reposts · 102 bookmarks · 25 replies (as of 2026-12-17) |
 
 ## Output
 

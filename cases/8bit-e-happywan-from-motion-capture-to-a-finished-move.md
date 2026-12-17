@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@8bit_e](https://x.com/8bit_e) |
-| Original post | 30k views · 432 likes · 27 reposts · 356 bookmarks · 16 replies (as of 2026-12-17) |
+| Original post | 30k views · 432 likes · 27 reposts · 355 bookmarks · 17 replies (as of 2026-12-17) |
 
 ## Output
 
