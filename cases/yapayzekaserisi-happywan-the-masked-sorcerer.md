@@ -9,7 +9,7 @@ YapayZekaSerisi shares a HappyWan (Black Falcon) clip: The short test opens on a
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@YapayZekaSerisi](https://x.com/YapayZekaSerisi) |
-| Original post | 3k views · 54 likes · 5 reposts · 13 bookmarks · 2 replies (as of 2026-12-16) |
+| Original post | 3.3k views · 54 likes · 5 reposts · 12 bookmarks · 2 replies (as of 2026-12-17) |
 
 ## Output
 
