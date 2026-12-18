@@ -9,7 +9,7 @@ A Turkish comedy skit made with HappyWan: what if a Hermes bag worth 1,249,000 T
 | Model | [HappyWan](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@frekansai](https://x.com/frekansai) |
-| Original post | 6.3k views · 50 likes · 3 reposts · 16 bookmarks · 3 replies (as of 2026-12-18) |
+| Original post | 70k views · 528 likes · 40 reposts · 154 bookmarks · 9 replies (as of 2026-12-18) |
 
 ## Output
 
