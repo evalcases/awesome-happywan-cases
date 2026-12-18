@@ -9,7 +9,7 @@ EHuanglu shares a 45-second Jackie Chen style movie clip made with HappyWan in o
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@EHuanglu](https://x.com/EHuanglu) |
-| Original post | 82k views · 686 likes · 247 reposts · 255 bookmarks · 45 replies (as of 2026-12-17) |
+| Original post | 82k views · 686 likes · 247 reposts · 255 bookmarks · 45 replies (as of 2026-12-18) |
 
 ## Output
 
