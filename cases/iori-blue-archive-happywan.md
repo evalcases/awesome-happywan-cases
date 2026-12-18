@@ -9,7 +9,7 @@ A vertical anime clip of Iori from Blue Archive in a school uniform walking and 
 | Model | [HappyWan](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@coolsyo](https://x.com/coolsyo) |
-| Original post | 24k views · 304 likes · 27 reposts · 128 bookmarks · 0 replies (as of 2026-12-17) |
+| Original post | 65k views · 672 likes · 66 reposts · 264 bookmarks · 3 replies (as of 2026-12-18) |
 
 ## Output
 
