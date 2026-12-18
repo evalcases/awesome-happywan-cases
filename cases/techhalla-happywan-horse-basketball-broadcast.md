@@ -9,7 +9,7 @@ Long single-shot sports-broadcast prompt of basketball played on horseback, gene
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@techhalla](https://x.com/techhalla) |
-| Original post | 24k views · 125 likes · 6 reposts · 42 bookmarks · 33 replies (as of 2026-12-17) |
+| Original post | 25k views · 125 likes · 6 reposts · 43 bookmarks · 33 replies (as of 2026-12-18) |
 
 ## Prompt
 
