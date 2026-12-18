@@ -9,7 +9,7 @@ Episode 1 of the dark-comedy animation series SALGIN, featuring Arif and his nei
 | Model | [HappyWan](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@frekansai](https://x.com/frekansai) |
-| Original post | 6.8k views · 60 likes · 5 reposts · 27 bookmarks · 3 replies (as of 2026-12-17) |
+| Original post | 7.1k views · 60 likes · 5 reposts · 26 bookmarks · 3 replies (as of 2026-12-18) |
 
 ## Output
 
