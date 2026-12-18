@@ -11,6 +11,12 @@ peter6759 shares a HappyWan (Black Falcon) clip: The shot shakes as a giant loom
 | Author | [@peter6759](https://x.com/peter6759) |
 | Original post | 4.6k views · 83 likes · 4 reposts · 56 bookmarks · 6 replies (as of 2026-12-17) |
 
+## Prompt
+
+```text
+Found footage monster attack. A giant monster smashes skyscrapers in a big city while panicked people scatter and run past the handheld camera in smoke and dust. Helicopters fire rockets, tanks shoot and soldiers fire from the streets, and the chaos escalates through fast cuts.
+```
+
 ## Output
 
 [![HappyWan: Monster attack on a handheld camera — watch on EvalCases](https://files.evalcases.com/cases/peter6759-happywan-monster-attack-on-a-handheld-camera/x-image-9524951382fa.jpg)](https://www.evalcases.com/cases/peter6759-happywan-monster-attack-on-a-handheld-camera)

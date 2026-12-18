@@ -11,6 +11,22 @@
 | Author | [@AIwithSynthia](https://x.com/AIwithSynthia) |
 | Original post | 16k views · 130 likes · 23 reposts · 13 bookmarks · 47 replies (as of 2026-12-17) |
 
+## Prompt
+
+```text
+A beautiful young woman walks into a charming flower shop to buy a bouquet of red roses. While choosing flowers, she unexpectedly comes face-to-face with her ex-boyfriend. Both freeze in surprise, unable to believe what they're seeing.
+
+She looks at him with teary eyes, her lips trembling as old memories come rushing back. He gently smiles and asks, "How have you been? It's been so long."
+
+They begin talking about their past, remembering their beautiful moments together. She struggles to hold back her tears and says, "I really missed those days." He replies, "I missed you too."
+
+Her eyes fill with tears, and one rolls down her cheek. He gently holds her hands, and she suddenly steps forward and hugs him tightly. She rests her head on his shoulder, crying emotionally, while he gently holds her close.
+
+End with him giving her a beautiful red rose as they exchange emotional smiles.
+
+Style: Ultra-realistic cinematic romance, genuine tears, natural facial expressions, emotional dialogue, realistic body language, warm flower-shop lighting, beautiful close-up shots, and soft romantic background music.
+```
+
 ## Output
 
 [![HappyWan is here to cook . Realism just peaked here An Unexpected Reunion 🌹 Made it on @wa… — watch on EvalCases](https://files.evalcases.com/cases/aiwithsynthia-happywan-510050/x-image-7de9284e1a20.jpg)](https://www.evalcases.com/cases/aiwithsynthia-happywan-510050)
