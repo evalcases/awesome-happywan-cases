@@ -9,7 +9,7 @@ Early HappyWan test focused on 45-second consistency with a chill, colorful scen
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@ToshiArte](https://x.com/ToshiArte) |
-| Original post | 4k views · 113 likes · 6 reposts · 6 bookmarks · 29 replies (as of 2026-12-18) |
+| Original post | 4.1k views · 113 likes · 6 reposts · 6 bookmarks · 29 replies (as of 2026-12-19) |
 
 ## Output
 
