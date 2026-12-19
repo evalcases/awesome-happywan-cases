@@ -9,7 +9,7 @@ A cinematic ad for the fishcake brand NALAVA that moves from a planet's glowing 
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@hanifproduktif](https://x.com/hanifproduktif) |
-| Original post | 27k views · 738 likes · 41 reposts · 286 bookmarks · 41 replies (as of 2026-12-18) |
+| Original post | 28k views · 774 likes · 43 reposts · 296 bookmarks · 41 replies (as of 2026-12-19) |
 
 ## Output
 
