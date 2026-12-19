@@ -9,7 +9,7 @@ A Milt Kahl pencil test from Lady and the Tramp re-rendered with a 3D look while
 | Model | [HappyWan](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@knightama](https://x.com/knightama) |
-| Original post | 531k views · 1.4k likes · 120 reposts · 541 bookmarks · 263 replies (as of 2026-12-18) |
+| Original post | 590k views · 1.4k likes · 128 reposts · 556 bookmarks · 290 replies (as of 2026-12-19) |
 
 ## Output
 
