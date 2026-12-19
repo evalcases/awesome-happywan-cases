@@ -9,7 +9,7 @@ HappyWan generates cine camera footage of a couple in a convertible on an autumn
 | Model | [HappyWan](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@EHuanglu](https://x.com/EHuanglu) |
-| Original post | 50k views · 539 likes · 53 reposts · 434 bookmarks · 44 replies (as of 2026-12-18) |
+| Original post | 58k views · 614 likes · 60 reposts · 509 bookmarks · 48 replies (as of 2026-12-19) |
 
 ## Output
 
