@@ -9,7 +9,7 @@ SyntaxDiffusion shares a HappyWan (Black Falcon) clip: A detective drives throug
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@SyntaxDiffusion](https://x.com/SyntaxDiffusion) |
-| Original post | 17k views · 297 likes · 19 reposts · 171 bookmarks · 52 replies (as of 2026-12-18) |
+| Original post | 17k views · 297 likes · 19 reposts · 171 bookmarks · 52 replies (as of 2026-12-19) |
 
 ## Prompt
 
