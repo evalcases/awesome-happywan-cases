@@ -9,7 +9,7 @@ MANISH1027512 shares a Higgsfield HappyWan clip of a mythic warrior swinging a f
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@MANISH1027512](https://x.com/MANISH1027512) |
-| Original post | 7.9k views · 98 likes · 7 reposts · 35 bookmarks · 11 replies (as of 2026-12-19) |
+| Original post | 7.9k views · 98 likes · 7 reposts · 35 bookmarks · 11 replies (as of 2026-12-20) |
 
 ## Output
 
