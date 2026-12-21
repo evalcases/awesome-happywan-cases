@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@azed_ai](https://x.com/azed_ai) |
-| Original post | 6.4k views · 72 likes · 8 reposts · 5 bookmarks · 16 replies (as of 2026-12-20) |
+| Original post | 6.4k views · 72 likes · 8 reposts · 5 bookmarks · 16 replies (as of 2026-12-21) |
 
 ## Output
 
