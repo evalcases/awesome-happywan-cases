@@ -9,7 +9,7 @@ An anime action scene with a magical girl and companions flying through the sky,
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Sabitamago](https://x.com/Sabitamago) |
-| Original post | 21k views · 597 likes · 94 reposts · 233 bookmarks · 25 replies (as of 2026-12-20) |
+| Original post | 22k views · 608 likes · 94 reposts · 237 bookmarks · 25 replies (as of 2026-12-21) |
 
 ## Output
 
