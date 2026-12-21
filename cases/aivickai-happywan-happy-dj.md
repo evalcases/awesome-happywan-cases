@@ -9,7 +9,7 @@ A colorful DJ dance party short generated with HappyWan on Higgsfield.
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@AiVickai](https://x.com/AiVickai) |
-| Original post | 4.4k views · 188 likes · 10 reposts · 59 bookmarks · 6 replies (as of 2026-12-20) |
+| Original post | 4.4k views · 187 likes · 10 reposts · 59 bookmarks · 6 replies (as of 2026-12-21) |
 
 ## Output
 
