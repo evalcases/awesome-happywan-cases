@@ -9,7 +9,7 @@ Independent test using two Midjourney refs as first/last frames for a 45s unedit
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@liluocheng13](https://x.com/liluocheng13) |
-| Original post | 3.2k views · 147 likes · 25 reposts · 10 bookmarks · 33 replies (as of 2026-12-20) |
+| Original post | 3.2k views · 146 likes · 25 reposts · 10 bookmarks · 33 replies (as of 2026-12-20) |
 
 ## Output
 
