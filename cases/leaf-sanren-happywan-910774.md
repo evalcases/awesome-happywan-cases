@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@leaf_sanren](https://x.com/leaf_sanren) |
-| Original post | 15k views · 120 likes · 13 reposts · 130 bookmarks · 25 replies (as of 2026-12-20) |
+| Original post | 15k views · 120 likes · 13 reposts · 130 bookmarks · 25 replies (as of 2026-12-21) |
 
 ## Output
 
