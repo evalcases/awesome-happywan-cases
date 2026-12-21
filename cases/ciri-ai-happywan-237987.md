@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Ciri_ai](https://x.com/Ciri_ai) |
-| Original post | 52k views · 491 likes · 18 reposts · 149 bookmarks · 6 replies (as of 2026-12-20) |
+| Original post | 52k views · 490 likes · 18 reposts · 149 bookmarks · 6 replies (as of 2026-12-21) |
 
 ## Output
 

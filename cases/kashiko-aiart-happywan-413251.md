@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Kashiko_AIart](https://x.com/Kashiko_AIart) |
-| Original post | 3k views · 165 likes · 31 reposts · 25 bookmarks · 13 replies (as of 2026-12-20) |
+| Original post | 3k views · 165 likes · 31 reposts · 25 bookmarks · 13 replies (as of 2026-12-21) |
 
 ## Output
 
