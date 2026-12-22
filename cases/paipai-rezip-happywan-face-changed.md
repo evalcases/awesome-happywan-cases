@@ -9,7 +9,7 @@ Paipai_REzip tested HappyWan and says the face seemed changed, while camera flue
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Paipai_REzip](https://x.com/Paipai_REzip) |
-| Original post | 25k views · 955 likes · 69 reposts · 242 bookmarks · 20 replies (as of 2026-12-21) |
+| Original post | 26k views · 957 likes · 69 reposts · 242 bookmarks · 20 replies (as of 2026-12-22) |
 
 ## Output
 
