@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@ZaraIrahh](https://x.com/ZaraIrahh) |
-| Original post | 7.2k views · 105 likes · 45 reposts · 2 bookmarks · 18 replies (as of 2026-12-21) |
+| Original post | 7.2k views · 104 likes · 45 reposts · 2 bookmarks · 18 replies (as of 2026-12-22) |
 
 ## Output
 
