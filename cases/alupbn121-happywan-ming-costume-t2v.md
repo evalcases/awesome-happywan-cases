@@ -9,7 +9,7 @@ alupbn121 tests HappyWan text-to-video with Ming Dynasty costumes, noting strong
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@alupbn121](https://x.com/alupbn121) |
-| Original post | 6.6k views · 17 likes · 0 reposts · 3 bookmarks · 4 replies (as of 2026-12-21) |
+| Original post | 6.6k views · 17 likes · 0 reposts · 3 bookmarks · 4 replies (as of 2026-12-22) |
 
 ## Output
 
