@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@viperstudios4](https://x.com/viperstudios4) |
-| Original post | 253k views · 1.1k likes · 59 reposts · 528 bookmarks · 5 replies (as of 2026-12-22) |
+| Original post | 251k views · 1.1k likes · 58 reposts · 523 bookmarks · 5 replies (as of 2026-12-22) |
 
 ## Output
 
