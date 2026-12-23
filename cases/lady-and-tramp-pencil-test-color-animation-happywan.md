@@ -9,7 +9,7 @@ HappyWan was given Milt Kahl's original pencil test and one frame from Disney's 
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@knightama](https://x.com/knightama) |
-| Original post | 211k views · 1.4k likes · 85 reposts · 705 bookmarks · 67 replies (as of 2026-12-22) |
+| Original post | 217k views · 1.5k likes · 86 reposts · 724 bookmarks · 68 replies (as of 2026-12-23) |
 
 ## Output
 

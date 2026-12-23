@@ -9,7 +9,7 @@
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@TomaAIbijo](https://x.com/TomaAIbijo) |
-| Original post | 6.6k views · 20 likes · 2 reposts · 5 bookmarks · 1 replies (as of 2026-12-22) |
+| Original post | 6.6k views · 18 likes · 2 reposts · 5 bookmarks · 1 replies (as of 2026-12-23) |
 
 ## Output
 
