@@ -9,7 +9,7 @@ A 2 min 22 s anime, stitched from three 45-second HappyWan clips, in which Kashi
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Kashiko_AIart](https://x.com/Kashiko_AIart) |
-| Original post | 91k views · 1.1k likes · 90 reposts · 357 bookmarks · 17 replies (as of 2026-12-22) |
+| Original post | 96k views · 1.1k likes · 98 reposts · 384 bookmarks · 17 replies (as of 2026-12-23) |
 
 ## Output
 
