@@ -9,7 +9,7 @@ A 3D cartoon animation in which a girl finds an excuse before her father even op
 | Model | [HappyWan](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Mavern_0x](https://x.com/Mavern_0x) |
-| Original post | 20k views · 58 likes · 4 reposts · 30 bookmarks · 1 replies (as of 2026-12-24) |
+| Original post | 25k views · 75 likes · 5 reposts · 31 bookmarks · 1 replies (as of 2026-12-24) |
 
 ## Output
 
