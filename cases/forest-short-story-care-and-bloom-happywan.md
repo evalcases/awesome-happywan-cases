@@ -9,7 +9,7 @@ A short animated story set in a forest: a girl walks through the woods and tends
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@SydneyBlakeAI](https://x.com/SydneyBlakeAI) |
-| Original post | 18k views · 167 likes · 72 reposts · 26 bookmarks · 17 replies (as of 2026-12-24) |
+| Original post | 20k views · 168 likes · 72 reposts · 26 bookmarks · 19 replies (as of 2026-12-25) |
 
 ## Output
 
