@@ -9,7 +9,7 @@ A fan animation for the series Out of Line, made with HappyWan, showing two men 
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@shindoii](https://x.com/shindoii) |
-| Original post | 54k views · 1.5k likes · 82 reposts · 290 bookmarks · 7 replies (as of 2026-12-25) |
+| Original post | 55k views · 1.6k likes · 83 reposts · 290 bookmarks · 7 replies (as of 2026-12-25) |
 
 ## Output
 
