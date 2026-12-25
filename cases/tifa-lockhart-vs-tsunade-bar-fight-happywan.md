@@ -9,7 +9,7 @@ A fan-made fight in a bar between Tifa Lockhart and Tsunade Senju, made with Hap
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@velvetdefeat](https://x.com/velvetdefeat) |
-| Original post | 15k views · 476 likes · 25 reposts · 263 bookmarks · 7 replies (as of 2026-12-25) |
+| Original post | 21k views · 599 likes · 32 reposts · 340 bookmarks · 7 replies (as of 2026-12-25) |
 
 ## Output
 
