@@ -9,7 +9,7 @@ GEM TV short: a chibi detective crouches by a neon bull outline behind CRYPTO CR
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@vivekdoteth](https://x.com/vivekdoteth) |
-| Original post | 3.6k views · 93 likes · 8 reposts · 0 bookmarks · 45 replies (as of 2026-12-24) |
+| Original post | 3.6k views · 93 likes · 8 reposts · 0 bookmarks · 45 replies (as of 2026-12-25) |
 
 ## Output
 

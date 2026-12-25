@@ -9,7 +9,7 @@ A 40-second AI perfume ad generated with HappyWan, reusing the formula of a vira
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@Adam38363368936](https://x.com/Adam38363368936) |
-| Original post | 81k views · 610 likes · 33 reposts · 361 bookmarks · 15 replies (as of 2026-12-24) |
+| Original post | 81k views · 613 likes · 33 reposts · 363 bookmarks · 15 replies (as of 2026-12-25) |
 
 ## Output
 
