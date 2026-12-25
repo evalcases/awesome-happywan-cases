@@ -9,7 +9,7 @@ A staged "behind the scenes" clip: a crew pushes a camera dolly through a studio
 | Model | [HappyWan](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@kiruwaaaaaa](https://x.com/kiruwaaaaaa) |
-| Original post | 70k views · 38 likes · 3 reposts · 4 bookmarks · 5 replies (as of 2026-12-24) |
+| Original post | 70k views · 38 likes · 3 reposts · 4 bookmarks · 5 replies (as of 2026-12-25) |
 
 ## Prompt
 
