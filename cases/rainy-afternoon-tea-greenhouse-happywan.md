@@ -9,7 +9,7 @@ A quiet cinematic scene of raindrops on glass, lush greenery and a cup of tea, c
 | Model | [HappyWan](../README.md) |
 | Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@Emmma___0](https://x.com/Emmma___0) |
-| Original post | 10k views · 160 likes · 0 reposts · 0 bookmarks · 6 replies (as of 2026-12-24) |
+| Original post | 38k views · 328 likes · 8 reposts · 0 bookmarks · 12 replies (as of 2026-12-25) |
 
 ## Output
 
