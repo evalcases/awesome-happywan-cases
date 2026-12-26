@@ -9,7 +9,7 @@ A heartwarming realistic Christmas short film about a young girl's holiday wish,
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@duy85657631](https://x.com/duy85657631) |
-| Original post | 5.6k views · 198 likes · 38 reposts · 1 bookmarks · 70 replies (as of 2026-12-25) |
+| Original post | 5.7k views · 197 likes · 37 reposts · 1 bookmarks · 70 replies (as of 2026-12-26) |
 
 ## Output
 
