@@ -9,7 +9,7 @@ A HappyWan fantasy clip of LOTR-like characters crowded around a candlelit table
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@atillayurtseven](https://x.com/atillayurtseven) |
-| Original post | 905k views · 7.6k likes · 412 reposts · 1.9k bookmarks · 67 replies (as of 2026-12-25) |
+| Original post | 909k views · 7.8k likes · 426 reposts · 1.9k bookmarks · 67 replies (as of 2026-12-26) |
 
 ## Output
 
