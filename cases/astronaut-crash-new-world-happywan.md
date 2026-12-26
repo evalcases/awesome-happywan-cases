@@ -9,7 +9,7 @@ A cinematic short in which an astronaut survives a crash on a desert planet and 
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@AIStackLabX](https://x.com/AIStackLabX) |
-| Original post | 32k views · 408 likes · 86 reposts · 276 bookmarks · 12 replies (as of 2026-12-25) |
+| Original post | 32k views · 405 likes · 86 reposts · 271 bookmarks · 12 replies (as of 2026-12-26) |
 
 ## Output
 

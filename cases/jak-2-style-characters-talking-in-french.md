@@ -9,7 +9,7 @@ A stylized 3D game scene in the style of Jak 2: two characters, one with teal ha
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Capetlevrai](https://x.com/Capetlevrai) |
-| Original post | 8.5k views · 32 likes · 0 reposts · 35 bookmarks · 6 replies (as of 2026-12-25) |
+| Original post | 8.5k views · 32 likes · 0 reposts · 35 bookmarks · 6 replies (as of 2026-12-26) |
 
 ## Output
 
