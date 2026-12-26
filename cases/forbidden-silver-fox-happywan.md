@@ -9,7 +9,7 @@ A romantic scene titled Her Forbidden Silver Fox, generated with HappyWan.
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@SegunOruku](https://x.com/SegunOruku) |
-| Original post | 162k views · 1.8k likes · 105 reposts · 963 bookmarks · 2 replies (as of 2026-12-25) |
+| Original post | 266k views · 2.8k likes · 178 reposts · 1.5k bookmarks · 4 replies (as of 2026-12-26) |
 
 ## Output
 
