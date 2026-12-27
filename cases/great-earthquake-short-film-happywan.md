@@ -9,7 +9,7 @@ A short film titled Büyük Deprem (The Great Earthquake). The author credits th
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@atillayurtseven](https://x.com/atillayurtseven) |
-| Original post | 8.9M views · 760 likes · 132 reposts · 565 bookmarks · 150 replies (as of 2026-12-26) |
+| Original post | 9.5M views · 794 likes · 135 reposts · 571 bookmarks · 150 replies (as of 2026-12-27) |
 
 ## Output
 
