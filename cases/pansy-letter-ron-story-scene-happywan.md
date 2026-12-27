@@ -9,7 +9,7 @@ A short AI film scene generated with HappyWan: Pansy Parkinson finds a letter sh
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@SunSpotStories](https://x.com/SunSpotStories) |
-| Original post | 21k views · 845 likes · 93 reposts · 271 bookmarks · 30 replies (as of 2026-12-26) |
+| Original post | 23k views · 851 likes · 93 reposts · 271 bookmarks · 30 replies (as of 2026-12-27) |
 
 ## Output
 
