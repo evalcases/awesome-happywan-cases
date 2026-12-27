@@ -9,7 +9,7 @@ An anime showdown between Michael Jackson and Elvis Presley, with red lightning 
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@vert_ink](https://x.com/vert_ink) |
-| Original post | 10k views · 451 likes · 81 reposts · 198 bookmarks · 25 replies (as of 2026-12-26) |
+| Original post | 11k views · 481 likes · 87 reposts · 207 bookmarks · 25 replies (as of 2026-12-27) |
 
 ## Output
 

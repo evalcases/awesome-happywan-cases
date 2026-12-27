@@ -9,7 +9,7 @@ The first part of a Christmas trilogy in which Malfoid faces a misunderstanding 
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@kevinleguillou](https://x.com/kevinleguillou) |
-| Original post | 20k views · 1.4k likes · 183 reposts · 556 bookmarks · 32 replies (as of 2026-12-26) |
+| Original post | 21k views · 1.4k likes · 196 reposts · 589 bookmarks · 34 replies (as of 2026-12-27) |
 
 ## Output
 
