@@ -9,7 +9,7 @@ A short film about unfinished dreams, with a cracked portrait opening onto a sta
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@AbelAIx](https://x.com/AbelAIx) |
-| Original post | 12k views · 132 likes · 8 reposts · 28 bookmarks · 22 replies (as of 2026-12-26) |
+| Original post | 13k views · 140 likes · 8 reposts · 38 bookmarks · 22 replies (as of 2026-12-27) |
 
 ## Output
 
