@@ -9,7 +9,7 @@ A 3D animated comedy in which a couple's kiss is interrupted by her father, who 
 | Model | [HappyWan](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Mavern_0x](https://x.com/Mavern_0x) |
-| Original post | 31k views · 80 likes · 5 reposts · 30 bookmarks · 0 replies (as of 2026-12-26) |
+| Original post | 52k views · 127 likes · 7 reposts · 39 bookmarks · 0 replies (as of 2026-12-27) |
 
 ## Prompt
 
