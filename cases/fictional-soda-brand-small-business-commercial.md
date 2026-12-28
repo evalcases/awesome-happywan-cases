@@ -9,7 +9,7 @@ A polished commercial for a fictional soda brand: a woman relaxes at a cafe and 
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@mhdfaran](https://x.com/mhdfaran) |
-| Original post | 720k views · 353 likes · 17 reposts · 213 bookmarks · 17 replies (as of 2026-12-27) |
+| Original post | 720k views · 352 likes · 17 reposts · 212 bookmarks · 17 replies (as of 2026-12-28) |
 
 ## Output
 
