@@ -9,7 +9,7 @@ A 3D animated comedy in which a man at dinner panics when his aunt walks in and 
 | Model | [HappyWan](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Mavern_0x](https://x.com/Mavern_0x) |
-| Original post | 43k views · 22 likes · 1 reposts · 9 bookmarks · 0 replies (as of 2026-12-27) |
+| Original post | 59k views · 24 likes · 1 reposts · 12 bookmarks · 0 replies (as of 2026-12-28) |
 
 ## Prompt
 

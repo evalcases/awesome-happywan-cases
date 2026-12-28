@@ -9,7 +9,7 @@ A winter story says a snow woman with a child appears in town, even in daylight.
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Kashiko_AIart](https://x.com/Kashiko_AIart) |
-| Original post | 18k views · 423 likes · 56 reposts · 132 bookmarks · 10 replies (as of 2026-12-27) |
+| Original post | 20k views · 460 likes · 64 reposts · 142 bookmarks · 10 replies (as of 2026-12-28) |
 
 ## Output
 
