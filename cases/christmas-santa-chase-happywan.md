@@ -9,7 +9,7 @@ An anime Christmas short in which Punpun chases the fastest Santa across snowy r
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@PUNPUNinuhime](https://x.com/PUNPUNinuhime) |
-| Original post | 7.3k views · 61 likes · 5 reposts · 0 bookmarks · 0 replies (as of 2026-12-27) |
+| Original post | 7.4k views · 61 likes · 5 reposts · 0 bookmarks · 0 replies (as of 2026-12-28) |
 
 ## Output
 
