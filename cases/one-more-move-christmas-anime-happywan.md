@@ -9,7 +9,7 @@ HappyWan generated the finished Christmas anime short titled One More Move, post
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@luche_whitewing](https://x.com/luche_whitewing) |
-| Original post | 11k views · 94 likes · 37 reposts · 5 bookmarks · 25 replies (as of 2026-12-28) |
+| Original post | 11k views · 94 likes · 37 reposts · 5 bookmarks · 25 replies (as of 2026-12-29) |
 
 ## Output
 
