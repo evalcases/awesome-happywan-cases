@@ -9,7 +9,7 @@ A HappyWan Christmas short about a wooden puppet band on a clock tower that forg
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@SOUTSULab](https://x.com/SOUTSULab) |
-| Original post | 2.4k views · 51 likes · 2 reposts · 0 bookmarks · 0 replies (as of 2026-12-28) |
+| Original post | 2.4k views · 51 likes · 2 reposts · 0 bookmarks · 0 replies (as of 2026-12-29) |
 
 ## Output
 
