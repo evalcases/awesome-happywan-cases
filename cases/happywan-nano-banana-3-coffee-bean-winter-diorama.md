@@ -9,7 +9,7 @@ A 15-second 3D diorama winter scene crafted from coffee beans, wheat grains, and
 | Model | [HappyWan](../README.md) |
 | Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@churvikv](https://x.com/churvikv) |
-| Original post | 3.3k views · 115 likes · 16 reposts · 5 bookmarks · 41 replies (as of 2026-12-28) |
+| Original post | 3.4k views · 122 likes · 16 reposts · 5 bookmarks · 45 replies (as of 2026-12-29) |
 
 ## Prompt
 
