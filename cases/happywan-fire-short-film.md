@@ -9,7 +9,7 @@ A square short film made with HappyWan, captioned that the fire was small and ev
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@nurhasanah_si](https://x.com/nurhasanah_si) |
-| Original post | 6.3k views · 25 likes · 2 reposts · 5 bookmarks · 4 replies (as of 2026-12-28) |
+| Original post | 7.2k views · 25 likes · 2 reposts · 6 bookmarks · 4 replies (as of 2026-12-29) |
 
 ## Output
 
