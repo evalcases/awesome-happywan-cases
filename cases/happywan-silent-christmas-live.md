@@ -9,7 +9,7 @@ A HappyWan Christmas short of a loud holiday live show that goes silent so a bab
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@SOUTSULab](https://x.com/SOUTSULab) |
-| Original post | 2.3k views · 51 likes · 2 reposts · 0 bookmarks · 0 replies (as of 2026-12-30) |
+| Original post | 2.4k views · 51 likes · 2 reposts · 0 bookmarks · 0 replies (as of 2026-12-30) |
 
 ## Output
 
