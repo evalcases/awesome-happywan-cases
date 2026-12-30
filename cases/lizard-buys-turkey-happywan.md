@@ -9,7 +9,7 @@ A Christmas shop scene in which a lizard gets the turkey that someone had been c
 | Model | [HappyWan](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@zzhan8](https://x.com/zzhan8) |
-| Original post | 67k views · 2.3k likes · 154 reposts · 944 bookmarks · 3 replies (as of 2026-12-29) |
+| Original post | 73k views · 2.4k likes · 158 reposts · 965 bookmarks · 3 replies (as of 2026-12-30) |
 
 ## Output
 
