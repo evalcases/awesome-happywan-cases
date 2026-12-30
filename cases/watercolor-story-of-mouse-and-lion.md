@@ -9,7 +9,7 @@ A watercolor animated short tells the story of a sleeping lion and a small mouse
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Just_sharon7](https://x.com/Just_sharon7) |
-| Original post | 6.1k views · 179 likes · 5 reposts · 4 bookmarks · 49 replies (as of 2026-12-29) |
+| Original post | 28k views · 234 likes · 6 reposts · 7 bookmarks · 81 replies (as of 2026-12-30) |
 
 ## Output
 
