@@ -878,7 +878,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 </tr>
 </table>
 
-## Comparisons (60)
+## Comparisons (61)
 
 HappyWan side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -958,19 +958,22 @@ HappyWan side by side with other models. Each comparison also appears in the oth
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunra-ai-happywan-vs-seedance-2-5-impossible-scale"><img src="assets/thumbs/sunra-ai-happywan-vs-seedance-2-5-impossible-scale.jpg" width="200" alt="HappyWan vs Seedance 2.5: Impossible Scale City Hit"></a><br><a href="comparisons/sunra-ai-happywan-vs-seedance-2-5-impossible-scale.md">HappyWan vs Seedance 2.5: Impossible Scale City Hit</a> · 👍 50</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/liyue-ai-happywan-697092"><img src="assets/thumbs/liyue-ai-happywan-697092.jpg" width="200" alt="HappyWan、Seedance 2.5 和 MAGI-2 同提示词对比"></a><br><a href="comparisons/liyue-ai-happywan-697092.md">HappyWan、Seedance 2.5 和 MAGI-2 同提示词对比</a> · 👍 23<br><small>Full prompt included</small></td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/snowy-christmas-cabin-night"><img src="assets/thumbs/snowy-christmas-cabin-night.jpg" width="200" alt="Snowy Christmas Cabin Night Comparison"></a><br><a href="comparisons/snowy-christmas-cabin-night.md">Snowy Christmas Cabin Night Comparison</a> · 👍 42</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/anime-greenhouse-combat-kling-vs-happywan"><img src="assets/thumbs/anime-greenhouse-combat-kling-vs-happywan.jpg" width="200" alt="Anime Greenhouse Combat: Kling 4.5 Preview vs HappyWan"></a><br><a href="comparisons/anime-greenhouse-combat-kling-vs-happywan.md">Anime Greenhouse Combat: Kling 4.5 Preview vs HappyWan</a> · 👍 20</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunra-ai-happywan-vs-seedance-2-5-horror-jumpscare"><img src="assets/thumbs/sunra-ai-happywan-vs-seedance-2-5-horror-jumpscare.jpg" width="200" alt="HappyWan vs Seedance 2.5: Horror Jump Scare"></a><br><a href="comparisons/sunra-ai-happywan-vs-seedance-2-5-horror-jumpscare.md">HappyWan vs Seedance 2.5: Horror Jump Scare</a> · 👍 25</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunra-ai-happywan-vs-seedance-2-5-horror-jumpscare"><img src="assets/thumbs/sunra-ai-happywan-vs-seedance-2-5-horror-jumpscare.jpg" width="200" alt="HappyWan vs Seedance 2.5: Horror Jump Scare"></a><br><a href="comparisons/sunra-ai-happywan-vs-seedance-2-5-horror-jumpscare.md">HappyWan vs Seedance 2.5: Horror Jump Scare</a> · 👍 25</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunra-ai-happywan-vs-seedance-2-5-acting-dialogue"><img src="assets/thumbs/sunra-ai-happywan-vs-seedance-2-5-acting-dialogue.jpg" width="200" alt="HappyWan vs Seedance 2.5: Acting and Dialogue"></a><br><a href="comparisons/sunra-ai-happywan-vs-seedance-2-5-acting-dialogue.md">HappyWan vs Seedance 2.5: Acting and Dialogue</a> · 👍 20</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunra-ai-happywan-vs-seedance-2-5-continuous-take"><img src="assets/thumbs/sunra-ai-happywan-vs-seedance-2-5-continuous-take.jpg" width="200" alt="HappyWan vs Seedance 2.5: One Continuous Take"></a><br><a href="comparisons/sunra-ai-happywan-vs-seedance-2-5-continuous-take.md">HappyWan vs Seedance 2.5: One Continuous Take</a> · 👍 18</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/maddiesmitxfs1-happywan-vs-seedance-2-5-same-prompt-ref"><img src="assets/thumbs/maddiesmitxfs1-happywan-vs-seedance-2-5-same-prompt-ref.jpg" width="200" alt="HappyWan vs Seedance 2.5: Same Prompt and Reference"></a><br><a href="comparisons/maddiesmitxfs1-happywan-vs-seedance-2-5-same-prompt-ref.md">HappyWan vs Seedance 2.5: Same Prompt and Reference</a> · 👍 24</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ddjcxx-happywan-magi-2-seedance-flash-stacked"><img src="assets/thumbs/ddjcxx-happywan-magi-2-seedance-flash-stacked.jpg" width="200" alt="HappyWan vs MAGI-2 vs Seedance 2.5 Flash: same prompt"></a><br><a href="comparisons/ddjcxx-happywan-magi-2-seedance-flash-stacked.md">HappyWan vs MAGI-2 vs Seedance 2.5 Flash: same prompt</a> · 👍 7</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ddjcxx-happywan-magi-2-seedance-flash-stacked"><img src="assets/thumbs/ddjcxx-happywan-magi-2-seedance-flash-stacked.jpg" width="200" alt="HappyWan vs MAGI-2 vs Seedance 2.5 Flash: same prompt"></a><br><a href="comparisons/ddjcxx-happywan-magi-2-seedance-flash-stacked.md">HappyWan vs MAGI-2 vs Seedance 2.5 Flash: same prompt</a> · 👍 7</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunra-ai-happywan-vs-seedance-2-5-blockbuster-breach"><img src="assets/thumbs/sunra-ai-happywan-vs-seedance-2-5-blockbuster-breach.jpg" width="200" alt="HappyWan vs Seedance 2.5: Blockbuster Breach"></a><br><a href="comparisons/sunra-ai-happywan-vs-seedance-2-5-blockbuster-breach.md">HappyWan vs Seedance 2.5: Blockbuster Breach</a> · 👍 3</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunra-ai-happywan-vs-seedance-2-5-frozen-time"><img src="assets/thumbs/sunra-ai-happywan-vs-seedance-2-5-frozen-time.jpg" width="200" alt="HappyWan vs Seedance 2.5: Frozen-Time Explosion"></a><br><a href="comparisons/sunra-ai-happywan-vs-seedance-2-5-frozen-time.md">HappyWan vs Seedance 2.5: Frozen-Time Explosion</a> · 👍 5</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/the-kremlinn-cmp-220437"><img src="assets/thumbs/the-kremlinn-cmp-220437.jpg" width="200" alt="Luxury headphone ad test: HappyWan vs. Seedance (sound on). HappyWan: crisp product look,…"></a><br><a href="comparisons/the-kremlinn-cmp-220437.md">Luxury headphone ad test: HappyWan vs. Seedance (sound on). HappyWan: crisp product look,…</a> · 👍 4</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/weeleey6-cmp-000734"><img src="assets/thumbs/weeleey6-cmp-000734.jpg" width="200" alt="Triceratops tablet breakout test: HappyWan vs. Seedance (sound on). HappyWan: crisp daylig…"></a><br><a href="comparisons/weeleey6-cmp-000734.md">Triceratops tablet breakout test: HappyWan vs. Seedance (sound on). HappyWan: crisp daylig…</a> · 👍 2</td>
 </tr>
 </table>
