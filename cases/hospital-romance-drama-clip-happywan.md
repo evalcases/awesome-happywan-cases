@@ -9,7 +9,7 @@ A vertical drama clip made with HappyWan: two young men face each other in a hos
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@_mori_no_oto_ki](https://x.com/_mori_no_oto_ki) |
-| Original post | 86k views · 2.6k likes · 203 reposts · 915 bookmarks · 9 replies (as of 2026-12-29) |
+| Original post | 87k views · 2.6k likes · 203 reposts · 916 bookmarks · 9 replies (as of 2026-12-30) |
 
 ## Output
 
