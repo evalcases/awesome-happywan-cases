@@ -9,7 +9,7 @@ An anime Christmas short in which Punpun fights a thousand nutcracker soldiers a
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@PUNPUNinuhime](https://x.com/PUNPUNinuhime) |
-| Original post | 7.4k views · 61 likes · 4 reposts · 1 bookmarks · 2 replies (as of 2026-12-29) |
+| Original post | 7.5k views · 61 likes · 4 reposts · 1 bookmarks · 2 replies (as of 2026-12-30) |
 
 ## Output
 
