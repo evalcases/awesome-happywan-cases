@@ -9,7 +9,7 @@ A fantasy clip in which a cathedral stained-glass rose window comes alive: an em
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Marshal_ai](https://x.com/Marshal_ai) |
-| Original post | 33k views · 294 likes · 1 reposts · 1 bookmarks · 16 replies (as of 2026-12-30) |
+| Original post | 33k views · 303 likes · 1 reposts · 1 bookmarks · 16 replies (as of 2026-12-31) |
 
 ## Prompt
 
