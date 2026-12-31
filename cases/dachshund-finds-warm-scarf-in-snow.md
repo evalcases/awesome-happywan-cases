@@ -9,7 +9,7 @@ A Christmas cartoon follows a dachshund through the snow as a lost red scarf lea
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@kicknost](https://x.com/kicknost) |
-| Original post | 7.4k views · 35 likes · 22 reposts · 0 bookmarks · 15 replies (as of 2026-12-30) |
+| Original post | 7.4k views · 38 likes · 25 reposts · 0 bookmarks · 16 replies (as of 2026-12-31) |
 
 ## Output
 
