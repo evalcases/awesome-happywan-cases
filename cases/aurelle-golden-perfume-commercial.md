@@ -9,7 +9,7 @@ A perfume commercial featuring golden droplets, luminous light, and close-ups of
 | Model | [HappyWan](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@TaliaAariz](https://x.com/TaliaAariz) |
-| Original post | 5.1k views · 77 likes · 2 reposts · 0 bookmarks · 23 replies (as of 2026-12-30) |
+| Original post | 6.3k views · 314 likes · 22 reposts · 21 bookmarks · 32 replies (as of 2026-12-31) |
 
 ## Output
 

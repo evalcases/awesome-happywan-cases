@@ -9,7 +9,7 @@ An illustrated animation shows insults directed at a person turning into the wal
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@im_shahid7](https://x.com/im_shahid7) |
-| Original post | 6.5k views · 202 likes · 6 reposts · 50 bookmarks · 11 replies (as of 2026-12-30) |
+| Original post | 7.2k views · 213 likes · 7 reposts · 59 bookmarks · 11 replies (as of 2026-12-31) |
 
 ## Output
 
