@@ -9,7 +9,7 @@ A young man gives away the money saved for his little sister’s gift to help an
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Romi2656](https://x.com/Romi2656) |
-| Original post | 2.9k views · 131 likes · 26 reposts · 9 bookmarks · 31 replies (as of 2026-12-30) |
+| Original post | 14k views · 260 likes · 42 reposts · 13 bookmarks · 63 replies (as of 2026-12-31) |
 
 ## Output
 

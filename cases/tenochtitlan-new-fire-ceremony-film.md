@@ -9,7 +9,7 @@ A two-minute historical drama set in Tenochtitlan in 1507 follows the people pre
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@ShamiWeb3](https://x.com/ShamiWeb3) |
-| Original post | 11k views · 245 likes · 3 reposts · 1 bookmarks · 44 replies (as of 2026-12-30) |
+| Original post | 44k views · 363 likes · 2 reposts · 2 bookmarks · 75 replies (as of 2026-12-31) |
 
 ## Output
 
