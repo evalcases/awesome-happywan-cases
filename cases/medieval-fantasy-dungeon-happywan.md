@@ -9,7 +9,7 @@ A cinematic medieval fantasy clip made with HappyWan 4K Mode, opening in a dark 
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Professor_134](https://x.com/Professor_134) |
-| Original post | 8.3k views · 105 likes · 8 reposts · 6 bookmarks · 29 replies (as of 2026-12-30) |
+| Original post | 8.4k views · 104 likes · 8 reposts · 6 bookmarks · 29 replies (as of 2026-12-31) |
 
 ## Output
 
