@@ -9,7 +9,7 @@ A cinematic journey through floating islands, waterfalls, and monumental archite
 | Model | [HappyWan](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@alessiatechai](https://x.com/alessiatechai) |
-| Original post | 5.3k views · 3 likes · 1 reposts · 0 bookmarks · 3 replies (as of 2026-12-31) |
+| Original post | 15k views · 258 likes · 75 reposts · 1 bookmarks · 39 replies (as of 2027-01-01) |
 
 ## Output
 
