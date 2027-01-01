@@ -9,7 +9,7 @@ A 35-second stylized night-run short film combining HappyWan character video cli
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@KishenArt](https://x.com/KishenArt) |
-| Original post | 5.9k views · 11 likes · 3 reposts · 7 bookmarks · 3 replies (as of 2026-12-31) |
+| Original post | 6k views · 11 likes · 3 reposts · 7 bookmarks · 3 replies (as of 2027-01-01) |
 
 ## Output
 

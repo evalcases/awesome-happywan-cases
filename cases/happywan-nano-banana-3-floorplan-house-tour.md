@@ -9,7 +9,7 @@ A hybrid real-estate walkthrough generated from a Blender floor-plan camera path
 | Model | [HappyWan](../README.md) |
 | Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@Aykutuces](https://x.com/Aykutuces) |
-| Original post | 3.9k views · 54 likes · 7 reposts · 81 bookmarks · 1 replies (as of 2026-12-31) |
+| Original post | 3.9k views · 54 likes · 7 reposts · 81 bookmarks · 1 replies (as of 2027-01-01) |
 
 ## Prompt
 

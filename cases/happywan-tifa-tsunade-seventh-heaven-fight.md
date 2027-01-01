@@ -9,7 +9,7 @@ A fan-made anime fight made with HappyWan, in which Tsunade takes over Tifa's ba
 | Model | [HappyWan](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@velvetdefeat](https://x.com/velvetdefeat) |
-| Original post | 35k views · 654 likes · 31 reposts · 419 bookmarks · 5 replies (as of 2026-12-31) |
+| Original post | 35k views · 658 likes · 31 reposts · 419 bookmarks · 5 replies (as of 2027-01-01) |
 
 ## Output
 

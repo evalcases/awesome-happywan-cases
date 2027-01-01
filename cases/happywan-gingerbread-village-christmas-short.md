@@ -9,7 +9,7 @@ A HappyWan Christmas short set in a snowy gingerbread village, with Santa and an
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@manga_nimation](https://x.com/manga_nimation) |
-| Original post | 2.8k views · 287 likes · 165 reposts · 1 bookmarks · 9 replies (as of 2026-12-31) |
+| Original post | 2.8k views · 287 likes · 165 reposts · 1 bookmarks · 9 replies (as of 2027-01-01) |
 
 ## Output
 
