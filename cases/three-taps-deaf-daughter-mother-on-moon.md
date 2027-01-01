@@ -9,7 +9,7 @@ A deaf daughter senses signals with her hands while searching for her mother, wh
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@DRPC777](https://x.com/DRPC777) |
-| Original post | 70k views · 424 likes · 229 reposts · 31 bookmarks · 284 replies (as of 2026-12-31) |
+| Original post | 70k views · 424 likes · 229 reposts · 31 bookmarks · 285 replies (as of 2027-01-01) |
 
 ## Output
 
