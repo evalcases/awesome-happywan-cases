@@ -9,7 +9,7 @@ A winter short in which a mother turns the snowy garden into a refrigerator.
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Kashiko_AIart](https://x.com/Kashiko_AIart) |
-| Original post | 6.4k views · 229 likes · 28 reposts · 26 bookmarks · 13 replies (as of 2026-12-31) |
+| Original post | 6.5k views · 231 likes · 28 reposts · 25 bookmarks · 13 replies (as of 2027-01-01) |
 
 ## Output
 
