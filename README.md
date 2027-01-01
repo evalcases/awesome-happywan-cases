@@ -491,8 +491,8 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/timmysofine-happywan-jogging-past-the-brownstones"><img src="assets/thumbs/timmysofine-happywan-jogging-past-the-brownstones.jpg" width="200" alt="HappyWan: Jogging past the brownstones"></a><br><a href="cases/timmysofine-happywan-jogging-past-the-brownstones.md">HappyWan: Jogging past the brownstones</a> · 👍 75<br><small>Full prompt included</small></td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/christmas-dance-happywan"><img src="assets/thumbs/christmas-dance-happywan.jpg" width="200" alt="Christmas Dance in Front of a Decorated Tree"></a><br><a href="cases/christmas-dance-happywan.md">Christmas Dance in Front of a Decorated Tree</a> · 👍 69</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/tsukuyomi2021-happywan-782316"><img src="assets/thumbs/tsukuyomi2021-happywan-782316.jpg" width="200" alt="「ちびボーダー🛹͍」 『よっ、と…！』 Made with Nano Banana 3 + Higgsfield HappyWan"></a><br><a href="cases/tsukuyomi2021-happywan-782316.md">「ちびボーダー🛹͍」 『よっ、と…！』 Made with Nano Banana 3 + Higgsfield HappyWan</a> · 👍 125</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/christmas-dance-happywan"><img src="assets/thumbs/christmas-dance-happywan.jpg" width="200" alt="Christmas Dance in Front of a Decorated Tree"></a><br><a href="cases/christmas-dance-happywan.md">Christmas Dance in Front of a Decorated Tree</a> · 👍 68</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mechanismo0-happywan-759042"><img src="assets/thumbs/mechanismo0-happywan-759042.jpg" width="200" alt="Another Tuesday in Arctic..."></a><br><a href="cases/mechanismo0-happywan-759042.md">Another Tuesday in Arctic...</a> · 👍 113</td>
 </tr>
 <tr>
