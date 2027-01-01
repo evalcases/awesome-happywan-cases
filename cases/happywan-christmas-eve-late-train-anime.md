@@ -9,7 +9,7 @@ A 45-second anime scene of three strangers on a late train on Christmas Eve, wit
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@SethAIGC](https://x.com/SethAIGC) |
-| Original post | 15k views · 129 likes · 0 reposts · 1 bookmarks · 4 replies (as of 2026-12-31) |
+| Original post | 15k views · 7 likes · 1 reposts · 1 bookmarks · 4 replies (as of 2027-01-01) |
 
 ## Output
 
