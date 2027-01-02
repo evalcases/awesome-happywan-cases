@@ -9,7 +9,7 @@ A short film about two estranged brothers returning to their childhood home, mad
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@alibaba_cloud](https://x.com/alibaba_cloud) |
-| Original post | 9.3M views · 426 likes · 23 reposts · 151 bookmarks · 7 replies (as of 2027-01-01) |
+| Original post | 9.3M views · 426 likes · 23 reposts · 151 bookmarks · 7 replies (as of 2027-01-02) |
 
 ## Output
 
