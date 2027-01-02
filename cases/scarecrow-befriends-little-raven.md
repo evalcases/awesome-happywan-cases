@@ -9,7 +9,7 @@ A short film about a scarecrow who has nothing to offer the world and the little
 | Model | [HappyWan](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@iam_mian7](https://x.com/iam_mian7) |
-| Original post | 30k views · 340 likes · 9 reposts · 16 bookmarks · 59 replies (as of 2027-01-01) |
+| Original post | 30k views · 340 likes · 9 reposts · 16 bookmarks · 59 replies (as of 2027-01-02) |
 
 ## Output
 
